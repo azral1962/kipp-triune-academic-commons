@@ -7,37 +7,168 @@ theme: "writing"
 owner: "Tim 05+06"
 priority: P2
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI generatif dipakai untuk menyusun draf awal, mencari literatur, dan menulis kode analisis; setiap revisi dan verifikasi sumber dicatat di tabel jejak perbaikan. Lihat bagian Catatan penggunaan AI dan etika."
 ---
 
+## Tim penyusun dan pembagian tugas
+
+Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) dari Tim 05 dan Tim 06. Bagian yang masih kosong ditandai **[TODO – nama]** sesuai penanggung jawabnya.
+
+| Nama | Tim | Peran | Tugas di C-W01 | Status |
+| --- | --- | --- | --- | --- |
+| Grasella | 05 | L/C | Menyusun case study; menyediakan kasus (draf capstone v0.1 → v1.0); membuka PR dan merapikan revisi dari review | Selesai (draf) |
+| Grasella | 05 | L/C | **Cek sumber:** mengecek 6 paper yang tersisa ke teks lengkap atau abstrak resmi, mencatat 3 koreksi baru (no. 7–9 di tabel jejak) | Selesai |
+| Dimas Nurizki Falah | 05 | C | **Uji pengguna:** minta 1 mahasiswa dari tim lain mencoba 4 langkah di bagian TAIDA → Action pada tulisannya sendiri, lalu catat hasilnya di bagian Peer review | TODO |
+| Dimas Nurizki Falah | 05 | C | **Uji ulang dengan prompt:** setelah P-W01 dan P-W02 final, jalankan ulang tahap Act dan Learn, lalu bandingkan dengan tabel jejak perbaikan | TODO (menunggu P-W01 dan P-W02) |
+| Rijal Kholis Al-Ausath | 06 | L/C | **Review independen** dari Tim 06: baca file ini, beri komentar di PR, isi nama reviewer dan temuan | TODO |
+| Grasella, Dimas, Rijal | 05+06 | L/C, C | **Refleksi tim** setelah review selesai | TODO |
+
+Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
+
+| Artefak | Penanggung jawab | Tim |
+| --- | --- | --- |
+| K-W01 Struktur karya ilmiah dan argumentasi | Faiq Fadhlul Bahri | 05 |
+| S-W01 Membuat outline dari pertanyaan penelitian | Nathanael Louis Cahyono | 05 |
+| P-W01 Academic Outline Coach | Michelle Nataneilla | 05 |
+| K-W02 Integritas akademik, sitasi, dan atribusi AI | Muhammad Rizqi Azhar | 06 |
+| S-W02 Revisi paragraf, koherensi, dan argumentasi | Omerio Orlando Manalu | 06 |
+| P-W02 Critical Writing Reviewer | Davindra Rasya Nugroho | 06 |
+
 ## Masalah nyata dan siapa pengguna
-[ISI: **Revisi draf dengan jejak perbaikan**, konteks, persetujuan pengguna, dan observasi.]
+
+**Pengguna:** mahasiswa S1 yang menulis tugas akademik berbasis literatur dan data (makalah, laporan, proposal), dan memakai AI generatif untuk membantu menulis.
+
+**Masalah:** AI dapat menghasilkan draf yang terlihat rapi dalam hitungan menit, tetapi draf itu sering mengandung kesalahan yang tidak terlihat sekilas: angka dari paper yang keliru, klaim yang hanya diambil dari abstrak, atau analisis data yang salah secara halus. Banyak mahasiswa berhenti di draf pertama karena "sudah kelihatan bagus". Akibatnya, kesalahan ikut terkumpul, dan mahasiswa tidak belajar menulis.
+
+**Kasus yang dipakai:** draf kajian *"Pengaruh Penggunaan AI Generatif terhadap Kemampuan Menulis Akademik Mahasiswa"* milik Grasella (Tim 05), berisi sintesis 9 paper dan survei 25 mahasiswa ITB. Draf ini direvisi tiga kali (v0.1 → v0.2 → v1.0), dan setiap perubahan dicatat. Pemilik draf adalah anggota tim sendiri, jadi persetujuan pengguna sudah ada. Data survei hanya ditampilkan sebagai angka agregat. Data mentah dan jawaban terbuka responden tidak dipublikasikan.
+
+**Observasi awal (kondisi A):** draf v0.1 lengkap secara struktur (masalah, konsep, literatur, rencana analisis, rencana visual, argumen), tetapi:
+
+- belum ada data sendiri;
+- 9 paper baru dibaca dari abstrak atau halaman ringkasan;
+- gaya bahasanya masih gaya AI;
+- argumen utama masih berupa hipotesis.
 
 ## Target dan ukuran keberhasilan
-[ISI: kondisi awal, target hasil, kriteria nyata.]
+
+**Target (kondisi B):** draf final yang setiap klaimnya dapat ditelusuri ke sumber atau data, dengan jejak perbaikan yang bisa diperiksa orang lain.
+
+| Ukuran | Kondisi A (v0.1) | Target B | Hasil v1.0 |
+| --- | --- | --- | --- |
+| Paper yang klaimnya dicek ke teks lengkap | 0 | ≥ 3 paper kunci | 6 paper teks lengkap; 3 paper lainnya dicocokkan dengan abstrak resmi |
+| Kesalahan yang ditemukan dan dicatat | 0 | Semua yang ditemukan tercatat | 9 kesalahan, tercatat di tabel jejak |
+| Angka hasil yang cocok dengan output notebook | – | 100% | 100% (dicocokkan ulang setelah perbaikan) |
+| Keterbatasan yang ditulis eksplisit | 1 kalimat umum | ≥ 4 butir spesifik | 6 butir |
+| Sitasi dengan DOI/laman resmi yang bisa dibuka | 9 dari 9 (belum dicek) | 9 dari 9 dicek | 9 dari 9 |
 
 ## Artefak yang digunakan
-[ISI: tautan ke knowledge, skill, prompt, visual, notebook, dan forum.]
+
+| Artefak | Dipakai pada tahap | Untuk apa |
+| --- | --- | --- |
+| [K-W01 Struktur karya ilmiah dan argumentasi](../01-knowledge/03-01-01-k-w01.qmd) | Understand | Memeriksa apakah setiap klaim punya bukti dan penalaran |
+| [K-W02 Integritas akademik, sitasi, dan atribusi AI](../01-knowledge/03-01-02-k-w02.qmd) | Understand, Act | Aturan mengecek sitasi dan menyatakan penggunaan AI |
+| [S-W01 Membuat outline dari pertanyaan penelitian](../02-skills/03-02-01-s-w01.qmd) | Decide | Menyusun ulang outline dari pertanyaan penelitian |
+| [S-W02 Revisi paragraf, koherensi, dan argumentasi](../02-skills/03-02-02-s-w02.qmd) | Act | Merevisi bagian pembahasan setelah hasil data berubah |
+| [P-W01 Academic Outline Coach](../03-ai-prompts/03-03-01-p-w01.qmd) | Decide | Prinsip "AI sebagai coach yang bertanya, bukan penulis" |
+| [P-W02 Critical Writing Reviewer](../03-ai-prompts/03-03-02-p-w02.qmd) | Act, Learn | Meminta kritik terhadap draf, bukan paragraf jadi |
+| Notebook analisis survei (Python: pandas, matplotlib, scipy) | Act | Menghasilkan angka dan grafik yang bisa dijalankan ulang |
+
+> Catatan: saat kasus ini dijalankan, keenam artefak tema masih berstatus draf. Tahap Decide dan Act memakai prinsip-prinsipnya. Setelah artefak final, kasus akan dijalankan ulang dengan prompt P-W01 dan P-W02 versi final (lihat bagian Evaluasi dan tindak lanjut).
 
 ## Alternatif dan keputusan
-[ISI: opsi, risiko, biaya/manfaat, alasan pilihan.]
+
+Setelah draf v0.1 jadi, ada empat cara melanjutkan:
+
+| Opsi | Kelebihan | Risiko / biaya | Keputusan |
+| --- | --- | --- | --- |
+| A. Kumpulkan v0.1 apa adanya | Paling cepat | Klaim belum dicek; tidak ada data; tidak memenuhi standar sitasi K-W02 | Ditolak |
+| B. Minta AI "memperbaiki" seluruh draf sekaligus | Cepat, hasil terlihat rapi | AI memperbaiki gaya, bukan kebenaran; kesalahan bisa makin tersembunyi | Ditolak |
+| C. Revisi bertahap: tambah data → cek ulang hasil yang janggal → cek paper kunci ke teks lengkap → tulis ulang pembahasan | Setiap perubahan punya alasan dan bukti | Butuh waktu lebih lama | **Dipilih** |
+| D. Tulis ulang dari nol tanpa AI | Suara penulis paling kuat | Waktu tidak cukup; membuang kerangka v0.1 yang sudah berguna | Ditolak |
+
+**Alasan:** opsi C satu-satunya yang menghasilkan jejak perbaikan yang bisa diperiksa, sesuai tujuan kasus ini. Biaya waktunya sepadan karena kesalahan yang ditemukan mengubah isi pembahasan.
 
 ## Proses pengujian dan data
-[ISI: percobaan yang dapat direproduksi dan keterbatasan.]
+
+### Siklus PUDAL
+
+| Tahap | Yang dilakukan | Hasil |
+| --- | --- | --- |
+| **P**erceive | Membaca draf v0.1 dengan K-W01: setiap klaim ditandai sebagai "ada bukti", "hanya dari abstrak", atau "hipotesis" | Sebagian besar klaim literatur berstatus "hanya dari abstrak"; argumen utama masih hipotesis |
+| **U**nderstand | Mengidentifikasi penyebab: draf disusun AI dari ringkasan sumber; belum ada data | Kebutuhan: data sendiri dan pengecekan teks lengkap |
+| **D**ecide | Memilih opsi C; menentukan urutan revisi (data dulu, lalu literatur, lalu pembahasan) | Rencana revisi 3 putaran |
+| **A**ct | v0.2: menambahkan hasil survei (25 responden). v1.0: memperbaiki analisis, mengecek 3 paper ke teks lengkap, menulis ulang pembahasan | Dua versi baru, masing-masing dengan catatan perubahan |
+| **L**earn | Membandingkan v0.1, v0.2, v1.0; mencatat setiap kesalahan, penyebab, dan cara menemukannya | Tabel jejak perbaikan di bawah |
+
+### Tabel jejak perbaikan
+
+| No | Versi | Kesalahan | Cara ditemukan | Perbaikan | Dampak ke isi |
+| --- | --- | --- | --- | --- | --- |
+| 1 | v0.2 | Dua responden yang **tidak pernah** memakai AI ikut dikelompokkan sebagai "pendamping" | Hasil H2 terasa janggal (ρ = −0,83). Dicek baris data per responden: mereka menjawab "menulis dulu = 5" dan "kemampuan naik karena AI = 1" | Non-pengguna dikeluarkan dari analisis pola (n = 23) | ρ menjadi −0,79. Pola tetap ada, sehingga temuan tidak disebabkan non-pengguna |
+| 2 | v0.1 | Apriani et al. (2025) disebut meneliti 102 mahasiswa | Membuka PDF lengkap, Tabel 5 | Yang dianalisis 50 (2 kelas @25) | Ditambah catatan kritis: uji statistik yang dilaporkan tampak dalam-kelompok, bukan antar-kelompok |
+| 3 | v0.1 | Jelson et al. (2025) ditulis n = 70 | Membandingkan versi arXiv | Versi revisi n = 77 | Ditambah temuan 19,5% esai sepenuhnya ditulis AI |
+| 4 | v0.1 | Kekhawatiran mahasiswa di Chan & Hu (2023) ditulis tanpa dicek | Membuka teks lengkap artikel | Dicocokkan; ditambah n = 399 | Klaim di pendahuluan menjadi spesifik |
+| 5 | v0.2 | Legenda grafik menutupi batang data | Melihat grafik hasil render | Legenda dipindah ke luar area plot | Grafik terbaca penuh |
+| 6 | v0.2 | Interpretasi H2: "pendamping memang tidak banyak terbantu AI" | Revisi dengan S-W02: klaim baru diuji terhadap literatur | Diganti dua penjelasan berbasis sumber: kualitas ≠ kemampuan, dan rasa percaya diri berlebih (Bastani et al., 2025) | Menjadi temuan utama ("paradoks persepsi") |
+| 7 | v1.0 | Zhao et al. (2024) disebut menemukan kekhawatiran "kehilangan suara pribadi" sebagai temuan utama | Membuka teks lengkap artikel | Tiga kekhawatiran utama ternyata: info tidak akurat, takut terdeteksi plagiarisme, dan ketergantungan. Kehilangan suara pribadi hanya disebut satu peserta | Ringkasan literatur dikoreksi |
+| 8 | v1.0 | Dewi (2024) dikutip tanpa jumlah responden | Membuka PDF lengkap | 151 mahasiswa (3 kelas bahasa Inggris, satu universitas). Ditemukan juga angka yang tidak konsisten antara teks dan tabel | Ditambah catatan kritis |
+| 9 | v1.0 | Kim, Lee, et al. dikutip sebagai terbitan 2025 dengan temuan umum "pola berbeda menurut AI literacy" | Mengecek data terbitan dan ringkasan temuan | Sudah terbit di vol. 38(1), 2026, hlm. 504–525. Mahasiswa dengan AI literacy tinggi justru lebih banyak berkolaborasi dengan AI, dan skor tulisannya lebih tinggi | Sitasi diperbarui; pembahasan diberi nuansa bahwa *cara* memakai lebih penting daripada *banyaknya* memakai |
+
+### Hasil data yang dipakai di draf final (agregat)
+
+- 25 responden dari 11 fakultas/sekolah; 23 pengguna AI.
+- Penggunaan AI untuk menulis draf berkorelasi dengan rendahnya kepercayaan diri menulis tanpa AI (ρ = −0,78; p < 0,001).
+- Kelompok "pengganti" (n = 4) paling yakin kemampuannya naik (5,00 dari 5), padahal kepercayaan diri menulis tanpa AI paling rendah (2,00).
+
+### Keterbatasan pengujian
+
+- Kasus ini satu draf dari satu penulis, jadi belum menunjukkan apakah proses yang sama berhasil untuk tulisan lain.
+- Revisi dilakukan dengan bantuan AI. Yang diuji adalah apakah **proses verifikasi** menangkap kesalahan, bukan kemampuan menulis tanpa AI.
+- Enam dari sembilan paper dicek ke teks lengkap. Tiga lainnya (Bastani et al.; Kosmyna et al.; Kim, Lee, et al.) dicocokkan dengan abstrak resmi karena teks lengkapnya tidak dapat diakses atau sangat panjang.
 
 ## TAIDA, nilai, dan dampak
-[ISI: perubahan kesadaran hingga tindakan, plus kualitas relasi.]
+
+| TAIDA | Bagi pengguna kasus ini |
+| --- | --- |
+| **Target** | Draf yang bisa dipertanggungjawabkan, bukan sekadar rapi |
+| **Attention** | Draf AI yang terlihat selesai ternyata mengandung 9 kesalahan, termasuk satu yang mengubah hasil analisis |
+| **Interest** | Kesalahan paling penting ditemukan karena hasilnya terasa janggal, bukan karena dicari secara khusus. Bertanya "kenapa hasilnya begini?" adalah keterampilan yang bisa dilatih |
+| **Desire** | Hipotesis yang patah (H2) justru menjadi temuan paling menarik. Revisi membuat tulisan lebih kuat, bukan sekadar lebih benar |
+| **Action** | Setelah draf AI jadi: (1) tandai status bukti setiap klaim, (2) cek paper kunci ke teks lengkap, (3) jalankan ulang analisis dan curigai hasil yang ekstrem, (4) catat setiap perubahan di tabel jejak |
+
+**Nilai bagi komunitas:** kasus ini menunjukkan alur kerja yang bisa ditiru mahasiswa lain. Tabel jejak perbaikan bisa dipakai sebagai templat.
+
+**Kualitas relasi:** kasus ini disusun Tim 05 dan ditinjau Tim 06. Prosesnya melatih memberi dan menerima kritik atas draf, sesuai tujuan K-W02 dan P-W02.
 
 ## Evaluasi dan tindak lanjut
-[ISI: bukti hasil, umpan balik, revisi berikutnya.]
+
+**Bukti hasil:** target kondisi B tercapai untuk semua ukuran di tabel target. Kesalahan nomor 1 adalah bukti terkuat bahwa revisi bertahap diperlukan: tanpa pengecekan ulang, draf akan menyajikan korelasi yang dibesar-besarkan.
+
+**Yang belum tercapai:**
+
+- Tiga paper baru dicocokkan dengan abstrak resmi, belum dengan teks lengkap.
+- Prompt P-W01 dan P-W02 belum dipakai dalam bentuk finalnya.
+
+**Tindak lanjut:**
+
+1. **[TODO – Dimas]** Setelah P-W01 dan P-W02 final, jalankan ulang tahap Act dan Learn dengan kedua prompt tersebut. Bandingkan kesalahan yang ditemukan prompt dengan tabel jejak di atas.
+2. **[TODO – Dimas]** Minta satu mahasiswa dari tim lain menerapkan empat langkah Action pada drafnya sendiri, lalu catat hasilnya.
+3. ~~Cek teks lengkap enam paper yang belum dicek~~ – **selesai (Grasella)**, hasilnya koreksi no. 7–9 di tabel jejak.
+4. **[TODO – Grasella + Rijal]** Tambahkan tabel jejak perbaikan sebagai templat di Learning Path Tema Writing.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** AI generatif dipakai untuk menyusun draf v0.1, mencari literatur, merancang kuesioner, menulis kode analisis dan grafik, serta membantu menyusun revisi.
+- **Pengecekan manusia:** angka hasil dicocokkan ulang dengan output notebook setelah perbaikan; tiga paper kunci dicek ke teks lengkap; semua DOI dicek bisa dibuka.
+- **Data yang tidak dibagikan:** data mentah survei dan jawaban terbuka responden tidak dipublikasikan. Responden mengisi survei secara anonim dan menyetujui data dipakai dalam bentuk ringkasan.
+- **Batasan:** kesalahan nomor 1 menunjukkan bahwa kode analisis buatan AI bisa berjalan tanpa error tetapi tetap salah secara logika. Output AI harus diperiksa dari sisi makna, bukan hanya dari "jalan atau tidaknya".
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** **[TODO – Rijal]** nama reviewer dari Tim 06
+- **Bukti uji:** tabel jejak perbaikan di atas; **[TODO – Dimas]** hasil uji pengguna (siapa yang mencoba, dari tim mana, langkah mana yang berhasil atau membingungkan)
+- **Hasil cek sumber (Grasella):** 6 paper sisa dicek. Teks lengkap: Zhao et al., Kim, Yu, et al., Dewi. Abstrak resmi: Bastani et al., Kosmyna et al. (preprint, belum peer-review), Kim, Lee, et al. Hasilnya 3 koreksi baru (no. 7–9) dan tidak ada sitasi palsu
+- **Temuan dan revisi:** **[TODO – Rijal]** komentar review; **[TODO – Grasella]** revisi yang dilakukan
+- **Tautan PR/Issue:** **[TODO – Grasella]** link PR setelah dibuat
+
+**Refleksi tim:** **[TODO – Grasella, Dimas, Rijal]** diisi bersama setelah review selesai
