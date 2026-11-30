@@ -169,6 +169,6 @@ Setelah draf v0.1 jadi, ada empat cara melanjutkan:
 - **Bukti uji:** tabel jejak perbaikan di atas; **[TODO – Dimas]** hasil uji pengguna (siapa yang mencoba, dari tim mana, langkah mana yang berhasil atau membingungkan)
 - **Hasil cek sumber (Grasella):** 6 paper sisa dicek. Teks lengkap: Zhao et al., Kim, Yu, et al., Dewi. Abstrak resmi: Bastani et al., Kosmyna et al. (preprint, belum peer-review), Kim, Lee, et al. Hasilnya 3 koreksi baru (no. 7–9) dan tidak ada sitasi palsu
 - **Temuan dan revisi:** **[TODO – Rijal]** komentar review; **[TODO – Grasella]** revisi yang dilakukan
-- **Tautan PR/Issue:** **[TODO – Grasella]** link PR setelah dibuat
+- **Tautan PR/Issue:** https://github.com/azral1962/kipp-triune-academic-commons/pull/2
 
 **Refleksi tim:** **[TODO – Grasella, Dimas, Rijal]** diisi bersama setelah review selesai
