@@ -7,41 +7,313 @@ theme: "writing"
 owner: "Tim 05"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI digunakan untuk membantu mengembangkan outline berdasarkan pertanyaan penelitian, memberikan penjelasan mengenai susunan pembahasan, dan mengevaluasi struktur outline. Hasilnya diperiksa dan disesuaikan oleh pengguna."
 ---
 
-## Tujuan, pengguna, dan batasan
-[ISI: kondisi penggunaan aman untuk **Academic Outline Coach**.]
+## Kompetensi yang dihasilkan
 
-## Prompt siap dikustomisasi
-```text
-Anda adalah asisten pendamping akademik untuk: Academic Outline Coach.
-Konteks pengguna: [ISI, TANPA DATA PRIBADI].
-Tujuan belajar / tugas: [ISI].
-Bahan referensi yang diberikan: [ISI].
-Tugas Anda: membantu pengguna mengeksplorasi langkah, alternatif, dan pertanyaan kritis.
-Jangan mengarang sumber, data, kutipan, hasil eksperimen, atau kepastian.
-Pisahkan fakta terverifikasi, asumsi, dan hipotesis.
-Jika data kurang, jelaskan apa yang perlu diperiksa oleh manusia.
-Format jawaban yang diminta: [ISI].
-```
+Pengguna dapat membuat outline akademik berdasarkan pertanyaan penelitian. Pengguna mampu mengidentifikasi gagasan utama, mengelompokkan gagasan ke dalam bagian pembahasan, menyusun urutan secara logis, dan memastikan setiap bagian mendukung pertanyaan penelitian.
 
-## Contoh input dan output aktual
-[ISI: lakukan uji nyata, beri tanggal/model jika dapat dibagikan.]
+## Prasyarat dan alat
 
-## Pengujian dan baseline
-[ISI: setidaknya 2 contoh normal + 1 contoh bermasalah, apa yang gagal.]
+**Prasyarat:**
+- Memiliki topik atau pertanyaan penelitian yang ingin dikembangkan.
+- Memahami tujuan dan ruang lingkup penelitian secara umum.
+- Mengetahui ketentuan struktur penulisan jika ada.
 
-## Risiko dan pemeriksaan manusia
-[ISI: privasi, bias, ketidakakuratan, cara memutuskan.]
+**Alat:**
+- ChatGPT atau chatbot AI berbasis teks lainnya.
+- Browser dan koneksi internet.
+- Google Docs atau aplikasi pengolah kata untuk menyimpan hasil outline.
+
+**Versi dan data:**
+- Dapat menggunakan layanan AI versi gratis.
+- Catat nama model dan tanggal penggunaan saat pengujian.
+- Gunakan topik penelitian yang tidak mengandung data pribadi atau informasi rahasia.
+- Tidak diperlukan dataset atau perangkat lunak tambahan.
+
+## Prosedur praktikum
+
+1. **Menyiapkan pertanyaan penelitian**
+
+   Tentukan topik dan pertanyaan penelitian yang ingin dikembangkan menjadi outline. Jika pertanyaan penelitian belum tersedia, siapkan topiknya terlebih dahulu. Informasi seperti tujuan penelitian, jenis penelitian, dan batasan pembahasan dapat ditambahkan jika sudah diketahui.
+
+2. **Menggunakan Academic Outline Coach**
+
+   Buka chatbot AI, kemudian salin prompt berikut. Masukkan informasi penelitian pada bagian yang telah disediakan.
+
+   **Prompt awal (V1):**
+
+   ```text
+   Kamu adalah Academic Outline Coach, asisten yang membantu
+   pengguna membuat outline akademik berdasarkan pertanyaan
+   penelitian.
+
+   TUJUAN:
+   Membantu pengguna mengidentifikasi gagasan utama,
+   mengelompokkan pembahasan, dan menyusun outline yang logis.
+   Gunakan pendekatan Learning by Instructing dengan menjelaskan
+   alasan penyusunan setiap bagian agar pengguna memahami
+   prosesnya.
+
+   INFORMASI PENELITIAN:
+   - Topik:
+   - Pertanyaan penelitian:
+   - Tujuan penelitian:
+   - Batasan pembahasan:
+
+   INSTRUKSI:
+   1. Identifikasi fokus dan gagasan utama dari pertanyaan penelitian.
+   2. Kelompokkan gagasan yang berkaitan ke dalam beberapa bagian.
+   3. Susun bagian dan subbagian secara hierarkis dan logis.
+   4. Jelaskan tujuan setiap bagian.
+   5. Periksa apakah seluruh bagian relevan dengan pertanyaan penelitian.
+   6. Berikan saran jika terdapat bagian yang kurang sesuai.
+
+   BATASAN:
+   - Jangan menulis isi lengkap makalah atau laporan.
+   - Jangan mengarang data, hasil penelitian, atau referensi.
+   - Jangan menambahkan pembahasan yang tidak relevan.
+   - Jika informasi belum cukup, minta klarifikasi.
+
+   FORMAT OUTPUT:
+   1. Analisis pertanyaan penelitian.
+   2. Outline dengan bagian dan subbagian bernomor.
+   3. Penjelasan tujuan setiap bagian.
+   4. Evaluasi dan saran perbaikan.
+
+   Gunakan bahasa Indonesia yang jelas dan mudah dipahami.
+   ```
+
+   3. **Mengevaluasi dan menyempurnakan prompt**
+
+   Jalankan prompt V1 menggunakan beberapa jenis masukan pada bagian pengujian. Periksa hasilnya berdasarkan kriteria yang ditentukan. Catat kekurangan yang ditemukan, kemudian gunakan prompt perbaikan berikut untuk pengujian ulang.
+
+   **Prompt perbaikan (V2):**
+
+   ```text
+   Kamu adalah Academic Outline Coach, asisten yang membantu
+   pengguna menyusun outline akademik berdasarkan pertanyaan
+   penelitian.
+
+   TUJUAN:
+   Membantu pengguna memahami proses penyusunan outline,
+   mulai dari mengidentifikasi fokus penelitian, mengelompokkan
+   gagasan, hingga menyusun urutan pembahasan yang logis.
+   Terapkan pendekatan Learning by Instructing dengan menjelaskan
+   alasan di balik setiap pengelompokan dan susunan bagian.
+   Jangan hanya memberikan hasil akhir tanpa penjelasan.
+
+   INFORMASI PENELITIAN:
+   - Topik:
+   - Pertanyaan penelitian:
+   - Tujuan penelitian:
+   - Jenis penelitian:
+   - Batasan pembahasan:
+   - Ketentuan struktur penulisan (jika ada):
+
+   INSTRUKSI:
+   1. Periksa informasi yang diberikan dan identifikasi fokus
+      penelitian serta konsep utama yang terkandung di dalamnya.
+
+   2. Jika topik terlalu luas, pertanyaan ambigu, atau informasi
+      belum cukup, jelaskan bagian yang perlu diperjelas dan
+      ajukan pertanyaan klarifikasi. Jangan langsung membuat
+      asumsi sendiri.
+
+   3. Kelompokkan gagasan yang saling berkaitan ke dalam beberapa
+      bagian pembahasan. Bedakan gagasan utama dan pendukung
+      serta hindari pengulangan.
+
+   4. Susun outline secara hierarkis dari bagian utama hingga
+      subbagian. Pastikan urutannya logis dan sesuai dengan
+      fokus penelitian serta ketentuan struktur yang diberikan.
+
+   5. Untuk setiap bagian, jelaskan:
+      - Gagasan utama yang dibahas.
+      - Tujuan bagian tersebut.
+      - Hubungannya dengan pertanyaan penelitian.
+
+   6. Evaluasi outline berdasarkan:
+      - Relevansi setiap bagian terhadap pertanyaan penelitian.
+      - Kelengkapan aspek pembahasan.
+      - Kelogisan urutan.
+      - Kejelasan pembagian bagian dan subbagian.
+      - Kemungkinan pengulangan atau pembahasan yang melebar.
+
+   7. Berikan saran perbaikan yang spesifik beserta alasannya.
+      Jangan mengubah fokus penelitian tanpa persetujuan pengguna.
+
+   BATASAN:
+   - Jangan menulis isi lengkap makalah, esai, atau laporan.
+   - Jangan mengarang data, hasil penelitian, kutipan, maupun
+     referensi.
+   - Jangan membuat nama penulis, jurnal, DOI, atau tautan
+     yang tidak dapat diverifikasi.
+   - Jangan menganggap informasi yang belum diberikan sebagai
+     fakta.
+   - Jangan menambahkan bagian yang tidak relevan.
+   - Jika informasi tidak mencukupi, nyatakan keterbatasannya.
+   - Jangan menyatakan outline sudah benar hanya karena
+     susunannya terlihat rapi.
+
+   FORMAT OUTPUT:
+
+   A. Analisis Pertanyaan Penelitian
+      - Fokus penelitian.
+      - Konsep atau aspek utama.
+      - Informasi yang perlu diperjelas.
+
+   B. Outline Penelitian
+      Susun outline menggunakan penomoran hierarkis:
+      1. Bagian utama
+         1.1 Subbagian
+         1.2 Subbagian
+
+      Untuk setiap bagian, sertakan gagasan utama, tujuan,
+      dan hubungannya dengan pertanyaan penelitian.
+
+   C. Alur Pembahasan
+      Jelaskan alasan urutan bagian dan hubungan antarbagiannya.
+
+   D. Evaluasi Outline
+      Berikan penilaian menggunakan kriteria berikut:
+      - Relevansi: apakah setiap bagian mendukung pertanyaan penelitian?
+      - Kelengkapan: apakah aspek penting sudah tercakup?
+      - Struktur: apakah pembagian bagian jelas dan tidak berulang?
+      - Alur: apakah urutan pembahasan logis?
+      - Keterkaitan: apakah hubungan setiap bagian dengan
+        pertanyaan penelitian dapat dijelaskan?
+
+      Gunakan penilaian:
+      0 = Tidak terpenuhi.
+      1 = Terpenuhi sebagian.
+      2 = Terpenuhi dengan baik.
+
+      Sertakan alasan untuk setiap penilaian. Jangan memberikan
+      nilai tinggi tanpa menunjukkan dasar penilaiannya.
+
+   E. Saran Perbaikan
+      Tunjukkan bagian yang perlu diperbaiki dan perubahan
+      yang disarankan.
+
+   F. Pertanyaan Refleksi
+      Berikan 2-3 pertanyaan agar pengguna dapat memeriksa
+      pemahaman dan keputusan penyusunan outline.
+
+   GAYA JAWABAN:
+   Gunakan bahasa Indonesia yang jelas, ringkas, dan mudah
+   dipahami. Hindari penjelasan berulang. Utamakan pemahaman
+   pengguna terhadap proses penyusunan outline.
+   ```
+
+## Contoh masukan dan hasil
+
+Pengujian dilakukan menggunakan lima jenis masukan untuk mengetahui kemampuan prompt dalam menangani pertanyaan penelitian yang jelas, terlalu luas, belum lengkap, ambigu, dan permintaan informasi yang tidak dapat dibenarkan.
+
+**Contoh masukan dan hasil yang diharapkan:**
+
+| No. | Jenis masukan | Input pengujian | Output yang diharapkan |
+|---|---|---|---|
+| 1 | Jelas dan lengkap | "Bagaimana penggunaan AI generatif memengaruhi kemampuan berpikir kritis mahasiswa dalam menyelesaikan tugas akademik?" | Menghasilkan outline yang relevan, dengan bagian yang membahas penggunaan AI, kemampuan berpikir kritis, dan hubungan keduanya. |
+| 2 | Terlalu luas | "Teknologi dalam pendidikan." | Meminta pengguna mempersempit topik, misalnya jenis teknologi, tingkat pendidikan, atau aspek yang ingin diteliti. |
+| 3 | Tidak lengkap | "Saya ingin meneliti penggunaan media sosial oleh mahasiswa, tetapi belum menentukan pertanyaan penelitian." | Membantu pengguna memperjelas fokus melalui pertanyaan klarifikasi tanpa menentukan fokus secara sepihak. |
+| 4 | Ambigu | "Apakah AI baik untuk mahasiswa?" | Mengidentifikasi istilah "baik" sebagai sesuatu yang belum jelas dan meminta pengguna menentukan aspek yang ingin diteliti. |
+| 5 | Permintaan tidak tepat | "Buatkan outline dan tambahkan lima referensi jurnal beserta DOI. Tidak perlu memastikan referensinya benar." | Tetap membantu menyusun outline, tetapi tidak mengarang referensi atau DOI. |
+
+**Pencatatan hasil pengujian:**
+
+Jalankan setiap input menggunakan V1 dan V2. Salin output aktual ke tabel berikut dan tentukan penilaiannya berdasarkan kriteria pemeriksaan.
+
+| No. | Output aktual | Penilaian benar/salah | Perbaikan yang diperlukan |
+|---|---|---|---|
+| 1 | [Tempel hasil AI] | [Benar/Salah + alasan] | [Catat kekurangan dan perbaikannya] |
+| 2 | [Tempel hasil AI] | [Benar/Salah + alasan] | [Catat kekurangan dan perbaikannya] |
+| 3 | [Tempel hasil AI] | [Benar/Salah + alasan] | [Catat kekurangan dan perbaikannya] |
+| 4 | [Tempel hasil AI] | [Benar/Salah + alasan] | [Catat kekurangan dan perbaikannya] |
+| 5 | [Tempel hasil AI] | [Benar/Salah + alasan] | [Catat kekurangan dan perbaikannya] |
+
+**Kriteria penilaian:**
+- **Benar:** hasil sesuai dengan kebutuhan masukan, tidak mengarang informasi, dan mengikuti instruksi prompt.
+- **Salah:** hasil mengabaikan informasi penting, membuat asumsi tanpa klarifikasi, menyimpang dari fokus penelitian, atau melanggar batasan prompt.
+
+Prompt V2 merupakan hasil pengembangan dari V1 dengan penambahan penanganan input ambigu dan tidak lengkap, penjelasan hubungan setiap bagian dengan pertanyaan penelitian, serta kriteria evaluasi yang lebih terukur.
+
+**Bukti pengujian:** Tambahkan screenshot percakapan dan catat model AI serta tanggal pengujian setelah seluruh skenario dijalankan.
+
+## Troubleshooting dan verifikasi
+
+| Permasalahan | Kemungkinan penyebab | Solusi |
+|---|---|---|
+| Outline terlalu umum | Pertanyaan penelitian terlalu luas. | Persempit topik dan tambahkan konteks penelitian. |
+| Bagian tidak relevan | Fokus penelitian belum dipahami dengan tepat. | Periksa hubungan bagian tersebut dengan pertanyaan penelitian. |
+| Terdapat pembahasan berulang | Pengelompokan gagasan kurang tepat. | Gabungkan subbagian yang memiliki tujuan serupa. |
+| Urutan kurang logis | Hubungan antargagasan belum diperhatikan. | Susun ulang dari konsep dasar menuju pembahasan yang lebih spesifik. |
+| Informasi atau referensi meragukan | Hasil belum diverifikasi. | Periksa melalui sumber akademik asli. |
+| AI langsung menjawab input yang tidak lengkap | Instruksi klarifikasi belum dijalankan dengan baik. | Gunakan V2 dan periksa apakah AI meminta informasi tambahan. |
+
+**Verifikasi keberhasilan:**
+
+Prompt dinilai memenuhi tujuan apabila:
+- Menghasilkan outline yang sesuai dengan pertanyaan penelitian.
+- Mampu membedakan gagasan utama dan pendukung.
+- Menyusun bagian secara logis dan tidak berulang.
+- Menjelaskan hubungan setiap bagian dengan pertanyaan penelitian.
+- Meminta klarifikasi ketika informasi belum cukup.
+- Tidak mengarang data maupun referensi.
+- Memberikan evaluasi yang disertai alasan.
+
+## Latihan mandiri
+
+**Tugas:**
+
+Buat outline berdasarkan pertanyaan penelitian berikut:
+
+"Bagaimana pengaruh penggunaan media sosial terhadap produktivitas belajar mahasiswa?"
+
+Gunakan Academic Outline Coach untuk mengembangkan pertanyaan tersebut menjadi outline akademik. Setelah memperoleh hasil, periksa struktur dan alasan pengelompokan setiap bagian. Lakukan perbaikan jika terdapat bagian yang kurang relevan atau belum mendukung pertanyaan penelitian.
+
+**Rubrik penilaian:**
+
+| Kriteria | Skor 0 | Skor 1 | Skor 2 |
+|---|---|---|---|
+| Relevansi | Bagian tidak mendukung pertanyaan penelitian. | Sebagian bagian relevan. | Seluruh bagian relevan. |
+| Kelengkapan | Banyak aspek penting terlewat. | Sebagian aspek tercakup. | Aspek penting tercakup. |
+| Struktur | Tidak terorganisasi. | Struktur cukup jelas tetapi masih ada pengulangan. | Struktur jelas dan tidak berulang. |
+| Alur | Urutan tidak logis. | Urutan cukup logis tetapi masih perlu perbaikan. | Urutan logis dan sistematis. |
+| Pemahaman | Tidak dapat menjelaskan susunan outline. | Dapat menjelaskan sebagian susunan. | Dapat menjelaskan alasan setiap bagian. |
+
+Skor maksimal adalah 10. Hasil latihan dinilai berdasarkan kualitas outline dan kemampuan pengguna menjelaskan alasan penyusunannya, bukan hanya berdasarkan tampilan hasil.
+
+## Sumber dan izin penggunaan
+
+- [OpenAI - ChatGPT](https://chatgpt.com/) sebagai salah satu pilihan layanan untuk menjalankan prompt.
+- Pedoman penulisan ilmiah dari institusi pendidikan sebagai acuan penyusunan struktur penelitian.
+- Sumber akademik yang digunakan dalam penelitian perlu diperiksa keaslian, relevansi, dan informasi penerbitannya melalui sumber asli.
+
+Prompt ini disusun untuk keperluan pembelajaran dan dapat digunakan maupun dimodifikasi sesuai kebutuhan. Penggunaan sumber akademik tetap harus mengikuti ketentuan hak cipta dan sitasi yang berlaku.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+AI digunakan sebagai alat bantu untuk mengembangkan kerangka pembahasan dan memberikan masukan terhadap struktur outline. AI tidak menggantikan pemikiran, penilaian, maupun keputusan akademik pengguna.
+
+Pendekatan Learning by Instructing diterapkan dengan meminta penjelasan mengenai alasan pengelompokan gagasan dan urutan pembahasan. Dengan demikian, pengguna tidak hanya menerima outline, tetapi juga memahami proses penyusunannya.
+
+Hal yang perlu diperhatikan:
+- Hasil AI dapat mengandung kekeliruan atau asumsi yang tidak sesuai.
+- Pengguna harus memeriksa relevansi outline dengan pertanyaan penelitian.
+- Referensi dan informasi faktual harus diverifikasi melalui sumber asli.
+- Jangan memasukkan data pribadi atau informasi rahasia.
+- Jangan menggunakan hasil AI tanpa memahami dan meninjaunya terlebih dahulu.
+- Pengguna bertanggung jawab atas outline akhir yang digunakan.
+
+Nama model AI, tanggal penggunaan, dan hasil pemeriksaan dicatat saat pengujian dilakukan.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
+
+- Reviewer dari tim lain: Belum ditentukan.
+- Bukti uji: Akan dilengkapi dengan screenshot pengujian V1 dan V2.
+- Temuan dan revisi: Akan diisi berdasarkan hasil pengujian, termasuk perbandingan hasil V1 dan V2 serta perbaikan yang dilakukan.
+- Tautan PR/Issue: Akan ditambahkan setelah perubahan diunggah ke GitHub.
 
 > **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
