@@ -16,13 +16,11 @@ Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) 
 
 | Nama | Tim | Peran | Tugas di C-W01 | Status |
 | --- | --- | --- | --- | --- |
-| Grasella | 05 | L/C | Menyusun case study; menyediakan kasus (draf capstone v0.1 → v1.0); membuka PR dan merapikan revisi dari review | Selesai; direvisi setelah review rekan |
+| Grasella | 05 | L/C | Menyusun case study; menyediakan kasus (draf capstone v0.1 → v1.0); membuka PR dan merapikan revisi dari review | Selesai (draf) |
 | Grasella | 05 | L/C | **Cek sumber:** mengecek 6 paper yang tersisa ke teks lengkap atau abstrak resmi, mencatat 3 koreksi baru (no. 7–9 di tabel jejak) | Selesai |
-| Dimas Nurizki Falah + Rijal Kholis Al-Ausath | 05+06 | C, L/C | **Uji pengguna:** minta minimal 2 mahasiswa dari tim tema lain (kode anonim U01, U02) mencoba 4 langkah di bagian TAIDA → Action pada tulisannya sendiri, lalu catat hasilnya di bagian Peer review | TODO |
+| Dimas Nurizki Falah | 05 | C | **Uji pengguna:** minta 1 mahasiswa dari tim lain mencoba 4 langkah di bagian TAIDA → Action pada tulisannya sendiri, lalu catat hasilnya di bagian Peer review | TODO |
 | Dimas Nurizki Falah | 05 | C | **Uji ulang dengan prompt:** setelah P-W01 dan P-W02 final, jalankan ulang tahap Act dan Learn, lalu bandingkan dengan tabel jejak perbaikan | TODO (menunggu P-W01 dan P-W02) |
-| Rijal Kholis Al-Ausath | 06 | L/C | **Review rekan** dari Tim 06 (pasangan penyusun) | Selesai (1 Desember 2026) |
-| Grasella + Rijal Kholis Al-Ausath | 05+06 | L/C | **Cari reviewer eksternal:** minta minimal 1 orang dari tim tema lain me-review file ini di PR | TODO |
-| Kezia Caren Cahyadi | 06 | C | Tidak dapat dihubungi selama pengerjaan; tugasnya dialihkan ke Dimas dan Rijal | – |
+| Rijal Kholis Al-Ausath | 06 | L/C | **Review independen** dari Tim 06: baca file ini, beri komentar di PR, isi nama reviewer dan temuan | TODO |
 | Grasella, Dimas, Rijal | 05+06 | L/C, C | **Refleksi tim** setelah review selesai | TODO |
 
 Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
@@ -99,7 +97,7 @@ Setelah draf v0.1 jadi, ada empat cara melanjutkan:
 | **P**erceive | Membaca draf v0.1 dengan K-W01: setiap klaim ditandai sebagai "ada bukti", "hanya dari abstrak", atau "hipotesis" | Sebagian besar klaim literatur berstatus "hanya dari abstrak"; argumen utama masih hipotesis |
 | **U**nderstand | Mengidentifikasi penyebab: draf disusun AI dari ringkasan sumber; belum ada data | Kebutuhan: data sendiri dan pengecekan teks lengkap |
 | **D**ecide | Memilih opsi C; menentukan urutan revisi (data dulu, lalu literatur, lalu pembahasan) | Rencana revisi 3 putaran |
-| **A**ct | v0.2: menambahkan hasil survei (25 responden). v1.0: memperbaiki analisis; mengecek keaslian dan isi 9 sumber mengikuti prinsip **K-W02** (6 ke teks lengkap, 3 ke abstrak resmi); merapikan alur pembahasan mengikuti langkah **S-W02** (koherensi dan argumentasi) | Dua versi baru, masing-masing dengan catatan perubahan |
+| **A**ct | v0.2: menambahkan hasil survei (25 responden). v1.0: memperbaiki analisis, mengecek 3 paper ke teks lengkap, menulis ulang pembahasan | Dua versi baru, masing-masing dengan catatan perubahan |
 | **L**earn | Membandingkan v0.1, v0.2, v1.0; mencatat setiap kesalahan, penyebab, dan cara menemukannya | Tabel jejak perbaikan di bawah |
 
 ### Tabel jejak perbaikan
@@ -154,9 +152,9 @@ Setelah draf v0.1 jadi, ada empat cara melanjutkan:
 **Tindak lanjut:**
 
 1. **[TODO – Dimas]** Setelah P-W01 dan P-W02 final, jalankan ulang tahap Act dan Learn dengan kedua prompt tersebut. Bandingkan kesalahan yang ditemukan prompt dengan tabel jejak di atas.
-2. **[TODO – Dimas + Rijal]** Minta minimal 2 mahasiswa dari tim tema lain (U01, U02) menerapkan empat langkah Action pada drafnya sendiri, lalu catat hasilnya.
+2. **[TODO – Dimas]** Minta satu mahasiswa dari tim lain menerapkan empat langkah Action pada drafnya sendiri, lalu catat hasilnya.
 3. ~~Cek teks lengkap enam paper yang belum dicek~~ – **selesai (Grasella)**, hasilnya koreksi no. 7–9 di tabel jejak.
-4. ~~Tambahkan tabel jejak perbaikan sebagai templat di Learning Path Tema Writing~~ – **selesai (Grasella)**, tabel jejak dipakai sebagai format tugas integratif di Learning Path.
+4. **[TODO – Grasella + Rijal]** Tambahkan tabel jejak perbaikan sebagai templat di Learning Path Tema Writing.
 
 ## Catatan penggunaan AI dan etika
 
@@ -167,16 +165,10 @@ Setelah draf v0.1 jadi, ada empat cara melanjutkan:
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer rekan (Tim 06):** Rijal Kholis Al-Ausath, Ketua Tim 06
-- **Reviewer eksternal (tim tema lain):** **[TODO – Grasella + Rijal]** nama dan tim reviewer
-- **Bukti uji:** tabel jejak perbaikan di atas; **[TODO – Dimas + Rijal]** hasil uji pengguna U01 dan U02 (tim asal, langkah yang dicoba, langkah yang berhasil atau membingungkan, saran)
+- **Reviewer dari tim lain:** **[TODO – Rijal]** nama reviewer dari Tim 06
+- **Bukti uji:** tabel jejak perbaikan di atas; **[TODO – Dimas]** hasil uji pengguna (siapa yang mencoba, dari tim mana, langkah mana yang berhasil atau membingungkan)
 - **Hasil cek sumber (Grasella):** 6 paper sisa dicek. Teks lengkap: Zhao et al., Kim, Yu, et al., Dewi. Abstrak resmi: Bastani et al., Kosmyna et al. (preprint, belum peer-review), Kim, Lee, et al. Hasilnya 3 koreksi baru (no. 7–9) dan tidak ada sitasi palsu
-- **Temuan dan revisi (review Rijal, 1 Desember 2026):**
-    1. *Isi rapi dan jelas; tabel 9 jejak perbaikan menunjukkan pengecekan sumber dan data secara nyata.* → Tidak perlu perubahan.
-    2. *Tambahkan Kezia Caren Cahyadi (Tim 06) ke tabel pembagian tugas.* → Ditambahkan dengan keterangan tidak dapat dihubungi selama pengerjaan; tugasnya dialihkan.
-    3. *Sebutkan K-W02 dan S-W02 secara eksplisit di langkah Act tabel PUDAL.* → Ditambahkan.
-    4. *Tulis nama AI bila perlu.* → Tetap ditulis "AI generatif" agar konsisten dengan artefak lain; perannya dirinci di bagian Catatan penggunaan AI dan etika.
-    5. *Review Tim 06 terhitung review rekan; perlu reviewer dari tema lain dan uji ke minimal 2 mahasiswa tim lain (U01, U02).* → Ditambahkan sebagai tugas di tabel pembagian tugas dan Evaluasi dan tindak lanjut.
+- **Temuan dan revisi:** **[TODO – Rijal]** komentar review; **[TODO – Grasella]** revisi yang dilakukan
 - **Tautan PR/Issue:** https://github.com/azral1962/kipp-triune-academic-commons/pull/2
 
 **Refleksi tim:** **[TODO – Grasella, Dimas, Rijal]** diisi bersama setelah review selesai

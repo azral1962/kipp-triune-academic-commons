@@ -4,21 +4,41 @@ title: "Alur Belajar — AI for Academic Writing"
 
 # AI for Academic Writing
 
-**Durasi:** [ISI estimasi] · **Tingkat:** [ISI] · **Status:** DRAFT
+**Durasi:** ± 6–8 jam (3 sesi @ 2–3 jam) · **Tingkat:** Dasar–menengah (mahasiswa S1 tahun 1–3) · **Status:** DRAFT
+
+Alur belajar ini membantu mahasiswa menulis karya akademik dengan AI sebagai **pendamping**, bukan pengganti. Peserta belajar menyusun argumen dan outline sendiri, memakai AI untuk bertanya dan meminta kritik, lalu merevisi draf dengan jejak perbaikan yang bisa diperiksa orang lain. Alurnya mengikuti siklus PUDAL: **Perceive → Understand → Decide → Act → Learn**.
 
 ## Sasaran kompetensi
-[ISI satu unjuk kemampuan yang dapat diperiksa oleh rekan.]
+
+Setelah menyelesaikan alur ini, peserta mampu **menyusun dan merevisi satu tulisan akademik pendek (±800–1.500 kata) dengan bantuan AI**, sehingga setiap klaimnya didukung bukti yang dapat ditelusuri dan penggunaan AI dinyatakan secara jujur.
+
+Kompetensi ini dapat diperiksa teman sebaya melalui lima indikator:
+
+| No | Indikator yang dapat diperiksa | Bukti yang dikumpulkan |
+| --- | --- | --- |
+| 1 | Pertanyaan penelitian diturunkan menjadi outline dengan satu tesis dan minimal tiga klaim pendukung | Outline v1 dan v2 |
+| 2 | Setiap klaim memiliki bukti (sumber atau data) dan penalaran yang menghubungkan keduanya | Draf dengan penanda klaim–bukti–penalaran |
+| 3 | Semua sitasi dapat dibuka (DOI atau laman resmi) dan isinya cocok dengan klaim | Tabel cek sitasi |
+| 4 | Draf direvisi minimal satu kali berdasarkan kritik (AI dan/atau teman), dan setiap perubahan dicatat | Tabel jejak perbaikan |
+| 5 | Penggunaan AI dinyatakan sesuai perannya (untuk apa, apa yang dicek sendiri) | Pernyataan penggunaan AI |
 
 ## Prasyarat
-[ISI]
+
+- Pernah menulis tugas berbentuk esai, makalah, atau laporan (minimal satu).
+- Memiliki satu topik atau pertanyaan penelitian untuk dikerjakan sepanjang alur. Boleh dari tugas mata kuliah yang sedang berjalan.
+- Memiliki akses ke satu chatbot AI generatif (versi gratis cukup).
+- Mampu mencari artikel ilmiah melalui Google Scholar atau portal perpustakaan.
+- Tidak perlu kemampuan pemrograman.
 
 ## TAIDA sebagai perjalanan pengguna
 
-1. **Target** — [ISI perubahan kompetensi yang terukur].
-2. **Attention** — [ISI masalah atau contoh yang menarik].
-3. **Interest** — [ISI relevansi bagi pengguna].
-4. **Desire** — [ISI manfaat yang realistis].
-5. **Action** — [ISI latihan/unjuk kinerja dan refleksi].
+| Tahap | Yang dialami pengguna | Artefak yang menjawab |
+| --- | --- | --- |
+| **Target** | "Saya ingin tulisan saya rapi **dan** benar-benar milik saya, bukan sekadar hasil salin dari AI." Pengguna menetapkan satu tulisan yang akan diselesaikan dan lima indikator di atas sebagai ukuran berhasil. | Sasaran kompetensi |
+| **Attention** | Pengguna melihat bukti bahwa draf AI yang terlihat selesai ternyata menyimpan kesalahan: case study C-W01 mencatat 9 kesalahan pada satu draf, termasuk satu yang mengubah hasil analisis. | C-W01 (dibaca singkat di awal) |
+| **Interest** | Pengguna memahami **kenapa** hal itu terjadi: kualitas tulisan berbeda dengan kemampuan menulis, dan argumen yang kuat butuh klaim, bukti, dan penalaran. Pengguna juga belajar batas aman memakai AI dan cara menyitasi. | K-W01, K-W02 |
+| **Desire** | Pengguna mencoba sendiri dan merasakan hasilnya: outline dari pertanyaannya sendiri, AI yang **bertanya** alih-alih menjawab, dan kritik yang menunjukkan klaim tanpa bukti. Tulisan terasa lebih kuat sekaligus tetap miliknya. | S-W01, P-W01, S-W02, P-W02 |
+| **Action** | Pengguna menyelesaikan tugas integratif: menulis, merevisi dengan jejak perbaikan, mengecek sitasi, menyatakan penggunaan AI, lalu meminta review teman. | Asesmen di bawah; C-W01 sebagai contoh |
 
 ## Urutan artefak
 
@@ -30,8 +50,80 @@ title: "Alur Belajar — AI for Academic Writing"
 - [P-W02 — Critical Writing Reviewer](../topics/03-academic-writing/03-ai-prompts/03-03-02-p-w02.qmd)
 - [C-W01 — Revisi draf dengan jejak perbaikan](../topics/03-academic-writing/04-case-studies/03-04-01-c-w01.qmd)
 
+### Cara memakai artefak dalam siklus PUDAL
+
+```{mermaid}
+flowchart LR
+  P["Perceive<br/>Baca C-W01<br/>Kenali masalah tulisanmu"] --> U["Understand<br/>K-W01 · K-W02"]
+  U --> D["Decide<br/>S-W01 + P-W01<br/>Susun outline"]
+  D --> A["Act<br/>Tulis draf<br/>S-W02 + P-W02<br/>Revisi"]
+  A --> L["Learn<br/>Jejak perbaikan<br/>Cek sitasi · Review teman"]
+  L -. "belum memuaskan" .-> U
+```
+
+| Sesi | Tahap PUDAL | Artefak | Yang dilakukan peserta | Output | Waktu |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Perceive** | C-W01 (bagian Masalah dan Tabel jejak perbaikan) | Membaca contoh kesalahan pada draf AI, lalu menuliskan satu masalah menulis yang paling sering dialami sendiri | Catatan masalah (3–5 kalimat) | 20 menit |
+| 1 | **Understand** | K-W01 | Mempelajari struktur karya ilmiah dan pola klaim–bukti–penalaran; mengerjakan latihan pemahaman | Jawaban latihan K-W01 | 45 menit |
+| 1 | **Understand** | K-W02 | Mempelajari aturan sitasi, integritas, dan cara menyatakan penggunaan AI | Jawaban latihan K-W02 | 45 menit |
+| 2 | **Decide** | S-W01 | Mengubah pertanyaan penelitian sendiri menjadi tesis dan outline mengikuti langkah S-W01 **tanpa AI dulu** | Outline v1 | 40 menit |
+| 2 | **Decide** | P-W01 | Memakai Academic Outline Coach untuk menguji outline v1. AI bertanya dan memberi masukan, peserta yang memutuskan | Outline v2 + catatan masukan yang diterima/ditolak | 30 menit |
+| 2–3 | **Act** | S-W02 | Menulis draf dari outline v2, lalu merevisi paragraf untuk koherensi dan kekuatan argumen | Draf v1 | 90 menit |
+| 3 | **Act** | P-W02 | Meminta Critical Writing Reviewer menandai klaim tanpa bukti, lompatan logika, dan bagian yang tidak koheren; memverifikasi setiap saran | Draf v2 | 40 menit |
+| 3 | **Learn** | C-W01 (Tabel jejak perbaikan sebagai templat), K-W02 | Mengisi tabel jejak perbaikan, mengecek setiap sitasi, menulis pernyataan penggunaan AI, lalu meminta review teman | Paket tugas integratif | 45 menit |
+
+**Aturan jalan:** urutan K → S → P disengaja. Peserta selalu mencoba sendiri dulu (S) sebelum meminta bantuan AI (P). Urutan ini menjaga agar AI berperan sebagai pendamping, bukan pengganti.
+
 ## Asesmen dan umpan balik
-[ISI tugas integratif dan rubrik; tautkan forum/PR hasil uji.]
+
+### Tugas integratif
+
+Peserta mengumpulkan satu paket berisi:
+
+1. Pertanyaan penelitian, outline v1 (tanpa AI), dan outline v2 (setelah P-W01).
+2. Draf akhir (±800–1.500 kata) dengan minimal tiga sumber terverifikasi.
+3. Tabel jejak perbaikan berisi minimal tiga perubahan, dengan format kolom: *No · Versi · Masalah · Cara ditemukan · Perbaikan · Dampak* (lihat C-W01).
+4. Tabel cek sitasi: setiap sumber, tautan DOI atau laman resmi, dan apakah isinya cocok dengan klaim.
+5. Pernyataan penggunaan AI (2–4 kalimat) sesuai panduan K-W02.
+
+### Rubrik
+
+| Kriteria | 4 – Sangat baik | 3 – Baik | 2 – Cukup | 1 – Perlu perbaikan |
+| --- | --- | --- | --- | --- |
+| **Struktur dan argumen** (K-W01, S-W01) | Tesis jelas; semua klaim punya bukti dan penalaran; alur antarbagian runtut | Tesis jelas; sebagian besar klaim didukung bukti | Tesis ada, tetapi beberapa klaim tidak didukung | Tesis tidak jelas; klaim tanpa bukti |
+| **Integritas sumber** (K-W02) | Semua sitasi bisa dibuka dan cocok dengan klaim | Satu sitasi kurang tepat | Beberapa sitasi tidak dicek | Ada sitasi yang tidak ada atau tidak cocok |
+| **Proses revisi** (S-W02, P-W02, C-W01) | ≥ 3 perubahan bermakna tercatat lengkap, termasuk saran AI yang ditolak beserta alasannya | 3 perubahan tercatat | Perubahan tercatat tetapi dangkal (ejaan/gaya saja) | Tidak ada jejak perbaikan |
+| **Penggunaan AI** (P-W01, P-W02, K-W02) | AI dipakai sebagai pendamping; outline v1 ditulis sendiri; pernyataan AI akurat dan spesifik | AI sebagai pendamping; pernyataan AI umum | Sebagian tulisan disalin dari AI tanpa diolah | AI menulis sebagian besar isi; pernyataan tidak sesuai |
+| **Kepemilikan tulisan** | Peserta dapat menjelaskan ulang isi dan alasan setiap revisi tanpa melihat teks | Dapat menjelaskan sebagian besar | Kesulitan menjelaskan beberapa bagian | Tidak dapat menjelaskan isi tulisannya |
+
+**Skor:** total 5–20. Kompetensi dianggap tercapai bila skor ≥ 14 **dan** tidak ada kriteria bernilai 1.
+
+### Umpan balik
+
+- **Review teman:** setiap peserta me-review satu paket milik teman memakai rubrik di atas, dan menulis minimal satu komentar per kriteria.
+- **Uji penjelasan ulang:** reviewer menanyakan dua pertanyaan tentang isi tulisan. Penulis menjawab tanpa melihat teks. Hasilnya dipakai untuk kriteria *Kepemilikan tulisan*.
+- **Di portal:** umpan balik terhadap artefak alur ini (bagian yang membingungkan, contoh yang kurang) disampaikan melalui Issue atau komentar Pull Request di repositori, dengan menyebut ID artefaknya.
 
 ## Bukti penggunaan
-[ISI penguji, hasil, revisi, dan batasan.]
+
+| Bukti | Status | Tautan |
+| --- | --- | --- |
+| Case study C-W01: satu draf direvisi tiga kali (v0.1 → v0.2 → v1.0) dengan 9 perbaikan tercatat | Ada; menunggu review Tim 06 | [PR #2](https://github.com/azral1962/kipp-triune-academic-commons/pull/2) |
+| Uji alur oleh pengguna dari tim lain (minimal 1 orang menjalankan Sesi 1–3 atau bagian Action) | **[TODO – Rijal + Dimas]** | – |
+| Hasil review rubrik terhadap paket tugas penguji | **[TODO – Rijal + Dimas]** | – |
+| Revisi alur berdasarkan masukan penguji | **[TODO – Grasella + Rijal]** | – |
+
+**Format catatan uji (diisi penguji):** nama/tim penguji · sesi yang dijalankan · berapa lama · bagian yang membingungkan · skor rubrik · saran perbaikan.
+
+### Keterbatasan
+
+- Durasi dan urutan sesi masih berupa estimasi dan perlu dikonfirmasi lewat uji pengguna.
+- Saat alur ini disusun, artefak K, S, dan P masih berstatus draf. Langkah di tabel PUDAL perlu disesuaikan lagi dengan isi final tiap artefak.
+- Rubrik belum diuji keandalannya (misalnya, apakah dua reviewer memberi skor yang sama untuk satu paket).
+- Alur ini dirancang untuk tulisan pendek. Untuk tugas akhir atau skripsi, langkah S-W01 dan S-W02 perlu diulang per bab.
+
+## Tim penyusun
+
+Disusun oleh **Grasella** (Leader Tim 05) dan **Rijal Kholis Al-Ausath** (Leader Tim 06), berdasarkan artefak Tim 05 (Faiq, Nathanael, Michelle, Dimas) dan Tim 06 (Rizqi, Omerio, Davindra).
+
+**Catatan penggunaan AI:** AI generatif dipakai untuk membantu menyusun struktur alur, tabel PUDAL, dan rubrik. Isi telah disesuaikan dengan register artefak dan case study C-W01.
