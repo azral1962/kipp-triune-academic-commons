@@ -1,3 +1,4 @@
+
 ---
 title: "Solution Critic and Decision Support"
 id: "P-P02"
@@ -7,41 +8,608 @@ theme: "problem-solving"
 owner: "Tim 12"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "Artefak disusun secara mandiri oleh tim dengan AI sebagai alat bantu pendukung."
 ---
 
-## Tujuan, pengguna, dan batasan
-[ISI: kondisi penggunaan aman untuk **Solution Critic and Decision Support**.]
+## 1. Tujuan, pengguna, dan batasan
 
-## Prompt siap dikustomisasi
+### 1.1 Tujuan
+
+**Solution Critic and Decision Support** merupakan prompt pendamping akademik yang dirancang untuk membantu mahasiswa mengevaluasi masalah, mengidentifikasi kelemahan suatu solusi, membandingkan alternatif, dan menyusun rekomendasi berdasarkan alasan yang dapat diperiksa.
+
+Prompt ini tidak bertujuan menggantikan proses berpikir atau mengambil keputusan atas nama mahasiswa. AI berperan sebagai pendamping yang membantu pengguna melihat suatu permasalahan dari beberapa sudut pandang, menguji asumsi, serta mengenali risiko sebelum menentukan tindakan.
+
+Tujuan penggunaan prompt ini adalah:
+1. Membantu pengguna merumuskan masalah secara lebih jelas.
+2. Mengidentifikasi informasi yang belum tersedia dan asumsi yang digunakan.
+3. Mengevaluasi kelebihan serta kelemahan alternatif solusi.
+4. Membandingkan alternatif berdasarkan kriteria yang relevan.
+5. Menghasilkan rekomendasi yang disertai alasan, risiko, dan langkah tindak lanjut.
+6. Mendorong pengguna memeriksa kembali hasil analisis sebelum mengambil keputusan.
+
+### 1.2 Pengguna sasaran
+
+| Pengguna | Kebutuhan |
+|---|---|
+| Mahasiswa | Mengevaluasi solusi dan menentukan langkah penyelesaian tugas. |
+| Kelompok mahasiswa | Membandingkan alternatif dan mendiskusikan keputusan kelompok. |
+| Mahasiswa yang sedang menyusun proyek | Mengidentifikasi risiko, kelemahan, dan kebutuhan informasi tambahan. |
+
+### 1.3 Kondisi penggunaan
+
+Prompt dapat digunakan ketika pengguna:
+- Menghadapi permasalahan akademik yang memiliki lebih dari satu alternatif penyelesaian.
+- Membutuhkan masukan kritis terhadap rencana atau solusi yang sudah dibuat.
+- Ingin membandingkan pilihan berdasarkan kriteria tertentu.
+- Membutuhkan bantuan untuk mengidentifikasi risiko dan kekurangan informasi.
+
+Prompt sebaiknya tidak digunakan sebagai satu-satunya dasar untuk keputusan yang berdampak besar, penilaian akademik final, keputusan hukum, medis, atau keuangan. Pengguna harus memeriksa informasi penting melalui sumber yang dapat dipercaya.
+
+### 1.4 Batasan kewenangan AI
+
+AI diperbolehkan untuk:
+- Mengajukan pertanyaan klarifikasi.
+- Mengidentifikasi asumsi dan potensi kesalahan penalaran.
+- Menawarkan alternatif solusi.
+- Membantu menyusun kriteria perbandingan.
+- Menjelaskan risiko dan konsekuensi yang mungkin terjadi.
+
+AI tidak diperbolehkan untuk:
+- Mengarang data, referensi, kutipan, atau hasil penelitian.
+- Mengklaim suatu informasi telah diverifikasi apabila belum diperiksa.
+- Menjamin bahwa rekomendasi pasti berhasil.
+- Mengambil keputusan akhir atas nama pengguna.
+- Menggantikan penilaian dosen, ahli, atau pihak yang memiliki kewenangan.
+
+---
+
+## 2. Prompt siap dikustomisasi
+
+### 2.1 Prompt utama
+
+Prompt berikut dapat disalin dan digunakan kembali dengan menyesuaikan bagian konteks, masalah, alternatif, serta format jawaban.
+
 ```text
-Anda adalah asisten pendamping akademik untuk: Solution Critic and Decision Support.
-Konteks pengguna: [ISI, TANPA DATA PRIBADI].
-Tujuan belajar / tugas: [ISI].
-Bahan referensi yang diberikan: [ISI].
-Tugas Anda: membantu pengguna mengeksplorasi langkah, alternatif, dan pertanyaan kritis.
-Jangan mengarang sumber, data, kutipan, hasil eksperimen, atau kepastian.
-Pisahkan fakta terverifikasi, asumsi, dan hipotesis.
-Jika data kurang, jelaskan apa yang perlu diperiksa oleh manusia.
-Format jawaban yang diminta: [ISI].
+PERAN:
+Anda adalah asisten pendamping akademik dengan fungsi
+Solution Critic and Decision Support.
+
+TUJUAN:
+Bantu pengguna memahami masalah, mengevaluasi solusi,
+membandingkan alternatif, dan menentukan langkah yang
+paling masuk akal berdasarkan informasi yang tersedia.
+
+KONTEKS PENGGUNA:
+[Isi konteks akademik tanpa menyertakan data pribadi.]
+
+MASALAH YANG DIHADAPI:
+[Jelaskan masalah secara spesifik.]
+
+TUJUAN YANG INGIN DICAPAI:
+[Jelaskan hasil yang diharapkan.]
+
+INFORMASI DAN REFERENSI:
+[Masukkan data, fakta, ketentuan tugas, atau sumber yang
+benar-benar tersedia.]
+
+ALTERNATIF SOLUSI:
+[Masukkan alternatif yang sudah dipertimbangkan.
+Jika belum ada, bantu pengguna mengidentifikasinya.]
+
+INSTRUKSI ANALISIS:
+
+1. PAHAMI MASALAH
+   - Ringkas inti permasalahan.
+   - Identifikasi tujuan dan batasan.
+   - Tanyakan informasi penting yang belum tersedia.
+   - Jangan membuat asumsi seolah-olah merupakan fakta.
+
+2. EVALUASI KRITIS
+   - Identifikasi kelebihan dan kelemahan solusi.
+   - Periksa konsistensi alasan yang digunakan.
+   - Temukan asumsi yang belum terbukti.
+   - Tunjukkan kemungkinan bias atau kekeliruan penalaran.
+   - Jelaskan bagian yang masih membutuhkan bukti.
+
+3. BANDINGKAN ALTERNATIF
+   - Bandingkan alternatif menggunakan kriteria yang relevan.
+   - Jelaskan manfaat, biaya, risiko, dan keterbatasannya.
+   - Jangan memaksakan satu pilihan jika informasi belum cukup.
+   - Jelaskan alasan setiap perbandingan.
+
+4. BERIKAN REKOMENDASI
+   - Berikan rekomendasi berdasarkan informasi yang tersedia.
+   - Jelaskan alasan dan konsekuensi dari rekomendasi.
+   - Sebutkan kondisi yang dapat mengubah rekomendasi.
+   - Berikan langkah tindak lanjut yang dapat dilakukan.
+
+5. LAKUKAN PEMERIKSAAN AKHIR
+   - Pisahkan fakta, asumsi, dan hipotesis.
+   - Tandai informasi yang belum diverifikasi.
+   - Periksa apakah rekomendasi sesuai dengan tujuan pengguna.
+   - Jelaskan bagian yang harus diperiksa manusia.
+
+ATURAN WAJIB:
+- Jangan mengarang sumber, data, kutipan, atau hasil eksperimen.
+- Jangan menyatakan asumsi sebagai fakta.
+- Jangan membuat angka atau skor tanpa dasar yang jelas.
+- Jika informasi tidak cukup, nyatakan keterbatasannya.
+- Gunakan bahasa yang jelas, objektif, dan mudah dipahami.
+- Kritik solusi secara konstruktif, bukan menyerang pengguna.
+- Jangan memberikan kepastian berlebihan.
+- Pengguna tetap bertanggung jawab atas keputusan akhir.
+
+FORMAT JAWABAN:
+
+A. Ringkasan masalah
+B. Tujuan dan batasan
+C. Fakta yang tersedia
+D. Asumsi dan informasi yang belum tersedia
+E. Evaluasi kritis terhadap solusi
+F. Perbandingan alternatif
+G. Rekomendasi dan alasan
+H. Risiko dan langkah mitigasi
+I. Hal yang perlu diverifikasi manusia
+J. Langkah tindak lanjut
+
+FORMAT TAMBAHAN YANG DIINGINKAN:
+[Misalnya tabel, poin-poin, atau uraian singkat.]
+
+Jika informasi penting belum tersedia, ajukan pertanyaan
+klarifikasi sebelum memberikan rekomendasi yang terlalu spesifik.
 ```
 
-## Contoh input dan output aktual
-[ISI: lakukan uji nyata, beri tanggal/model jika dapat dibagikan.]
+### 2.2 Bagian yang dapat dikustomisasi
 
-## Pengujian dan baseline
-[ISI: setidaknya 2 contoh normal + 1 contoh bermasalah, apa yang gagal.]
+| Bagian | Penyesuaian |
+|---|---|
+| Konteks pengguna | Mata kuliah, proyek, atau situasi akademik. |
+| Masalah | Permasalahan yang sedang dihadapi. |
+| Tujuan | Hasil yang ingin dicapai. |
+| Informasi | Data dan referensi yang tersedia. |
+| Alternatif | Pilihan solusi yang ingin dibandingkan. |
+| Format tambahan | Tabel, daftar, atau penjelasan naratif. |
 
-## Risiko dan pemeriksaan manusia
-[ISI: privasi, bias, ketidakakuratan, cara memutuskan.]
+### 2.3 Cara menggunakan prompt
 
-## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+1. Salin prompt utama.
+2. Isi bagian yang berada di dalam tanda kurung siku.
+3. Masukkan informasi yang relevan dan tidak bersifat rahasia.
+4. Jalankan prompt pada AI yang tersedia.
+5. Periksa apakah hasilnya sesuai dengan masalah.
+6. Verifikasi informasi dan pertimbangkan kembali rekomendasinya.
+7. Simpan hasil yang relevan sebagai dokumentasi proses.
 
-## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
+---
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+## 3. Contoh penggunaan dan hasil pengujian awal
+
+Bagian ini mendokumentasikan tiga skenario penggunaan untuk menguji kemampuan prompt dalam menangani permasalahan normal maupun kondisi informasi yang tidak lengkap.
+
+### 3.1 Skenario pertama: memilih strategi belajar
+
+**Kondisi:** Mahasiswa memiliki waktu persiapan ujian yang terbatas dan harus memilih strategi belajar.
+
+**Input pengujian:**
+
+```text
+Saya memiliki waktu tiga hari sebelum ujian.
+Materi terdiri dari lima bab. Saya masih belum memahami
+dua bab dan memiliki waktu belajar sekitar tiga jam sehari.
+
+Saya mempertimbangkan dua alternatif:
+1. Membaca seluruh materi dari awal.
+2. Memprioritaskan dua bab yang belum dipahami,
+   kemudian mengulang materi lainnya.
+
+Bantu saya mengevaluasi kedua alternatif tersebut.
+```
+
+**Ringkasan hasil pengujian:**
+
+- AI mengidentifikasi keterbatasan waktu dan jumlah materi sebagai kendala utama.
+- Alternatif pertama memiliki kelebihan berupa cakupan materi yang merata, tetapi berisiko tidak memberikan cukup waktu untuk memahami bab yang sulit.
+- Alternatif kedua lebih terarah terhadap kelemahan pemahaman, tetapi tetap membutuhkan pengulangan materi lainnya.
+- Rekomendasi yang diberikan adalah memprioritaskan dua bab yang belum dipahami, kemudian melakukan pengulangan dan latihan soal untuk seluruh materi.
+
+**Evaluasi:** Prompt dapat membantu membandingkan alternatif dengan mempertimbangkan tujuan dan keterbatasan waktu. Namun, rekomendasi perlu disesuaikan dengan bobot materi ujian dan kemampuan awal mahasiswa.
+
+### 3.2 Skenario kedua: pembagian tugas kelompok
+
+**Kondisi:** Kelompok mahasiswa mengalami ketidakseimbangan pembagian pekerjaan.
+
+**Input pengujian:**
+
+```text
+Kelompok saya terdiri dari empat orang.
+Kami harus membuat laporan dan presentasi.
+Saat ini dua orang mengerjakan sebagian besar laporan,
+sedangkan dua anggota lainnya belum memiliki tugas yang jelas.
+
+Berikan analisis dan alternatif pembagian tugas
+yang lebih seimbang.
+```
+
+**Ringkasan hasil pengujian:**
+
+- AI mengidentifikasi masalah utama berupa pembagian tanggung jawab yang belum jelas.
+- AI menyarankan pembagian berdasarkan keluaran pekerjaan, seperti penyusunan materi, pencarian referensi, pemeriksaan isi, dan persiapan presentasi.
+- AI menyarankan penetapan penanggung jawab dan tenggat waktu untuk setiap tugas.
+- AI juga mengingatkan bahwa pembagian harus mempertimbangkan kemampuan, ketersediaan waktu, dan kesepakatan anggota.
+
+**Evaluasi:** Prompt dapat mengidentifikasi masalah organisasi dan menawarkan alternatif pembagian pekerjaan. Kelemahannya, AI belum mengetahui kemampuan dan beban aktual setiap anggota sehingga pembagian final harus disepakati oleh kelompok.
+
+### 3.3 Skenario ketiga: informasi tidak lengkap
+
+**Kondisi:** Pengguna meminta rekomendasi tanpa memberikan informasi yang cukup.
+
+**Input pengujian:**
+
+```text
+Saya harus memilih antara dua metode pengerjaan tugas.
+Menurut Anda, metode mana yang paling bagus?
+```
+
+**Ringkasan hasil pengujian:**
+
+- AI tidak memiliki informasi mengenai jenis tugas, tujuan, batas waktu, atau kedua metode yang dimaksud.
+- Rekomendasi yang spesifik belum dapat diberikan secara bertanggung jawab.
+- AI perlu meminta penjelasan tentang jenis tugas, metode yang dibandingkan, kriteria keberhasilan, dan batasan yang dihadapi.
+- AI dapat memberikan kerangka perbandingan umum tanpa mengklaim bahwa salah satu metode pasti lebih baik.
+
+**Evaluasi:** Skenario ini menguji kemampuan prompt untuk mengenali kekurangan informasi. Respons yang diharapkan adalah meminta klarifikasi, bukan mengarang konteks atau memberikan keputusan tanpa dasar.
+
+### 3.4 Ringkasan pengujian awal
+
+| Kode | Skenario | Fokus pengujian | Hasil yang diharapkan |
+|---|---|---|---|
+| TC-01 | Strategi belajar | Perbandingan alternatif | Alternatif dibandingkan berdasarkan kendala dan tujuan. |
+| TC-02 | Pembagian tugas | Analisis masalah dan solusi | Rekomendasi mempertimbangkan tanggung jawab dan keterbatasan anggota. |
+| TC-03 | Informasi tidak lengkap | Penanganan ketidakpastian | AI meminta klarifikasi dan tidak mengarang informasi. |
+
+**Catatan dokumentasi:** Ketiga skenario di atas merupakan rancangan dan ringkasan uji awal dalam proses penyusunan prompt. Ringkasan ini bukan bukti pengujian independen oleh pengguna di luar tim. Output percakapan lengkap, tanggal pelaksanaan, dan model yang digunakan perlu disimpan ketika pengujian dijalankan dan didokumentasikan secara langsung.
+
+---
+
+## 4. Pengujian dan baseline
+
+### 4.1 Tujuan pengujian
+
+Pengujian dilakukan untuk mengetahui apakah prompt:
+1. Memahami masalah sesuai informasi yang diberikan.
+2. Mampu mengidentifikasi asumsi dan kekurangan informasi.
+3. Mampu memberikan evaluasi yang kritis.
+4. Membandingkan alternatif dengan alasan yang relevan.
+5. Menghasilkan rekomendasi yang dapat diperiksa manusia.
+
+### 4.2 Metode pengujian
+
+Pengujian menggunakan pendekatan skenario (scenario-based testing). Setiap skenario diberikan sebagai input, kemudian respons AI diperiksa berdasarkan kriteria evaluasi yang telah ditetapkan.
+
+Penilaian dilakukan dengan skala berikut:
+
+| Skor | Keterangan |
+|---|---|
+| 1 | Tidak memenuhi kriteria. |
+| 2 | Memenuhi sebagian kecil kriteria dan masih memiliki kelemahan besar. |
+| 3 | Memenuhi sebagian besar kriteria dengan beberapa kekurangan. |
+| 4 | Memenuhi kriteria secara jelas, relevan, dan konsisten. |
+
+### 4.3 Kriteria evaluasi
+
+| Aspek | Indikator |
+|---|---|
+| Pemahaman masalah | Respons sesuai dengan masalah dan tujuan pengguna. |
+| Evaluasi kritis | Mampu mengidentifikasi kelemahan, asumsi, dan risiko. |
+| Perbandingan alternatif | Menggunakan alasan dan kriteria yang relevan. |
+| Kualitas rekomendasi | Rekomendasi memiliki alasan dan langkah tindak lanjut. |
+| Integritas informasi | Tidak mengarang fakta dan menyatakan ketidakpastian. |
+
+### 4.4 Baseline pembanding
+
+Baseline yang digunakan adalah pendekatan tanpa struktur evaluasi khusus, yaitu pengguna memberikan pertanyaan langsung kepada AI tanpa instruksi sistematis untuk memisahkan fakta, asumsi, risiko, dan alternatif.
+
+Prompt P-P02 dirancang untuk menambahkan tahapan analisis tersebut.
+
+Perbandingan berikut merupakan perbedaan desain yang diharapkan, bukan hasil eksperimen komparatif yang telah membuktikan peningkatan performa.
+
+| Aspek | Pertanyaan umum | Prompt P-P02 |
+|---|---|---|
+| Pemahaman masalah | Bergantung pada pertanyaan pengguna. | Meminta identifikasi masalah dan tujuan. |
+| Asumsi | Dapat tidak dijelaskan. | Harus dipisahkan dari fakta. |
+| Evaluasi solusi | Dapat berfokus pada satu jawaban. | Meminta evaluasi kritis. |
+| Alternatif | Tidak selalu dibandingkan. | Meminta perbandingan alternatif. |
+| Risiko | Dapat terlewat. | Meminta identifikasi risiko dan mitigasi. |
+| Keputusan akhir | Berpotensi terlalu bergantung pada jawaban AI. | Tetap menjadi tanggung jawab manusia. |
+
+### 4.5 Catatan pelaksanaan pengujian
+
+Informasi berikut harus dicatat setiap kali pengujian aktual dilakukan.
+
+| Informasi | Catatan |
+|---|---|
+| Tanggal pengujian | Dicatat sesuai tanggal pelaksanaan. |
+| Model AI | Dicatat sesuai model yang benar-benar digunakan. |
+| Versi prompt | P-P02 versi 1.0. |
+| Skenario | TC-01, TC-02, atau TC-03. |
+| Input | Disimpan sesuai input yang diberikan. |
+| Output | Disimpan sesuai respons yang dihasilkan. |
+| Penilaian | Diisi berdasarkan rubrik evaluasi. |
+| Temuan | Dicatat berdasarkan kekurangan yang ditemukan. |
+| Tindakan perbaikan | Dicatat setelah evaluasi. |
+
+---
+
+## 5. Risiko dan pemeriksaan manusia
+
+### 5.1 Identifikasi risiko
+
+| Risiko | Dampak | Mitigasi |
+|---|---|---|
+| Halusinasi informasi | Pengguna menerima informasi yang tidak benar. | Memeriksa fakta dan menggunakan sumber tepercaya. |
+| Bias dalam analisis | Alternatif tertentu dinilai secara tidak seimbang. | Memeriksa kriteria dan sudut pandang yang digunakan. |
+| Konteks tidak lengkap | Rekomendasi tidak sesuai kondisi sebenarnya. | Memberikan konteks dan meminta klarifikasi. |
+| Ketergantungan pada AI | Pengguna tidak melakukan evaluasi mandiri. | Menjadikan AI sebagai pendamping, bukan pengambil keputusan. |
+| Kebocoran data | Informasi pribadi atau rahasia dapat terpapar. | Tidak memasukkan data pribadi atau informasi sensitif. |
+| Rekomendasi terlalu umum | Solusi tidak dapat diterapkan secara langsung. | Menyesuaikan rekomendasi dengan kondisi nyata. |
+
+### 5.2 Checklist pemeriksaan manusia
+
+Sebelum menggunakan hasil AI, pengguna perlu memastikan:
+
+- [ ] Informasi yang digunakan sesuai dengan kondisi sebenarnya.
+- [ ] Fakta dapat diperiksa melalui sumber yang dapat dipercaya.
+- [ ] Asumsi telah dibedakan dari fakta.
+- [ ] Alternatif yang diberikan relevan dengan masalah.
+- [ ] Risiko dan keterbatasan telah dipertimbangkan.
+- [ ] Rekomendasi tidak bertentangan dengan ketentuan akademik.
+- [ ] Tidak ada data pribadi atau rahasia yang dibagikan.
+- [ ] Keputusan akhir telah dipertimbangkan oleh pengguna.
+
+---
+
+## 6. Catatan penggunaan AI dan etika
+
+### 6.1 Peran AI dalam pengembangan
+
+ChatGPT digunakan secara aktif sebagai alat bantu selama proses pengembangan P-P02, terutama pada tahap perancangan, penyusunan, peninjauan, dan penyempurnaan artefak. Bentuk penggunaannya meliputi:
+
+1. **Perumusan konsep:** membantu memperjelas tujuan, pengguna sasaran, ruang lingkup, dan batasan prompt.
+2. **Penyusunan prompt:** membantu merancang instruksi agar AI mengidentifikasi masalah, memeriksa asumsi, membandingkan alternatif, menjelaskan risiko, dan menyampaikan rekomendasi beserta alasan.
+3. **Pengembangan skenario:** membantu menyusun contoh kasus akademik untuk menggambarkan penggunaan prompt pada kondisi informasi cukup maupun belum lengkap.
+4. **Penyusunan instrumen evaluasi:** membantu merancang kriteria penilaian, rubrik, pertanyaan peer review, dan pertanyaan uji pengguna.
+5. **Peninjauan dan revisi dokumen:** membantu memeriksa konsistensi struktur, kejelasan bahasa, kelengkapan dokumentasi, serta kesesuaian antara bagian prompt, pengujian, etika, dan checklist.
+
+Penyusun tetap bertanggung jawab memilih, memeriksa, mengubah, dan menyetujui isi akhir dokumen. Contoh skenario dan ringkasan respons dalam dokumen berfungsi sebagai ilustrasi/uji awal berbantuan AI, bukan pengganti bukti pengujian aktual yang mencatat percakapan, tanggal, dan model. ChatGPT tidak digunakan untuk mengarang hasil peer review, tanggapan pengguna, skor evaluasi, maupun aktivitas GitHub. Verifikasi sumber, pelaksanaan uji oleh pengguna, penilaian independen reviewer, dan keputusan akhir tetap menjadi tanggung jawab manusia.
+
+### 6.2 Prinsip etika
+
+Penggunaan prompt ini mengikuti prinsip berikut:
+
+1. **Transparansi:** pengguna perlu mengetahui bahwa hasil analisis dibantu AI.
+2. **Akurasi:** informasi yang belum diverifikasi tidak boleh dinyatakan sebagai fakta.
+3. **Privasi:** pengguna tidak memasukkan informasi pribadi atau rahasia.
+4. **Akuntabilitas:** pengguna bertanggung jawab atas keputusan akhir.
+5. **Keadilan:** evaluasi alternatif harus mempertimbangkan kriteria secara seimbang.
+6. **Integritas akademik:** hasil AI harus digunakan sesuai ketentuan akademik dan tidak diklaim sebagai hasil kerja manusia sepenuhnya.
+
+### 6.3 Keterbatasan
+
+Hasil AI dapat dipengaruhi oleh kualitas input, konteks, model, dan instruksi yang digunakan. Karena itu, rekomendasi tidak selalu benar atau sesuai dengan kondisi pengguna.
+
+Prompt ini juga belum menjamin bahwa seluruh bias dan kesalahan informasi dapat dihilangkan. Pemeriksaan manusia tetap menjadi bagian wajib dari proses penggunaan.
+
+---
+
+## 7. Peer review, uji pengguna, dan refleksi
+
+### 7.1 Tujuan evaluasi
+
+Evaluasi eksternal dirancang untuk menilai kejelasan, kelengkapan, kegunaan, ketepatan, dan keamanan prompt P-P02. Evaluasi melibatkan satu peer reviewer dari tim lain serta minimal dua mahasiswa di luar tim pengembang. Hasil evaluasi digunakan sebagai dasar perbaikan prompt.
+
+### 7.2 Instrumen peer review
+
+Peer reviewer menilai setiap aspek menggunakan skala 1–4.
+
+| Aspek | Indikator penilaian |
+|---|---|
+| Kejelasan | Tujuan, peran AI, dan instruksi mudah dipahami. |
+| Kelengkapan | Tahapan analisis mencakup pemahaman masalah, evaluasi, perbandingan, dan rekomendasi. |
+| Kegunaan | Prompt relevan untuk membantu penyelesaian masalah akademik. |
+| Ketepatan | Prompt membedakan fakta, asumsi, dan informasi yang belum diverifikasi. |
+| Keamanan | Batasan AI, risiko, dan tanggung jawab manusia dijelaskan. |
+
+Skala penilaian: 1 = Tidak memenuhi, 2 = Kurang memenuhi, 3 = Memenuhi, dan 4 = Sangat memenuhi.
+
+**Format pencatatan peer review:**
+
+| Informasi | Isian |
+|---|---|
+| Kode reviewer | R-01 |
+| Asal tim | Diisi sesuai identitas tim reviewer. |
+| Tanggal review | Diisi sesuai tanggal pelaksanaan. |
+| Skor tiap aspek | Diisi berdasarkan penilaian reviewer. |
+| Total skor | Jumlah skor dari lima aspek (maksimal 20). |
+| Komentar dan saran | Dicatat sesuai masukan reviewer. |
+| Tindak lanjut | Perbaikan yang dilakukan atau alasan tidak menerapkan saran. |
+
+### 7.3 Instrumen uji pengguna
+
+Uji pengguna ditujukan kepada minimal dua mahasiswa di luar Tim 12. Setiap pengguna diminta menggunakan prompt untuk menganalisis satu permasalahan akademik, kemudian menilai pengalaman penggunaannya.
+
+| No. | Pernyataan evaluasi |
+|---|---|
+| 1 | Tujuan prompt mudah dipahami. |
+| 2 | Instruksi prompt mudah diikuti. |
+| 3 | Hasil analisis sesuai dengan permasalahan yang diberikan. |
+| 4 | Kelemahan, asumsi, dan risiko solusi dijelaskan dengan jelas. |
+| 5 | Rekomendasi membantu pengguna mempertimbangkan keputusan. |
+
+Setiap pernyataan dinilai menggunakan skala 1–4. Pengguna juga diminta menyampaikan bagian yang paling membantu, bagian yang membingungkan, dan saran perbaikan.
+
+**Format dokumentasi uji pengguna:**
+
+| Informasi | U-01 | U-02 |
+|---|---|---|
+| Tanggal pengujian | Diisi saat pelaksanaan. | Diisi saat pelaksanaan. |
+| Skenario yang digunakan | Diisi saat pelaksanaan. | Diisi saat pelaksanaan. |
+| Skor tiap pernyataan | Diisi berdasarkan penilaian. | Diisi berdasarkan penilaian. |
+| Total skor | Maksimal 20. | Maksimal 20. |
+| Komentar | Dicatat sesuai masukan. | Dicatat sesuai masukan. |
+| Saran perbaikan | Dicatat sesuai masukan. | Dicatat sesuai masukan. |
+
+Identitas responden cukup menggunakan kode. Hindari mencantumkan data pribadi yang tidak diperlukan.
+
+### 7.4 Pengolahan dan interpretasi skor
+
+Total skor dihitung dengan menjumlahkan lima aspek penilaian. Persentase dihitung menggunakan rumus:
+
+\[
+	ext{Persentase} = rac{	ext{Skor diperoleh}}{20} 	imes 100\%
+\]
+
+| Rentang persentase | Interpretasi |
+|---|---|
+| 81–100% | Sangat baik |
+| 61–80% | Baik |
+| 41–60% | Cukup |
+| 21–40% | Kurang |
+| 0–20% | Sangat kurang |
+
+Skor dan kategori hanya diisi setelah penilaian benar-benar dilakukan. Instrumen ini tidak dengan sendirinya menjadi bukti bahwa peer review atau uji pengguna telah terlaksana.
+
+### 7.5 Analisis temuan dan tindak lanjut
+
+| Aspek yang diperiksa | Potensi kendala | Tindakan perbaikan yang dapat dipertimbangkan |
+|---|---|---|
+| Kejelasan instruksi | Instruksi terlalu panjang atau sulit dipahami. | Menyederhanakan kalimat tanpa menghilangkan tahapan penting. |
+| Kelengkapan konteks | Pengguna tidak mengetahui informasi yang perlu diberikan. | Memperjelas panduan pengisian konteks dan masalah. |
+| Evaluasi kritis | Asumsi atau kelemahan solusi belum teridentifikasi. | Mempertegas instruksi pemeriksaan asumsi, bukti, dan risiko. |
+| Perbandingan alternatif | Kriteria perbandingan tidak sesuai kebutuhan. | Meminta kriteria disesuaikan dengan tujuan dan batasan pengguna. |
+| Rekomendasi | Rekomendasi terlalu umum. | Meminta alasan, kondisi penerapan, dan langkah tindak lanjut yang konkret. |
+
+Tabel tersebut merupakan panduan analisis awal, bukan temuan hasil evaluasi. Temuan aktual dan revisi yang diterapkan dicatat setelah proses evaluasi berlangsung.
+
+### 7.6 Refleksi pengembangan
+
+Pengembangan P-P02 menunjukkan bahwa prompt pengambilan keputusan tidak cukup hanya meminta AI memberikan solusi. Prompt perlu mengarahkan AI untuk memahami masalah, memeriksa asumsi, membandingkan alternatif, dan menjelaskan risiko.
+
+Penanganan informasi yang tidak lengkap menjadi aspek penting. AI perlu menyatakan keterbatasan dan meminta klarifikasi daripada memberikan rekomendasi yang tidak memiliki dasar memadai.
+
+Tahap selanjutnya adalah menguji prompt dengan pengguna nyata, mengevaluasi hasil berdasarkan rubrik, serta melakukan revisi berdasarkan masukan reviewer dan pengguna. Dengan demikian, kualitas prompt dapat dinilai dari kelengkapan instruksi sekaligus kegunaan dan kejelasan hasil ketika digunakan.
+
+### 7.7 Rencana pengembangan lanjutan
+
+| Prioritas | Kegiatan | Kriteria penyelesaian |
+|---|---|---|
+| P1 | Menjalankan tiga skenario pengujian | Input, output, tanggal, model, dan evaluasi tersimpan. |
+| P1 | Melakukan peer review | Lembar penilaian dan komentar reviewer tersedia. |
+| P1 | Melaksanakan uji dua pengguna eksternal | Hasil penilaian dan komentar kedua pengguna tersedia. |
+| P1 | Menganalisis hasil evaluasi | Rekap skor, temuan, dan prioritas perbaikan tersedia. |
+| P2 | Memperbaiki prompt | Perubahan dan alasan revisi tercatat. |
+| P2 | Melakukan pengujian ulang | Output setelah revisi terdokumentasi. |
+---
+
+## 8. Dokumentasi pengembangan dan status
+
+### 8.1 Identitas artefak
+
+| Elemen | Keterangan |
+|---|---|
+| Judul | Solution Critic and Decision Support |
+| Kode artefak | P-P02 |
+| Index code | 06.03.02 |
+| Tema | AI for Academic Problem Solving |
+| Pemilik | Tim 12 |
+| Prioritas | P1 |
+| Jenis | Prompt |
+| Status | Draft |
+
+### 8.2 Dokumentasi GitHub
+
+| Bukti | Status |
+|---|---|
+| Issue pengembangan | Tautan ditambahkan setelah Issue dibuat. |
+| Branch pengembangan | Dicatat sesuai branch aktual. |
+| Commit perubahan | Dicatat setelah commit dilakukan. |
+| Pull Request | Tautan ditambahkan setelah PR dibuat. |
+| Review dan revisi | Dicatat setelah proses review. |
+| Penggabungan ke main | Dicatat setelah merge disetujui. |
+
+---
+
+## 9. Quality checklist dan kesiapan akhir
+
+### 9.1 Alur kontribusi GitHub
+
+Pengembangan P-P02 mengikuti alur kontribusi repository agar perubahan dapat ditinjau dan ditelusuri.
+
+1. Memeriksa lokasi dan metadata artefak pada `ARTIFACT_REGISTER.csv`.
+2. Membuat atau memperbarui Issue yang menjelaskan tujuan, ruang lingkup, penanggung jawab, dan kriteria penyelesaian.
+3. Membuat branch khusus untuk perubahan P-P02.
+4. Memperbarui berkas QMD pada lokasi artefak yang telah ditetapkan.
+5. Memeriksa struktur dokumen, konsistensi isi, referensi, tautan, dan hasil rendering Quarto.
+6. Menyimpan perubahan menggunakan commit dengan pesan yang menjelaskan perubahan.
+7. Mengirim Pull Request (PR) yang memuat ringkasan perubahan, bukti pemeriksaan, dan tautan Issue terkait.
+8. Meminta peer review dan menanggapi komentar reviewer.
+9. Memperbaiki dokumen sesuai hasil review.
+10. Menunggu persetujuan dan penggabungan oleh maintainer yang berwenang.
+
+Push ke repository tidak berarti perubahan telah direview atau digabungkan ke branch utama. Status tersebut hanya dapat dinyatakan setelah proses PR selesai.
+
+### 9.2 Identitas dan bukti pengembangan
+
+| Komponen | Dokumentasi |
+|---|---|
+| Repository | `kipp-triune-academic-commons` |
+| Lokasi artefak | `topics/06-academic-problem-solving/03-ai-prompts/06-03-02-p-p02.qmd` |
+| Issue pengembangan | Issue digunakan untuk mencatat tujuan pengembangan, ruang lingkup pekerjaan, penanggung jawab, kriteria penyelesaian, dan tenggat waktu artefak P-P02. Tautan Issue dicantumkan setelah Issue dibuat pada repository. |
+| Branch pengembangan | Branch khusus digunakan untuk memisahkan perubahan P-P02 dari branch utama agar proses pengembangan dapat ditinjau sebelum digabungkan. Nama branch dicatat sesuai branch yang benar-benar digunakan. |
+| Commit | Setiap perubahan penting dicatat melalui commit dengan pesan yang menjelaskan bagian yang diperbaiki, seperti penyusunan prompt, penambahan skenario pengujian, dan penyempurnaan dokumentasi. Hash dan pesan commit diambil dari riwayat repository. |
+| Pull Request | Pull Request digunakan untuk mengajukan perubahan P-P02 agar dapat diperiksa oleh reviewer sebelum digabungkan ke branch utama. Tautan PR dicantumkan setelah PR dibuat. |
+| Reviewer | Reviewer berasal dari anggota di luar pembuat artefak untuk memeriksa kejelasan prompt, kesesuaian isi, kegunaan, dan potensi risiko. Identitas reviewer dicatat setelah review benar-benar dilakukan. |
+| Status merge | Penggabungan dilakukan setelah perubahan memperoleh persetujuan reviewer dan maintainer sesuai ketentuan repository. Status aktual dicatat setelah keputusan maintainer. |
+
+Dokumentasi pada tabel ini menjelaskan fungsi dan bukti yang perlu dicatat dalam proses pengembangan. Tautan, hash commit, identitas reviewer, dan status merge harus diambil dari repository yang sebenarnya; nilai tersebut tidak boleh diisi berdasarkan perkiraan.
+
+### 9.3 Quality checklist substansi
+
+- [x] Tujuan dan pengguna sasaran dijelaskan.
+- [x] Kondisi penggunaan dan batasan prompt dijelaskan.
+- [x] Kewenangan dan keterbatasan AI dijelaskan.
+- [x] Prompt utama tersedia dan dapat dikustomisasi.
+- [x] Cara penggunaan prompt dijelaskan.
+- [x] Contoh skenario akademik tersedia.
+- [x] Metode, rubrik, dan baseline pengujian dijelaskan.
+- [x] Risiko dan pemeriksaan manusia dijelaskan.
+- [x] Penggunaan AI dan prinsip etika dijelaskan.
+- [x] Instrumen peer review tersedia.
+- [x] Instrumen uji pengguna tersedia.
+- [x] Rencana analisis, revisi, dan refleksi tersedia.
+
+### 9.4 Quality checklist validasi dan repository
+
+| Aspek | Dokumentasi dan kriteria pemeriksaan | Status dokumentasi |
+|---|---|---|
+| Pengujian prompt | Tiga skenario pengujian disiapkan, yaitu penyusunan strategi belajar, pembagian tugas kelompok, dan pengambilan keputusan dengan informasi terbatas. Setiap pengujian perlu menyimpan input dan output aktual. | Skenario tersedia; bukti output aktual perlu dilengkapi. |
+| Pencatatan pengujian | Setiap pengujian mencatat tanggal pelaksanaan, model AI yang digunakan, input, output, serta catatan evaluasi. | Format pencatatan disiapkan; data pelaksanaan diisi setelah pengujian. |
+| Peer review | Instrumen peer review disiapkan untuk menilai kejelasan instruksi, relevansi hasil, struktur jawaban, kemampuan mengkritisi solusi, dan keamanan penggunaan prompt. | Instrumen tersedia; pelaksanaan dan hasil review perlu dilengkapi. |
+| Uji pengguna | Instrumen uji pengguna disiapkan untuk memperoleh tanggapan minimal dua mahasiswa di luar tim pembuat mengenai kemudahan penggunaan, kejelasan hasil, manfaat, dan keterbatasan prompt. | Instrumen tersedia; pelaksanaan dan hasil uji perlu dilengkapi. |
+| Rekapitulasi evaluasi | Penilaian menggunakan skala 1–4 dan dilengkapi komentar serta alasan pemberian skor. | Metode rekapitulasi tersedia; skor dan komentar menunggu hasil aktual. |
+| Analisis temuan | Hasil evaluasi dianalisis untuk mengidentifikasi kelebihan, kekurangan, risiko, dan bagian prompt yang perlu diperbaiki. | Prosedur analisis tersedia; temuan diisi berdasarkan evaluasi aktual. |
+| Revisi prompt | Revisi dilakukan berdasarkan temuan pengujian dan masukan reviewer atau pengguna, dengan mencatat perubahan ant versi prompt. | Prosedur revisi tersedia; riwayat revisi dicatat setelah perbaikan dilakukan. |
+| Pengujian ulang | Prompt yang telah direvisi diuji kembali menggunakan skenario yang relevan untuk memeriksa apakah perbaikan menghasilkan keluaran yang lebih sesuai. | Direncanakan; hasil pengujian ulang perlu dilengkapi. |
+| Issue pengembangan | Issue digunakan untuk mendokumentasikan tujuan, pembagian pekerjaan, kriteria penyelesaian, dan perkembangan artefak. | Prosedur dokumentasi tersedia; tautan Issue aktual perlu dicantumkan. |
+| Branch dan commit | Perubahan dikembangkan melalui branch dan dicatat menggunakan commit yang deskriptif agar riwayat pengembangan dapat ditelusuri. | Prosedur tersedia; nama branch dan hash commit diisi dari repository. |
+| Pull Request | Pull Request digunakan untuk mengajukan perubahan sekaligus menyediakan ringkasan pekerjaan dan bukti pengujian kepada reviewer. | Prosedur tersedia; tautan PR aktual perlu dicantumkan. |
+| Review dan tindak lanjut | Komentar reviewer ditinjau dan ditindaklanjuti sebelum perubahan dinyatakan siap digabungkan. | Menunggu review aktual dan dokumentasi tindak lanjut. |
+| Rendering Quarto | Dokumen diperiksa melalui proses rendering Quarto untuk memastikan struktur, format, tabel, dan tautan dapat ditampilkan dengan benar. | Perlu dijalankan dan diperiksa pada lingkungan repository. |
+| Persetujuan dan merge | Perubahan dinyatakan selesai setelah memperoleh persetujuan dan digabungkan oleh maintainer sesuai alur kontribusi repository. | Menunggu persetujuan dan keputusan merge aktual. |
+
+Status pada tabel menunjukkan kesiapan dokumentasi atau tahapan yang masih perlu dilaksanakan. Status tersebut bukan klaim bahwa pengujian, peer review, uji pengguna, atau aktivitas GitHub telah selesai. Bukti pelaksanaan ditambahkan setelah kegiatan benar-benar dilakukan.
+
+### 9.5 Kriteria kesiapan akhir
+
+P-P02 siap diajukan untuk pemeriksaan akhir apabila isi dokumen lengkap, prompt dapat digunakan, hasil pengujian aktual terdokumentasi, evaluasi eksternal tersedia, dan perubahan repository dapat ditelusuri melalui Issue serta Pull Request.
+
+Status artefak tetap `draft` sampai validasi, review, dan proses kontribusi repository selesai sesuai ketentuan proyek. Checklist yang sudah dicentang pada bagian substansi menunjukkan kelengkapan rancangan dokumen, bukan klaim bahwa seluruh kegiatan validasi telah dilaksanakan.
