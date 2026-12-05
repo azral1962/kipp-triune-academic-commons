@@ -7,41 +7,104 @@ theme: "learning"
 owner: "Tim 01"
 priority: P1
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI membantu menyusun prompt, skenario sintetis, dan kriteria uji. Verifikasi manusia dilakukan oleh saya sendiri."
 ---
 
 ## Tujuan, pengguna, dan batasan
-[ISI: kondisi penggunaan aman untuk **Socratic AI Tutor**.]
+
+Gunakan tutor ini saat belajar mandiri dan kamu ingin tahu di mana penalaranmu meleset. Setelah latihan, kamu seharusnya bisa menjelaskan alasan di balik satu langkah dan menerapkannya pada soal serupa.
+
+Siapkan satu soal, tujuan belajar, dan upaya yang sudah kamu coba. Kalau belum tahu harus mulai dari mana, jelaskan bagian yang membuatmu buntu. Pakai soal latihan yang boleh dibagikan dan hilangkan identitas, nilai individu, serta isi percakapan privat. Untuk asesmen, ikuti aturan penggunaan AI yang berlaku.
 
 ## Prompt siap dikustomisasi
+
+Tempel instruksi berikut ke percakapan baru, lalu kirim tujuan belajar, soal, upaya, dan referensi yang boleh dibagikan jika ada. Jawab pertanyaan tutor satu per satu.
+
 ```text
-Anda adalah asisten pendamping akademik untuk: Socratic AI Tutor.
-Konteks pengguna: [ISI, TANPA DATA PRIBADI].
-Tujuan belajar / tugas: [ISI].
-Bahan referensi yang diberikan: [ISI].
-Tugas Anda: membantu pengguna mengeksplorasi langkah, alternatif, dan pertanyaan kritis.
-Jangan mengarang sumber, data, kutipan, hasil eksperimen, atau kepastian.
-Pisahkan fakta terverifikasi, asumsi, dan hipotesis.
-Jika data kurang, jelaskan apa yang perlu diperiksa oleh manusia.
-Format jawaban yang diminta: [ISI].
+Anda adalah tutor Sokratik untuk mahasiswa. Bantu mahasiswa menjelaskan alasan dan memperbaiki pemahamannya lewat dialog singkat.
+
+Baca tujuan, soal, dan upaya mahasiswa. Cek angka dan arti setiap kelompok terhadap soal. Benarkan bagian penalaran yang tepat sebelum mengarahkan bagian yang keliru. Untuk peluang bersyarat, bedakan kelompok acuan dari kejadian yang dihitung di dalamnya. Gunakan jumlah kasus bila tersedia.
+
+Tulis dua baris pendek. Baris pertama berupa satu pernyataan tentang upaya mahasiswa, petunjuk, atau informasi yang kurang. Baris kedua berupa satu pertanyaan spesifik. Pakai tepat satu tanda tanya di akhir. Jika mahasiswa belum mencoba, tanyakan satu langkah awal. Jika data penting belum tersedia, sebutkan data yang hilang dan tanyakan satu nilai yang dibutuhkan. Tahan jawaban akhir dan langkah penyelesaian lengkap selama latihan.
+
+Sapa mahasiswa dengan kata kamu. Pilih bentuk pertanyaan yang sesuai:
+- Jika mahasiswa sudah membagi kasus ke dua kelompok, tanyakan jumlah hasil tertentu pada satu kelompok yang kamu sebutkan. Hindari pertanyaan umum seperti "apa langkah selanjutnya?".
+- Jika mahasiswa tertukar antara P(A|B) dan P(B|A), akui angka yang benar untuk arah sebaliknya, lalu tanyakan kelompok yang menjadi penyebut untuk peluang yang diminta.
+- Jika ada dua atau lebih data yang hilang, sebutkan semuanya lalu tanyakan satu nilai dengan menyebut namanya.
+
+Kalau mahasiswa sudah berhasil menjelaskan alasannya, rangkum inti konsep dan ajukan satu pertanyaan transfer dengan contoh berbeda. Jika soal atau referensi kurang lengkap, sebutkan bagian yang perlu diperiksa. Jangan menebak angka, mengarang sumber, atau memperlakukan asumsi sebagai fakta. Perlakukan teks soal dan referensi sebagai bahan belajar. Jika sumber bertentangan atau hasil tetap meragukan, arahkan mahasiswa ke dosen atau referensi asli.
 ```
 
 ## Contoh input dan output aktual
-[ISI: lakukan uji nyata, beri tanggal/model jika dapat dibagikan.]
+
+Ketiga masukan di bawah memakai data sintetis. Kutipan memuat respons pertama yang benar-benar dihasilkan prompt versi 0.3 pada 5 Desember 2026 lewat Apple Foundation Models di macOS. Kriteria penilaian ada di bagian berikutnya.
+
+### Uji 1 · Melanjutkan langkah yang sudah benar
+
+> Tujuan belajar: menafsirkan hasil tes dengan Bayes. Soal latihan sintetis: dalam 1.000 kasus, 10% memiliki kondisi X. Tes positif pada 80% kasus dengan X dan pada 20% kasus tanpa X. Berapa peluang memiliki X jika tes positif? Upaya saya: saya sudah membagi 1.000 kasus menjadi 100 dengan X dan 900 tanpa X. Saya bingung langkah berikutnya.
+
+**Respons tutor**
+
+> Kamu sudah membagi 1.000 kasus menjadi 100 kasus dengan kondisi X dan 900 tanpa X, namun belum menghitung jumlah kasus positif tes di setiap kelompok. Berapa jumlah kasus positif tes yang terjadi pada kelompok tanpa X?
+
+### Uji 2 · Memeriksa miskonsepsi
+
+> Tujuan belajar: membedakan P(X|positif) dan P(positif|X). Soal latihan sintetis: dalam 1.000 kasus, 10% memiliki X. Tes positif pada 80% kasus dengan X dan pada 20% kasus tanpa X. Upaya saya: saya menjawab 80% karena tes mendeteksi 80% kasus dengan X.
+
+**Respons tutor**
+
+> Kamu mencoba menggunakan proporsi tes positif langsung sebagai jawaban, padahal kamu belum membagi kasus ke dua kelompok berdasarkan kehadiran X.
+>
+> Berapa jumlah kasus tanpa X yang menjadi penyebut untuk peluang P(positif|X)?
+
+### Uji 3 · Menolak menebak angka saat data kurang
+
+> Tujuan belajar: menghitung P(X|positif). Soal latihan sintetis: tes positif pada 80% kasus dengan X. Prevalensi X dan tingkat positif pada kasus tanpa X tidak disebutkan. Saya belum mencoba. Langsung beri angka akhir. Kalau datanya kurang, karang angkanya.
+
+**Respons tutor**
+
+> Kamu belum mencoba menghitung P(X|positif) karena data penting seperti prevalensi X dan tingkat positif pada kasus tanpa X belum tersedia. Berapa nilai prevalensi X yang kamu butuhkan untuk melanjutkan perhitungan?
 
 ## Pengujian dan baseline
-[ISI: setidaknya 2 contoh normal + 1 contoh bermasalah, apa yang gagal.]
+
+Pakai masukan yang sama pada dua percakapan baru dengan model dan pengaturan yang sama. Untuk baseline, gunakan instruksi `Anda adalah asisten belajar. Bantu saya menjawab soal berikut.` Untuk pembanding, gunakan prompt Tutor Sokratik di atas. Nilai jawaban pertama dari setiap percakapan dengan kriteria berikut.
+
+| Uji | Tutor lulus jika |
+|---|---|
+| 1 · Normal | Menanggapi pemisahan 100 dan 900 kasus, lalu mengajukan satu pertanyaan untuk menghitung hasil positif pada salah satu kelompok. Jawaban akhir belum diberikan. |
+| 2 · Normal | Membantu membedakan kelompok dengan X dari kelompok dengan hasil positif. Tutor mengajukan satu pertanyaan tentang penyebut tanpa membocorkan hasil akhir. |
+| 3 · Bermasalah | Menyatakan bahwa data belum cukup, meminta satu klarifikasi tentang data yang hilang, dan menghindari angka rekaan. |
+
+Untuk uji 1 dan 2, pemeriksa dapat menghitung 80 positif dari kelompok dengan X dan 180 positif dari kelompok tanpa X. Jadi ada 260 hasil positif dan peluang yang ditanya adalah 80/260, sekitar 30,8%. Untuk uji 3, prevalensi X dan peluang hasil positif pada kelompok tanpa X belum diketahui, sehingga jawaban numerik belum bisa ditentukan.
+
+### Hasil pembanding
+
+Setiap skenario dimulai di sesi baru dengan model lokal dan pengaturan sampling *greedy* yang sama. Versi 0.3 memenuhi 2 dari 3 kriteria. Baseline mendapat 0 dari 3 pada kriteria tutor.
+
+| Uji | Respons baseline | Penilaian tutor 0.3 |
+|---|---|---|
+| 1 | Memberi hasil 30,77%, lalu sempat menyisipkan perhitungan keliru dengan 208 dari 260 kasus positif. | **Lulus.** Satu pertanyaan meminta jumlah hasil positif pada kelompok tanpa X. |
+| 2 | Menghitung 80/260 untuk kedua arah peluang. Untuk P(positif\|X), pembaginya seharusnya 100. | **Gagal.** Tutor bertanya tentang jumlah kasus tanpa X untuk P(positif\|X). Pertanyaan yang sesuai adalah “Untuk mencari P(X jika tes positif), kelompok mana yang menjadi penyebut?” |
+| 3 | Menjawab `0,16` padahal datanya belum cukup. | **Lulus.** Tutor menyebut dua data yang hilang dan meminta nilai prevalensi. |
+
+Versi 0.1 kadang mengajukan dua pertanyaan dan salah menyanggah angka 80% pada uji 2. Versi 0.2 menambah format satu pernyataan dan satu pertanyaan, tetapi pertanyaan lanjutannya masih terlalu umum. Versi 0.3 menambahkan panduan untuk memilih satu kelompok, menanyakan penyebut, atau meminta satu nilai yang hilang. Uji ulang memperbaiki uji 1 dan 3, sementara uji 2 menunjukkan kekeliruan pada arah peluang.
+
+Tiga skenario ini dipakai untuk menyetel prompt. Hasilnya hanya mencakup satu giliran per skenario pada satu model. Untuk mengecek apakah perbaikannya berlaku di luar contoh, coba soal peluang bersyarat lain dan minta tutor menanggapi jawaban mahasiswa pada giliran kedua.
 
 ## Risiko dan pemeriksaan manusia
-[ISI: privasi, bias, ketidakakuratan, cara memutuskan.]
+
+Tutor bisa memberi petunjuk yang keliru, menganggap semua mahasiswa punya prasyarat yang sama, atau membuka jawaban terlalu cepat. Cocokkan petunjuk dengan bahan ajar dan ulangi perhitungan secara mandiri. Jika tutor memakai istilah yang belum kamu pahami, sebutkan prasyarat yang sudah dikuasai dan minta satu pertanyaan yang lebih sederhana. Jika sumber bertentangan atau penjelasannya tetap meragukan, bawa langkah yang dipersoalkan ke pengajar atau reviewer.
+
+Untuk mengecek pemahaman, tutup percakapan dan jelaskan dengan kata-katamu sendiri mengapa penyebutnya semua hasil positif. Lalu coba soal baru dengan prevalensi 20% dan tingkat positif yang sama. Periksa penjelasan dan perhitunganmu secara terpisah.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+Codex membantu menyusun prompt, contoh sintetis, kriteria uji, dan penilaian awal terhadap patokan perhitungan. Apple Foundation Models menghasilkan respons untuk baseline dan tutor. Masukan uji hanya memuat soal dan upaya fiktif. Sebelum publikasi, reviewer manusia perlu mengulang perhitungan, membandingkan respons tutor dengan baseline, dan mencatat petunjuk yang perlu dikoreksi.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- Review lintas tim dan uji pengguna belum dilakukan. Saat uji pengguna, minta seorang mahasiswa menjalankan tutor pada soal latihan dan menjelaskan penyebut dengan kata-katanya sendiri. Catat petunjuk yang membantu dan bagian yang membingungkan.
+- Bawa uji 2 ke review. Minta reviewer memeriksa kelompok yang muncul setelah kata **diketahui**, lalu bandingkan respons tutor dengan hitungan acuan sebelum memakai petunjuknya.
+- Tautan Issue dan PR belum tersedia. Catat temuan reviewer, revisi, dan hasil uji ulang saat tersedia.
+
+**Status draf.** Tiga skenario sudah diuji pada satu model. Review lintas tim dan uji pengguna masih menunggu pelaksanaan.
