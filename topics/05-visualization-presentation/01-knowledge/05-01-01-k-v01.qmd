@@ -7,37 +7,259 @@ theme: "visualization"
 owner: "Tim 09"
 priority: P0
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "Draf isi, figur, dan skrip ditulis Natasha. AI generatif (Claude, Anthropic) dipakai pada 5 Desember 2026 untuk mereview draf dan merevisi beberapa bagian (penyelarasan dengan bab Tema 5 Buku PUDAL, miskonsepsi tambahan, perbaikan rujukan aturan Rougier); hasil revisi diperiksa ulang oleh Natasha. Rincian di bagian Catatan penggunaan AI dan etika."
 ---
 
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **prinsip komunikasi visual ilmiah** dan memeriksa contoh.]
+
+Artefak ini untuk mahasiswa S1 yang harus menyajikan data atau temuan paper dalam bentuk grafik, diagram, atau infografik (laporan praktikum, tugas besar, poster seminar, slide). Waktu baca sekitar 30 menit, ditambah 15 menit latihan.
+
+Setelah mempelajari K-V01, peserta mampu:
+
+1. menjelaskan tujuh prinsip komunikasi visual ilmiah di bagian Konsep inti dan sumber yang mendasari tiap prinsip;
+2. memilih jenis visual (diagram struktur, diagram proses, atau grafik kuantitatif) berdasarkan pertanyaan yang mau dijawab, dan membaca arti panah sesuai jenis diagramnya;
+3. memeriksa sebuah grafik dengan daftar periksa K-V01, lalu menunjuk bagian mana yang melanggar prinsip dan kenapa;
+4. membedakan grafik yang angkanya benar tetapi tetap menyesatkan karena cara penyajiannya (sumbu, warna, jenis grafik);
+5. memeriksa grafik atau infografik buatan AI dengan cara yang sama seperti memeriksa grafik buatan sendiri.
+
+**Prasyarat:** bisa membaca grafik batang dan grafik garis sederhana, dan tahu arti rata-rata dan simpangan baku (SD). Tidak perlu bisa coding.
+
+**Posisi di tema 05:** K-V01 adalah dasar konsep. Cara membuat grafiknya langkah demi langkah ada di S-V01 (Diagram konsep dan grafik yang benar), prompt untuk AI ada di P-V01 (Scientific Visual Designer), dan penerapannya pada satu paper utuh ada di C-V01. Presentasi lisan dibahas terpisah di K-V02 milik Tim 10.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+
+Hampir semua tugas akademik berbasis data berakhir dengan grafik. Masalahnya, kebanyakan mahasiswa membuat grafik dengan pengaturan bawaan Excel, Google Sheets, atau Canva, lalu langsung memakainya. Pengaturan bawaan tidak tahu pesan apa yang mau kita sampaikan (Rougier dkk., 2014, menjadikannya aturan tersendiri: *do not trust the defaults*). Hasilnya sering berupa grafik yang terlihat rapi tetapi sulit dibaca, atau lebih buruk, membuat pembaca menarik kesimpulan yang salah.
+
+Kesalahan yang paling sering muncul biasanya bukan salah hitung, melainkan salah sajian:
+
+- sumbu y dipotong sehingga selisih kecil terlihat besar (contoh di Figur 1);
+- hanya menampilkan rata-rata dan error bar, padahal sampelnya kecil dan sebarannya aneh (contoh di Figur 2);
+- pie chart atau grafik 3D untuk membandingkan nilai yang selisihnya tipis;
+- warna merah-hijau atau gradasi pelangi yang tidak terbaca oleh pembaca buta warna;
+- grafik tanpa caption, tanpa satuan, dan tanpa keterangan sumber data.
+
+Sekarang masalahnya bertambah karena AI. Alat AI bisa membuat grafik atau infografik dalam hitungan detik, tetapi AI juga bisa memilih jenis grafik yang salah, memotong sumbu, atau menuliskan angka yang tidak ada di data. Kalau kita tidak tahu prinsipnya, kita tidak punya dasar untuk menilai hasil AI tersebut. Karena itu K-V01 berprioritas P0: Skill, Prompt, dan Case di tema ini semuanya memakai daftar periksa yang sama dari artefak ini.
+
+### Temuan wawancara R03
+
+Wawancara R03 dilakukan oleh Natasha pada 5 Desember 2026 dengan persetujuan lisan responden. Responden adalah mahasiswa Teknik Industri angkatan 2025. Identitasnya tidak dicatat.
+
+- **Yang diceritakan responden (fakta):** responden pernah menyusun infografik dan slide ringkasan dari paper ilmiah, termasuk grafik perbandingan data, untuk tugas mata kuliah. Kesulitannya ada di tiga titik: menyaring poin utama dari paper yang padat teks dan angka, memilih jenis grafik yang tidak membingungkan, dan menata desain supaya tidak terlalu penuh. Responden juga pernah salah menyalin satuan atau angka dari tabel paper ke visual. Responden pernah memakai AI untuk merangkum paper dan mencari ide tata letak, tetapi hasilnya kadang terlalu umum atau memuat angka dan klaim yang berbeda dari teks asli, sehingga tetap harus dicek manual.
+- **Pendapat responden:** dalam kata-katanya sendiri, "Paling susah pas harus milih angka mana aja yang penting dari paper terus dimasukin ke satu halaman biar tetap enak dibaca dan nggak salah kutip datanya." Bantuan yang ia harapkan berupa panduan langkah demi langkah yang bisa diikuti sendiri, contoh visual yang benar dan yang keliru, dan daftar periksa untuk mencocokkan angka dengan paper.
+- **Dugaan tim:** kesulitan ini kemungkinan muncul karena belum ada alur kerja yang terstruktur untuk menentukan hierarki informasi dan memverifikasi rujukan data sebelum mulai mendesain. Dugaan ini belum diuji.
+
+Temuan ini yang mendasari tiga keputusan di K-V01: P1 (pesan ditentukan sebelum memilih grafik) menjawab kesulitan menyaring poin utama, P7 dan Contoh 3 menjawab masalah salah salin dan angka AI yang berbeda dari sumber, dan bentuk bantuan yang diminta responden dipenuhi lewat contoh salah vs benar (Figur 1 dan 2) serta daftar periksa K-V01. Satu responden tentu belum mewakili semua pengguna; temuan R01 sampai R05 digabung di brief tim.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+### Definisi
+
+**Komunikasi visual ilmiah** adalah penyajian data, temuan, atau konsep ilmiah dalam bentuk visual (grafik, diagram, infografik) sehingga pembaca menangkap pesan yang dimaksud dengan benar, dapat membaca nilainya dengan akurat, dan dapat menelusuri setiap angka ke sumbernya. Tiga ukuran ini (pesan, akurasi, keterlacakan) dipakai di seluruh tema 05.
+
+Istilah yang dipakai di artefak ini:
+
+| Istilah | Arti dalam K-V01 |
+|---|---|
+| Encoding visual | Cara sebuah nilai "diterjemahkan" ke bentuk visual: posisi titik, panjang batang, sudut irisan pie, luas, warna. |
+| Persepsi grafis (*graphical perception*) | Proses pembaca membaca ulang nilai dari bentuk visual itu. Istilah dan pengujiannya dari Cleveland dan McGill (1984). |
+| Chartjunk | Elemen dekoratif yang tidak membawa informasi: efek 3D, bayangan, gambar latar, garis grid tebal. |
+| Colormap | Skala warna untuk data kontinu. *Perceptually uniform* berarti perubahan warna sebanding dengan perubahan nilai. |
+| Caption | Teks di bawah figur yang menjelaskan apa yang ditampilkan, cara membacanya, dan dari mana datanya. |
+
+### Tujuh prinsip
+
+**P1. Mulai dari audiens dan pesan.** Sebelum memilih jenis grafik, tulis dulu satu kalimat: "Figur ini menunjukkan bahwa ...". Kalau kalimat itu belum bisa ditulis, grafiknya belum siap dibuat. Grafik untuk poster yang dilihat sekilas dari dua meter berbeda dengan grafik di laporan yang dibaca pelan. Ini aturan 1 sampai 3 di Rougier dkk. (2014): kenali audiens, tentukan pesan, dan sesuaikan figur dengan medianya.
+
+**P2. Pilih jenis visual sesuai pertanyaan, lalu encoding yang paling akurat dibaca.** Langkah pertama adalah menentukan pertanyaannya. Bab Tema 5 Buku PUDAL membagi visual menjadi tiga keluarga ditambah satu pelengkap: *struktural* untuk entitas, relasi, dan hierarki (peta konsep, diagram kelas); *temporal/fungsional* untuk langkah, waktu, dan keputusan (flowchart, timeline); *struktur + proses* untuk aktor yang berinteraksi (swimlane, sequence diagram); dan *kuantitatif* untuk besaran dan sebaran (grafik batang, scatterplot, histogram). Jenis visual dipilih dari pertanyaannya, bukan dari alat yang paling sering dipakai.
+
+Di diagram, arti panah bergantung pada jenis diagramnya. Di peta konsep panah berarti relasi ("terdiri dari", "memakai"), di flowchart berarti urutan langkah, dan di diagram kausal berarti klaim pengaruh. Karena bentuk yang sama bisa bermakna berbeda, setiap diagram perlu legenda atau keterangan arti panah, dan panah tidak boleh dibaca sebagai sebab-akibat kalau sumbernya tidak menunjukkan hubungan itu.
+
+Untuk grafik kuantitatif, Cleveland dan McGill (1984) mengurutkan tugas persepsi dari yang paling akurat: posisi pada skala yang sama, posisi pada skala yang tidak sejajar, lalu panjang/arah/sudut, luas, volume/kelengkungan, dan terakhir bayangan/saturasi warna. Dalam eksperimen mereka, perbandingan lewat posisi (grafik batang) lebih akurat daripada lewat sudut (pie chart), dan mereka menyarankan pie chart diganti grafik batang atau *dot chart*. Artinya: kalau perbandingan antarnilai adalah pesannya, pakai posisi atau panjang, bukan sudut, luas, atau warna.
+
+**P3. Jangan menyesatkan pembaca.** Angka yang benar tetap bisa menyesatkan kalau skalanya dimainkan. Pada grafik batang, panjang batang mewakili nilai, jadi sumbu y harus mulai dari nol. Pada grafik garis atau titik, sumbu boleh tidak mulai dari nol karena yang dibaca adalah posisi, tetapi rentangnya harus jelas tertulis. Hindari juga efek 3D dan perspektif, karena mengubah ukuran yang terlihat. Ini aturan 7 di Rougier dkk. (2014).
+
+**P4. Tunjukkan datanya, bukan hanya ringkasan.** Weissgerber dkk. (2015) menunjukkan bahwa banyak sebaran data yang berbeda bisa menghasilkan grafik batang (rata-rata ± SE/SD) yang sama. Untuk sampel kecil, mereka menyarankan *univariate scatterplot*, yaitu menampilkan setiap titik data, karena di situ pencilan, sebaran, dan jumlah sampel langsung kelihatan. Untuk data besar, box plot atau histogram lebih cocok.
+
+**P5. Pakai warna dengan sengaja dan ramah buta warna.** Warna sebaiknya punya fungsi (membedakan kelompok, menyorot satu temuan), bukan hiasan. Wong (2011) mengingatkan bahwa buta warna merah-hijau cukup umum, sehingga kombinasi merah-hijau sebaiknya dihindari, dan memuat palet delapan warna yang tetap bisa dibedakan (palet ini berasal dari Okabe dan Ito, sesuai koreksi artikel tahun 2023). Untuk data kontinu (peta panas, peta), Crameri dkk. (2020) menjelaskan bahwa colormap pelangi seperti "jet" mendistorsi data karena gradasi kecerahannya tidak rata, dan menyarankan colormap ilmiah yang seragam secara persepsi.
+
+**P6. Buang yang tidak membawa informasi.** Setiap garis, warna, dan teks harus punya alasan. Efek 3D, bayangan, ikon dekoratif, dan legenda yang sebenarnya bisa diganti label langsung hanya menambah beban baca. Ini aturan 8 dan 9 di Rougier dkk. (2014): pesan lebih penting daripada keindahan.
+
+**P7. Caption dan sumber wajib ada.** Figur yang baik bisa dipahami tanpa membaca seluruh teks, dan caption adalah tempatnya (aturan 4 di Rougier dkk., 2014). Caption minimal berisi: apa yang ditampilkan, satuan, jumlah sampel (n), arti error bar kalau ada, dan sumber data. Untuk tema 05 kami menambahkan satu syarat: **setiap angka di visual harus bisa ditunjuk lokasinya di sumber** (tabel, halaman, atau gambar di paper). Syarat ini rumusan Tim 09, bukan kutipan dari referensi, dan dipakai sebagai batas utama di P-V01 dan Agent Package. Kalau figur menyederhanakan sesuatu (hanya sebagian data, hanya satu kelompok, angka dibulatkan), tulis penyederhanaan dan lingkupnya di judul atau caption, seperti dianjurkan bab Tema 5 Buku PUDAL.
+
+### Batasan
+
+K-V01 membahas *prinsip* dan cara menilai visual. K-V01 tidak membahas cara teknis membuat grafik di alat tertentu (itu S-V01), tidak membahas desain slide dan cara presentasi (K-V02), dan tidak membahas uji statistik. Tujuh prinsip ini adalah rangkuman kami dari enam sumber di bagian Referensi; pembagiannya menjadi tujuh adalah pilihan tim, bukan standar baku.
+
+### Miskonsepsi yang sering muncul
+
+| Miskonsepsi | Kenapa keliru | Yang lebih tepat |
+|---|---|---|
+| "Grafik yang menarik pasti grafik yang baik." | Efek visual bisa menutupi pesan atau mengubah ukuran yang terlihat. | Ukur dari apakah pesan terbaca benar (P1, P6). |
+| "Sumbu y selalu wajib mulai dari nol." | Benar untuk grafik batang karena yang dibaca panjangnya. Untuk grafik garis atau titik, yang dibaca posisinya. | Batang: mulai dari nol. Garis/titik: boleh tidak, asal rentang jelas dan tidak dimaksudkan membesar-besarkan (P3). |
+| "Rata-rata ± error bar sudah cukup mewakili data." | Sebaran berbeda bisa menghasilkan batang yang sama (Weissgerber dkk., 2015). | Untuk n kecil, tampilkan semua titik data (P4). |
+| "Pie chart cocok untuk membandingkan kategori." | Sudut dibaca kurang akurat daripada posisi (Cleveland dan McGill, 1984). | Pakai grafik batang atau dot chart yang diurutkan (P2). |
+| "Warna pelangi membuat data lebih jelas." | Gradasi kecerahannya tidak rata sehingga muncul batas palsu, dan sulit dibaca penderita buta warna (Crameri dkk., 2020). | Colormap ilmiah seragam (misalnya viridis atau batlow) (P5). |
+| "Panah atau garis antarvariabel berarti yang satu menyebabkan yang lain." | Arti panah bergantung pada jenis diagram: relasi, urutan langkah, atau klaim pengaruh (Buku PUDAL, Bab 23.9). | Tulis arti panah di legenda; klaim sebab-akibat hanya kalau sumber menunjukkannya (P2). |
+| "Penyederhanaan di gambar tidak perlu disebut." | Pembaca mengira gambar mewakili seluruh data atau seluruh temuan. | Tulis lingkup dan penyederhanaan di judul atau caption (P7). |
+| "Kalau AI yang membuat grafik dari data saya, angkanya pasti sesuai." | AI bisa salah salin, membulatkan, atau menambah angka yang tidak ada di data. | Cocokkan setiap angka di visual dengan sumbernya (P7). |
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
+
+```{mermaid}
+flowchart TD
+  T["Tujuan: pembaca menangkap pesan yang benar"] --> A["Pesan dan audiens (P1)"]
+  A --> B["Pilih encoding (P2)"]
+  B --> C["Jaga kejujuran skala (P3)"]
+  B --> D["Tampilkan data asli (P4)"]
+  B --> E["Warna yang berfungsi dan aksesibel (P5)"]
+  C --> F["Kurangi elemen tanpa informasi (P6)"]
+  D --> F
+  E --> F
+  F --> G["Caption dan keterlacakan sumber (P7)"]
+  G --> H{"Lolos daftar periksa?"}
+  H -- "Ya" --> I["Siap dipakai / direview rekan"]
+  H -- "Tidak" --> B
+```
+
+*Peta konsep K-V01.* Alurnya dibaca dari atas: pesan menentukan encoding; encoding harus dijaga kejujurannya lewat skala, data, dan warna; lalu figur dirapikan dan diberi caption. Kalau daftar periksa tidak lolos, kembali ke pemilihan encoding. Diagram ini sebenarnya flowchart (keluarga temporal/fungsional), jadi **panahnya berarti urutan kerja, bukan sebab-akibat**. Diagram dibuat Tim 09.
+
+### Daftar periksa K-V01
+
+Daftar ini dipakai ulang di S-V01 (memeriksa grafik buatan sendiri), P-V01 (bagian evaluasi prompt), dan C-V01 (memeriksa infografik dari paper).
+
+| No | Pertanyaan | Prinsip |
+|---|---|---|
+| 1 | Bisakah pesan figur ditulis dalam satu kalimat? | P1 |
+| 2 | Apakah jenis visual cocok dengan pertanyaannya (struktur, proses, atau besaran)? Untuk diagram, apakah arti panah dijelaskan? Untuk grafik, apakah nilai yang dibandingkan memakai posisi atau panjang, bukan sudut, luas, atau warna? | P2 |
+| 3 | Grafik batang mulai dari nol? Tidak ada efek 3D atau perspektif? | P3 |
+| 4 | Untuk sampel kecil, apakah titik data asli ikut ditampilkan? n disebut? | P4 |
+| 5 | Apakah warna punya fungsi, tidak memakai pasangan merah-hijau, dan tetap terbaca kalau dicetak hitam-putih? | P5 |
+| 6 | Apakah ada elemen yang bisa dihapus tanpa mengurangi informasi? | P6 |
+| 7 | Ada caption, satuan, arti error bar, dan sumber data? Lingkup dan penyederhanaan disebut? Setiap angka bisa ditunjuk lokasinya di sumber? | P7 |
+
+### Konsep prasyarat untuk artefak lain Tim 09
+
+| Artefak | Prinsip yang wajib dipahami lebih dulu | Catatan untuk pemilik |
+|---|---|---|
+| S-V01 Diagram konsep dan grafik yang benar (Sarah) | P2, P3, P4, P5 | Contoh salah vs benar di S-V01 bisa memakai Figur 1 dan 2 di bawah, atau dataset sendiri dengan pola yang sama. |
+| P-V01 Scientific Visual Designer (Kafka) | Semua, terutama P3 dan P7 | Daftar periksa di atas bisa jadi kriteria berhasil uji prompt. Masukan "menyesatkan" bisa memakai kasus sumbu terpotong. |
+| C-V01 dan Agent Package (Obert, Azka) | P7 | Tabel verifikasi angka di Agent Package adalah penerapan langsung P7. |
 
 ## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+
+Dua contoh di bawah memakai **data fiktif** yang sengaja dibuat kecil supaya polanya jelas. Data dan skrip pembuatnya ada di `visuals/05-01-01-k-v01-make-figures.py` (Python 3 dengan `matplotlib`).
+
+### Contoh 1: selisih kecil yang terlihat besar
+
+Situasi: seorang mahasiswa membandingkan rata-rata nilai kuis dua kelas, Kelas A = 78,4 dan Kelas B = 81,2. Ia membuat grafik batang di Excel dan membiarkan sumbu y otomatis.
+
+![Figur 1. Kiri: grafik batang dengan sumbu y dari 77 dan warna merah-hijau; batang Kelas B terlihat tiga kali tinggi Kelas A. Kanan: grafik yang sama dengan sumbu y dari 0, satu warna, dan angka tertulis di atas batang.](../../../visuals/05-01-01-k-v01-sumbu-terpotong.png){fig-alt="Dua grafik batang berdampingan. Kiri, sumbu y 77 sampai 82, batang merah Kelas A 78,4 dan batang hijau Kelas B 81,2, batang B terlihat jauh lebih tinggi. Kanan, sumbu y 0 sampai 100, dua batang abu-abu dengan label 78,4 dan 81,2 yang tingginya hampir sama."}
+
+*Figur 1. Rata-rata nilai kuis dua kelas (data fiktif). Kiri: versi awal. Kanan: versi perbaikan. Sumber data: dibuat Tim 09 untuk ilustrasi.*
+
+Langkah memeriksanya dengan daftar periksa:
+
+1. **Tulis pesannya (P1).** "Rata-rata Kelas B sedikit lebih tinggi daripada Kelas A." Kata kuncinya *sedikit*.
+2. **Cek skala (P3).** Sumbu y versi kiri mulai dari 77. Tinggi batang B yang terlihat adalah 81,2 − 77 = 4,2 dan batang A adalah 78,4 − 77 = 1,4, jadi B tampak **3 kali** lebih tinggi. Padahal nilai sebenarnya hanya berbeda sekitar 3,6% (81,2 / 78,4 ≈ 1,04). Grafik ini bertentangan dengan pesannya sendiri.
+3. **Cek warna (P5).** Merah dan hijau dipakai untuk dua kategori yang setara. Selain tidak punya arti, pasangan ini paling sulit dibedakan oleh penderita buta warna merah-hijau. Ganti dengan satu warna netral.
+4. **Perbaiki.** Sumbu y mulai dari 0, satu warna, dan nilai ditulis di atas batang supaya pembaca tidak perlu menaksir.
+5. **Tulis caption (P7).** Sebut apa yang dibandingkan, satuan atau rentang nilai, dan sumber data. Kalau ada, tambahkan n tiap kelas.
+
+### Contoh 2: rata-rata sama, cerita berbeda
+
+Situasi: dua metode belajar diuji pada masing-masing 8 mahasiswa. Nilai tugasnya:
+
+| Metode | Data (n = 8) | Rata-rata | SD |
+|---|---|---|---|
+| X | 62, 66, 70, 74, 76, 80, 84, 88 | 75,0 | 8,9 |
+| Y | 55, 57, 58, 60, 88, 90, 92, 100 | 75,0 | 19,1 |
+
+![Figur 2. Kiri: grafik batang rata-rata ± SD, kedua batang setinggi 75. Kanan: semua titik data; Metode X menyebar merata, Metode Y terpisah menjadi dua kelompok di sekitar 57 dan 92.](../../../visuals/05-01-01-k-v01-bar-vs-titik.png){fig-alt="Dua panel. Kiri, dua batang biru dan oranye sama tinggi di 75 dengan error bar, error bar oranye lebih panjang. Kanan, titik-titik data: titik biru menyebar dari 62 sampai 88, titik oranye terbagi dua kelompok, empat titik di 55 sampai 60 dan empat titik di 88 sampai 100, garis hitam rata-rata di 75 untuk keduanya."}
+
+*Figur 2. Nilai tugas dengan dua metode belajar (data fiktif, n = 8 per kelompok). Garis hitam pada panel kanan adalah rata-rata. Warna dari palet Okabe-Ito, seperti dimuat di Wong (2011). Sumber data: dibuat Tim 09 untuk ilustrasi.*
+
+Langkah memeriksanya:
+
+1. **Baca versi kiri saja.** Kesimpulan yang muncul: "kedua metode sama baiknya, Metode Y sedikit lebih bervariasi."
+2. **Terapkan P4: tampilkan semua titik.** Di panel kanan terlihat bahwa tidak ada satu pun mahasiswa Metode Y yang nilainya dekat 75. Separuh nilainya di bawah 60, separuh lagi di atas 88. Pertanyaan yang lebih tepat jadi: kenapa Metode Y membelah mahasiswa menjadi dua kelompok?
+3. **Pelajarannya.** Rata-rata dan SD tidak salah hitung, tetapi tidak cukup untuk n kecil. Inilah pola yang dibahas Weissgerber dkk. (2015).
+
+### Contoh 3: memeriksa visual buatan AI
+
+Prinsipnya sama, urutannya sedikit berbeda karena kita tidak membuat grafiknya sendiri:
+
+1. Sebelum meminta AI, tulis pesan (P1) dan siapkan data beserta lokasinya di sumber.
+2. Setelah AI memberi hasil, **cocokkan dulu setiap angka** di visual dengan data asli (P7). Catat di tabel: angka di visual, lokasi di sumber, cocok atau tidak.
+3. Baru setelah itu jalankan butir 2 sampai 6 daftar periksa.
+4. Kalau ada angka yang tidak bisa ditemukan di sumber, hapus atau minta AI memperbaikinya. Jangan dipakai.
+
+Prompt yang sudah disiapkan untuk alur ini ada di P-V01.
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+**Soal 1.** Sebuah poster seminar memuat grafik pie 3D berwarna pelangi berjudul "Platform belajar yang dipakai mahasiswa". Isinya lima kategori dengan persentase 24%, 22%, 20%, 18%, dan 16%. Tidak ada caption dan tidak disebut berapa responden. Sebutkan minimal tiga masalah grafik ini berdasarkan prinsip K-V01, dan usulkan bentuk perbaikannya.
+
+<details>
+<summary>Kunci dan indikator jawaban</summary>
+
+Jawaban dianggap benar kalau menyebut minimal tiga dari masalah berikut dengan alasan yang tepat:
+
+- **P2:** pie chart memaksa pembaca membandingkan sudut. Selisih antarkategori hanya 2 poin persen, sehingga hampir mustahil dibaca dari sudut. Perbaikan: grafik batang horizontal yang diurutkan dari terbesar.
+- **P3:** efek 3D membuat irisan di depan terlihat lebih besar daripada irisan di belakang. Perbaikan: grafik 2D.
+- **P5:** warna pelangi tidak punya makna urutan dan sebagian pasangan warnanya sulit dibedakan pembaca buta warna. Perbaikan: satu warna, atau satu warna sorotan untuk kategori yang dibahas.
+- **P7:** tanpa caption dan n, pembaca tidak tahu apakah 24% itu dari 25 orang atau 2.500 orang, dan tidak tahu sumber datanya. Perbaikan: caption berisi pertanyaan survei, n, waktu pengambilan data, dan sumber.
+
+Nilai penuh kalau jawaban juga menyebut bahwa perbaikan utama adalah mengganti encoding sudut menjadi posisi/panjang, bukan sekadar mengganti warna.
+
+</details>
+
+**Soal 2.** Kamu meminta AI membuat infografik dari sebuah paper. Hasilnya menulis "Nilai ujian naik 12%" di bagian tengah, lengkap dengan grafik batang yang sumbu y-nya mulai dari 60. Di paper, kamu tidak menemukan angka 12% di abstrak. Apa yang harus kamu lakukan, dan urutan mana yang benar?
+
+<details>
+<summary>Kunci dan indikator jawaban</summary>
+
+Urutan yang benar:
+
+1. **Cek angka dulu (P7).** Cari angka 12% di seluruh paper (teks, tabel, gambar, lampiran), bukan hanya abstrak. Kalau ketemu, catat lokasinya. Kalau tidak ketemu, angka itu **tidak boleh dipakai**, walaupun terlihat masuk akal. Kemungkinan AI membulatkan, menghitung sendiri, atau mengarang.
+2. **Baru cek sajian (P3).** Grafik batang dengan sumbu dari 60 membesar-besarkan selisih. Ganti sumbu agar mulai dari 0, atau ubah menjadi grafik titik dengan rentang yang ditulis jelas.
+3. **Catat** kesalahan AI ini di catatan penggunaan AI (apa yang salah, bagaimana ditemukan, apa yang diubah).
+
+Indikator benar: jawaban menempatkan verifikasi angka sebelum perbaikan tampilan, dan tidak mengusulkan "minta AI mengecek sendiri" sebagai langkah verifikasi satu-satunya, karena keputusan akurasi tetap di manusia.
+
+</details>
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+
+Referensi 1 sampai 5 dicek ke halaman penerbit atau DOI pada 5 Desember 2026 (judul, penulis, tahun, jurnal, nomor, DOI). Referensi 6 adalah buku ajar mata kuliah yang dibaca langsung dari situsnya. Kolom terakhir menunjukkan bagian sumber yang mendukung isi K-V01.
+
+1. Rougier, N. P., Droettboom, M., & Bourne, P. E. (2014). Ten simple rules for better figures. *PLOS Computational Biology, 10*(9), e1003833. <https://doi.org/10.1371/journal.pcbi.1003833> (open access).
+   Mendukung P1 (aturan 1, 2, dan 3), bagian Masalah (aturan 5), P3 (aturan 7), P5 (aturan 6), P6 (aturan 8 dan 9), dan P7 (aturan 4).
+2. Cleveland, W. S., & McGill, R. (1984). Graphical perception: Theory, experimentation, and application to the development of graphical methods. *Journal of the American Statistical Association, 79*(387), 531–554. <https://doi.org/10.1080/01621459.1984.10478080>
+   Mendukung P2: urutan akurasi tugas persepsi (bagian 3) dan eksperimen posisi vs sudut yang membandingkan grafik batang dan pie chart.
+3. Weissgerber, T. L., Milic, N. M., Winham, S. J., & Garovic, V. D. (2015). Beyond bar and line graphs: Time for a new data presentation paradigm. *PLOS Biology, 13*(4), e1002128. <https://doi.org/10.1371/journal.pbio.1002128> (open access).
+   Mendukung P4 dan Contoh 2: Fig 1 (sebaran berbeda menghasilkan grafik batang yang sama) dan rekomendasi univariate scatterplot untuk sampel kecil.
+4. Wong, B. (2011). Points of view: Color blindness. *Nature Methods, 8*, 441. <https://doi.org/10.1038/nmeth.1618>
+   Mendukung P5: masalah kombinasi merah-hijau dan palet delapan warna yang ramah buta warna (dipakai di Figur 2). Catatan: penerbit menerbitkan koreksi pada 14 Juli 2023 (<https://doi.org/10.1038/s41592-023-01974-0>). Koreksi itu hanya menambahkan rujukan yang terlewat: palet warna di artikel berasal dari presentasi Kei Ito dan Masataka Okabe (2002). Isi yang dipakai K-V01 tidak berubah, tetapi palet di Figur 2 kami sebut sebagai palet Okabe-Ito.
+5. Crameri, F., Shephard, G. E., & Heron, P. J. (2020). The misuse of colour in science communication. *Nature Communications, 11*, 5444. <https://doi.org/10.1038/s41467-020-19160-7> (open access, CC BY 4.0).
+   Mendukung P5: colormap pelangi dan merah-hijau mendistorsi data dan tidak terbaca pembaca dengan defisiensi penglihatan warna; anjuran memakai colormap ilmiah.
+6. Bab 23, "Tema 5 — Visualization: Visual Knowledge Engineering". Dalam *PUDAL: Navigasi Cerdas, Engine, dan Pembelajaran Adaptif* (buku ajar mata kuliah; nama penyusun dan tahun tidak tercantum di halaman). <https://azral1962.github.io/Buku_PUDAL_Triune_Academic_Commons_Gabungan/tise-six-themes/06-tema5-visualisasi.html>, diakses 5 Desember 2026.
+   Mendukung P2: tiga keluarga visual dan satu pelengkap (23.2) serta semantik panah (23.9); P7: menyatakan lingkup dan penyederhanaan di judul atau caption (23.8); dan dua miskonsepsi tentang panah dan penyederhanaan.
+
+Rumusan tujuh prinsip, daftar periksa, syarat keterlacakan angka (P7), dan contoh data adalah karya Tim 09 dan tidak dikutip dari sumber mana pun.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** Draf seluruh isi (tujuh prinsip, tabel miskonsepsi awal, contoh, soal latihan, figur, dan skrip) ditulis Natasha. Pada 5 Desember 2026, AI generatif (Claude, Anthropic) dipakai untuk mereview draf dan merevisi beberapa bagian: (1) menyelaraskan P2 dan P7 dengan bab Tema 5 Buku PUDAL (tiga keluarga visual, semantik panah, pernyataan lingkup dan penyederhanaan) beserta butir 2 dan 7 daftar periksa dan sasaran pembelajaran no. 2; (2) menambah dua baris miskonsepsi (panah sebagai sebab-akibat, penyederhanaan tidak disebut); (3) memperbaiki rujukan nomor aturan Rougier dkk. (2014); (4) menambah keterangan arti panah di caption peta konsep; (5) menambah referensi no. 6. AI juga menjalankan ulang skrip figur dan mencocokkan hasilnya dengan angka di teks (rasio 3,00 kali vs 1,036 kali; SD 8,88 dan 19,07), dan memeriksa keberadaan koreksi 2023 untuk Wong (2011) lewat pencarian web.
+- **Pengecekan manusia:** Natasha membuka kelima DOI pada 5 Desember 2026 dan mencocokkan judul, penulis, tahun, jurnal, dan DOI, lalu membaca ulang semua bagian hasil revisi AI sebelum diajukan. Koreksi 2023 untuk Wong (2011) dicatat di referensi no. 4.
+- **Keterbatasan yang tersisa:** dua referensi berbayar (Cleveland dan McGill, 1984; Wong, 2011) dicek lewat halaman DOI dan metadata penerbit, belum lewat teks lengkap; klaim yang diambil dari keduanya mengikuti ringkasan yang umum dikutip dan perlu dicek ulang kalau akses teks lengkap tersedia.
+- **Data:** semua data contoh fiktif dan dibuat untuk ilustrasi. Tidak ada data pribadi, data responden, atau gambar berhak cipta di artefak ini. Hasil wawancara R03 hanya dicatat tanpa identitas.
+- **Visual:** kedua figur dibuat dari skrip, bukan gambar hasil AI, dan tidak boleh dipakai sebagai bukti temuan empiris apa pun.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- Reviewer dari tim lain: **[TODO]** nama reviewer dari Tim 08 (diusulkan, belum dihubungi)
+- Bukti uji: **[TODO]** minimal satu pengguna di luar tim mengerjakan Soal 1 dan 2 tanpa dibantu; catat kode (U01/U02), jawaban, dan bagian yang membingungkan (koordinasi dengan Sarah)
+- Temuan dan revisi: **[TODO]** tiap komentar review dijawab: diperbaiki, dijelaskan, atau belum bisa beserta alasannya
+- Tautan PR/Issue: **[TODO]** tautan Issue 05.01.01 dan PR dari branch `tim-09/05-01-01-prinsip-visual`
+
+> **Status DRAFT:** isi K-V01 sudah lengkap dan referensi sudah dicek, tetapi belum direview tim lain dan belum diuji pengguna di luar tim.
