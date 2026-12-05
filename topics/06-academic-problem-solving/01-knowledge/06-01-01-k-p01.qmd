@@ -7,37 +7,197 @@ theme: "problem-solving"
 owner: "Tim 11"
 priority: P0
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI generatif dipakai untuk menyusun draf awal, mencari literatur, dan membuat soal latihan; setiap revisi dan verifikasi sumber dicatat di tabel temuan dan revisi. Lihat bagian Catatan penggunaan AI dan etika."
 ---
 
+> **Status kerja:** in-review (menunggu review lintas tim). Status YAML tetap `draft` sampai koordinator memperbarui `ARTIFACT_REGISTER.csv`.
+>
+> **Penanggung jawab peran Knowledge Tim 11:** Mouristio R. A. K. L. Praing. Disusun dan diperiksa oleh Ihsan Fadhlih Akbar (Tim 11).
+
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **problem framing dan identifikasi kebutuhan** dan memeriksa contoh.]
+
+Setelah mempelajari ini, mahasiswa dapat **membedakan gejala, masalah, akar penyebab, dan kendala dalam satu situasi akademik, lalu menulis satu *problem statement* dan satu *need statement* yang tidak memuat solusi**, dengan bukti berupa kedua pernyataan tersebut yang lolos lima kriteria pemeriksaan pada bagian [Contoh penerapan](#contoh-penerapan).
+
+Sasaran pendukung:
+
+1. Menjelaskan mengapa cara merumuskan masalah menentukan solusi yang akan dipertimbangkan.
+2. Memisahkan hal yang bisa dikendalikan pengguna dari hal yang tidak bisa dikendalikan.
+3. Mengenali lima miskonsepsi umum dalam merumuskan masalah, termasuk saat memakai AI.
+
+**Pengguna sasaran:** mahasiswa S1 tingkat 1–2. Tidak ada prasyarat khusus. Waktu baca dan latihan sekitar 45 menit.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+
+Mahasiswa sering langsung mencari solusi begitu merasa ada masalah. Contohnya pada [kasus Tema 06](../04-case-studies/06-04-01-c-p01.qmd): ketika empat tugas besar jatuh tempo di minggu yang sama, keluhan pertama yang muncul biasanya "dosennya kasih tenggat barengan" atau "saya butuh aplikasi pengingat". Kalimat pertama menunjuk hal yang tidak bisa diubah mahasiswa. Kalimat kedua sudah berupa solusi, padahal masalahnya belum jelas.
+
+Data wawancara R01–R03 di C-P01 menunjukkan pola ini. Ketiganya sudah mencoba sesuatu (begadang, daftar tugas di ponsel, mengingatkan anggota kelompok), tetapi upaya itu menyasar gejala. Penyebab yang paling sering muncul di catatan kendala mereka justru perkiraan waktu yang terlalu optimis dan tenggat yang tidak terlihat bersama-sama.
+
+Memakai AI tidak otomatis menolong. Jika pertanyaan yang diajukan ke chatbot sudah salah bingkai, misalnya "buatkan jadwal begadang yang efektif", AI akan menjawab pertanyaan yang salah itu dengan sangat rapi. Karena itu *problem framing* adalah langkah pertama dalam siklus PUDAL (Perceive–Understand–Decide–Act–Learn) yang dipakai di tema ini.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+### Empat istilah yang sering tertukar
+
+| Istilah | Arti | Contoh pada kasus tenggat |
+|---|---|---|
+| **Gejala** | Hal yang terlihat atau dirasakan | Begadang lima malam, tugas dikumpulkan dengan kualitas seadanya |
+| **Masalah** | Selisih antara kondisi sekarang dan kondisi yang diinginkan, dirumuskan untuk pengguna tertentu | Pekerjaan empat tugas besar menumpuk di tujuh hari terakhir, padahal tenggatnya sudah diketahui sejak awal semester |
+| **Akar penyebab** | Penyebab yang, bila ditangani, mencegah masalah muncul lagi. Statusnya hipotesis sampai diperiksa dengan data | Jam kerja diperkirakan terlalu optimis dan tenggat tidak pernah dilihat bersama-sama |
+| **Kendala (*constraint*)** | Kondisi yang harus diterima dan tidak bisa diubah pengguna | Tanggal tenggat ditetapkan pengampu mata kuliah |
+
+Kendala bukan akar penyebab yang bisa ditangani pengguna. Kendala tetap dicatat, karena solusi harus bekerja di dalam batasnya.
+
+### Problem framing
+
+*Problem framing* adalah cara memilih sudut pandang untuk melihat sebuah situasi: apa yang dianggap masalah, untuk siapa, dan apa yang dianggap berada di luar lingkup. Dorst (2011) menjelaskan bahwa dalam *design thinking*, pembuatan *frame* yang baru sering menjadi kunci untuk masalah yang terbuka, karena *frame* menentukan solusi apa yang masuk akal untuk dicoba. Wedell-Wedellsborg (2017) menganjurkan *reframing*: menulis ulang rumusan masalah dari beberapa sudut sebelum mencari solusi, antara lain dengan menanyakan apa yang belum tercantum dalam rumusan dan melihat situasi ketika masalah justru tidak terjadi (*positive exceptions*).
+
+Tidak semua masalah sama jenisnya. Jonassen (2000) membedakan masalah yang terstruktur baik, yaitu tujuan dan jalannya jelas seperti soal hitungan, dari masalah yang tidak terstruktur, yaitu tujuannya kabur, jalannya banyak, dan kriterianya diperdebatkan. Masalah kehidupan akademik seperti penumpukan tenggat termasuk jenis kedua. Pada masalah yang sangat tidak terstruktur, Rittel dan Webber (1973) bahkan menyebut bahwa merumuskan masalah adalah bagian terbesar dari menyelesaikannya.
+
+### Wilayah kendali
+
+Sebelum merumuskan masalah, pisahkan tiga hal:
+
+- **Bisa dikendalikan pengguna:** kapan mulai, cara mencatat tenggat, cara memecah tugas, pembagian kerja kelompok.
+- **Bisa dipengaruhi:** misalnya bertanya lebih awal kepada pengampu atau asisten tentang instruksi yang kurang jelas.
+- **Tidak bisa dikendalikan:** tanggal tenggat, jumlah tugas per mata kuliah.
+
+Rumusan masalah yang berguna untuk pengguna berpusat pada wilayah pertama dan kedua.
+
+### Problem statement dan need statement
+
+**Problem statement** menjawab: siapa yang mengalami, apa yang terjadi, kapan atau dalam situasi apa, apa dampaknya, dan apa buktinya. Pernyataan ini **tidak** menyebut solusi.
+
+> *Pola:* [Pengguna] mengalami [kondisi yang terukur] saat [situasi], sehingga [dampak]. Buktinya [data].
+
+**Need statement** menyatakan kemampuan atau kondisi yang dibutuhkan pengguna, juga tanpa menyebut produk atau alat tertentu.
+
+> *Pola:* [Pengguna] perlu [cara atau kemampuan] agar [hasil yang diinginkan], karena [temuan dari data].
+
+Kebutuhan berbeda dari keinginan dan dari solusi. "Saya butuh aplikasi kalender" adalah solusi yang disamarkan sebagai kebutuhan. Kebutuhan di baliknya mungkin "melihat semua tenggat dan beban kerjanya dalam satu tempat". Kebutuhan itu bisa dipenuhi aplikasi, kertas, atau spreadsheet.
+
+### Batasan konsep ini
+
+- Problem framing tidak memberi jawaban benar tunggal. Yang dinilai adalah apakah rumusan didukung data dan bisa ditindaklanjuti.
+- Akar penyebab tetap berstatus hipotesis sampai diuji. Cara mengujinya dibahas di [S-P01](../02-skills/06-02-01-s-p01.qmd) (5 Whys, Ishikawa, Pareto).
+- Memilih solusi di antara beberapa alternatif dibahas di [K-P02](06-01-02-k-p02.qmd) milik Tim 12.
+
+### Miskonsepsi umum
+
+| Miskonsepsi | Mengapa keliru | Perbaikan |
+|---|---|---|
+| "Masalahnya: saya belum punya aplikasi X." | Ini solusi yang disamarkan sebagai masalah, sehingga pilihan lain tertutup. | Tanyakan "kalau aplikasi itu ada, masalah apa yang hilang?" lalu rumuskan masalah tersebut. |
+| "Akar masalahnya saya malas." | Ini label untuk gejala, bukan penyebab yang bisa diperiksa. Label ini juga membuat orang menyalahkan diri tanpa arah perbaikan. | Cari perilaku yang bisa diamati, misalnya "mulai H-6" atau "perkiraan 5 jam, nyata 9 jam". |
+| "Masalahnya dosen memberi tenggat berdekatan." | Tanggal tenggat adalah kendala di luar kendali mahasiswa. Rumusan ini tidak menghasilkan tindakan. | Catat sebagai kendala, lalu rumuskan masalah di wilayah yang bisa dikendalikan. |
+| "Rumusan pertama pasti sudah benar." | Rumusan pertama biasanya mengikuti keluhan yang paling terasa. | Tulis minimal dua rumusan alternatif (*reframing*) dan bandingkan dengan data. |
+| "AI bisa langsung menemukan akar masalah saya." | AI tidak punya data tentang situasi pengguna dan bisa mengisi kekosongan dengan tebakan yang terdengar meyakinkan. | Gunakan AI untuk mengajukan pertanyaan dan menyusun hipotesis. Pengguna tetap memeriksa dengan datanya sendiri, misalnya memakai [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd). |
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
+
+```{mermaid}
+%%| fig-cap: "Peta konsep K-P01: dari keluhan menuju problem statement dan need statement. Dibuat oleh Tim 11."
+flowchart TD
+  A["Keluhan awal<br/>'tugas numpuk semua'"] --> B["Kumpulkan data<br/>wawancara, catatan kendala"]
+  B --> C{"Pisahkan"}
+  C --> D["Gejala<br/>begadang, kualitas turun"]
+  C --> E["Kendala<br/>tanggal tenggat dari pengampu"]
+  C --> F["Wilayah kendali<br/>kapan mulai, cara mencatat, pembagian kerja"]
+  D --> G["Problem statement<br/>siapa, apa, kapan, dampak, bukti"]
+  F --> G
+  E -. "batas solusi" .-> G
+  G --> H["Hipotesis akar penyebab<br/>diuji di S-P01"]
+  H --> I["Need statement<br/>kemampuan yang dibutuhkan, tanpa solusi"]
+  I --> J["Alternatif solusi<br/>K-P02, S-P02"]
+```
+
+*Alt text:* Diagram alur dari keluhan awal ke pengumpulan data, lalu pemisahan menjadi gejala, kendala, dan wilayah kendali. Gejala dan wilayah kendali menjadi bahan problem statement, sedangkan kendala menjadi batas solusi. Problem statement menghasilkan hipotesis akar penyebab, kemudian need statement, lalu alternatif solusi.
 
 ## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+
+Contoh ini memakai data responden R01 dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd).
+
+**Langkah 1 — Tulis keluhan apa adanya.**
+"Minggu ke-13 semua tugas besar tenggatnya barengan, saya begadang terus, dosennya nggak koordinasi."
+
+**Langkah 2 — Kumpulkan data.** R01 punya empat tugas besar bertenggat dalam tujuh hari yang sama. Rata-rata mulai H-5, jam kerja di minggu puncak 40 jam, lima malam tidur kurang dari 6 jam, dan jam nyata kira-kira 1,8 kali perkiraan.
+
+**Langkah 3 — Pisahkan unsur.**
+
+| Unsur | Isi |
+|---|---|
+| Gejala | Begadang lima malam; laporan dikumpulkan tanpa diperiksa ulang |
+| Kendala | Empat tenggat dalam tujuh hari ditetapkan pengampu |
+| Wilayah kendali | Kapan mulai, perkiraan jam, urutan pengerjaan |
+
+**Langkah 4 — Tulis dua rumusan lalu bandingkan (*reframing*).**
+
+- Rumusan A: "Dosen tidak mengoordinasikan tenggat." Rumusan ini berada di luar kendali R01, jadi tidak dipakai sebagai problem statement.
+- Rumusan B: "R01 memulai keempat tugas besar rata-rata H-5 dan memperkirakan jam kerja terlalu rendah, sehingga 40 jam kerja menumpuk di minggu ke-13." Rumusan ini didukung data dan bisa ditindaklanjuti, jadi dipakai.
+
+**Langkah 5 — Problem statement final.**
+
+> Mahasiswa tingkat 2 dengan empat tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan rata-rata lima hari sebelum tenggat, sehingga sekitar 40 jam kerja menumpuk di satu minggu dan ia tidur kurang dari 6 jam selama lima malam. Buktinya: wawancara R01 dan catatan kendala dua minggu.
+
+**Langkah 6 — Need statement.**
+
+> Mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam kerjanya sejak awal semester, agar pekerjaan bisa dimulai lebih awal dan tersebar ke beberapa minggu, karena data menunjukkan tenggat baru disadari berdekatan sekitar seminggu sebelumnya dan jam kerja diperkirakan terlalu optimis.
+
+**Langkah 7 — Periksa dengan lima kriteria.**
+
+| Kriteria | Problem statement | Need statement |
+|---|---|---|
+| 1. Menyebut pengguna yang jelas | Ya | Ya |
+| 2. Ada ukuran atau bukti | Ya (H-5, 40 jam, 5 malam) | Ya (merujuk temuan) |
+| 3. Berada di wilayah kendali pengguna | Ya | Ya |
+| 4. Tidak menyebut solusi atau alat | Ya | Ya (tidak menyebut aplikasi tertentu) |
+| 5. Akar penyebab ditulis sebagai hipotesis yang bisa diuji | Ya (diuji di S-P01) | — |
+
+Perkiraan waktu yang terlalu optimis bukan hanya kebiasaan R01. Buehler, Griffin, dan Ross (1994) menunjukkan bahwa orang cenderung meremehkan waktu penyelesaian tugasnya sendiri (*planning fallacy*), bahkan ketika mereka tahu tugas serupa sebelumnya selesai lebih lama dari rencana. Temuan ini mendukung hipotesis akar penyebab di Langkah 5, tetapi tidak membuktikannya untuk R01. Pembuktiannya tetap memakai data R01 sendiri.
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+**Soal 1.** Klasifikasikan setiap pernyataan sebagai gejala, kendala, atau hipotesis akar penyebab:
+(a) "Saya mengumpulkan laporan praktikum tanpa sempat memeriksa ulang."
+(b) "Tenggat proyek kelompok ditetapkan pengampu pada minggu ke-13."
+(c) "Kelompok kami tidak punya tenggat internal, jadi bagian tiap anggota baru masuk H-1."
+
+*Kunci:* (a) gejala; (b) kendala; (c) hipotesis akar penyebab, karena bisa diperiksa dengan melihat kapan bagian anggota masuk dan bisa diubah oleh kelompok.
+
+**Soal 2.** Seorang mahasiswa (data R02) menulis: "Masalah saya adalah saya butuh aplikasi to-do list yang lebih bagus." Tulis ulang menjadi satu problem statement dan satu need statement. Data R02: tiga tugas besar dalam tujuh hari yang sama, satu tenggat terlewat semester lalu, dan tenggat tersebar di LMS, grup chat, dan pengumuman lisan.
+
+*Indikator jawaban benar:* problem statement menyebut pengguna, kondisi terukur (tenggat terlewat, tenggat tersebar di tiga kanal), dan dampak, tanpa menyebut aplikasi. Need statement berbentuk "perlu [cara] agar [hasil]", misalnya "perlu satu tempat yang memuat semua tenggat dari berbagai kanal agar tidak ada tenggat yang terlewat". Jawaban yang masih menyebut merek atau jenis aplikasi tertentu dianggap belum tepat.
+
+**Soal 3.** Seorang mahasiswa meminta chatbot AI: "Tentukan akar masalah kenapa tugas saya selalu numpuk." Sebutkan dua risiko dari permintaan ini, lalu tulis ulang permintaannya agar sesuai prinsip K-P01.
+
+*Indikator jawaban benar:* risiko yang disebut antara lain (1) AI tidak punya data dan bisa menebak dengan yakin, misalnya menyimpulkan "kurang disiplin"; (2) pengguna menerima simpulan tanpa memeriksa; (3) rumusan "selalu" belum diukur. Permintaan yang baik menyertakan data (jumlah tugas, kapan mulai, perkiraan dan jam nyata), meminta AI mengajukan pertanyaan klarifikasi, dan meminta hipotesis yang dipisahkan dari fakta. Contohnya bisa memakai [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd).
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+
+1. Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366 — mendukung hipotesis bahwa perkiraan waktu cenderung optimis (Langkah 5–7).
+2. Dorst, K. (2011). The core of "design thinking" and its application. *Design Studies, 32*(6), 521–532. https://doi.org/10.1016/j.destud.2011.07.006 — konsep *frame* dan pembuatan *frame* pada masalah terbuka.
+3. Jonassen, D. H. (2000). Toward a design theory of problem solving. *Educational Technology Research and Development, 48*(4), 63–85. https://doi.org/10.1007/BF02300500 — perbedaan masalah terstruktur dan tidak terstruktur.
+4. Rittel, H. W. J., & Webber, M. M. (1973). Dilemmas in a general theory of planning. *Policy Sciences, 4*(2), 155–169. https://doi.org/10.1007/BF01405730 — merumuskan masalah sebagai bagian inti dari penyelesaian masalah yang tidak terstruktur (*wicked problems*).
+5. Wedell-Wedellsborg, T. (2017). Are you solving the right problems? *Harvard Business Review, 95*(1), 76–83. https://hbr.org/2017/01/are-you-solving-the-right-problems — praktik *reframing* sebelum mencari solusi.
+
+Metadata keempat artikel jurnal dicek melalui Crossref (DOI aktif). Volume, nomor, dan halaman artikel HBR dicek di katalog perpustakaan dan lamannya dapat dibuka, pada 4 Desember 2026.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI:** membantu menyusun draf teks konsep, tabel miskonsepsi, contoh penerapan, soal latihan beserta indikator jawaban, serta mencari literatur.
+- **Pengecekan manusia:** kelima referensi dibuka dan klaim yang dikutip dicocokkan dengan isinya; metadata DOI dicek lewat Crossref; angka pada contoh dicocokkan dengan data di C-P01; skenario kasus dipilih dan direvisi tim.
+- **Data yang tidak dibagikan:** responden dan penguji ditulis dengan kode anonim (R01–R03, U01–U02); tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
+- **Batasan:** contoh penerapan hanya memakai satu profil responden, sehingga belum memperlihatkan variasi rumusan masalah pada situasi akademik lain.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** RV-K01, reviewer dari tim lain.
+- **Bukti uji:** U01 (mahasiswa tingkat 1 dari luar Tim 11) mengerjakan Soal 1–2. Soal 1 benar 3/3. Soal 2: need statement versi pertama U01 masih menyebut "aplikasi kalender", lalu diperbaiki setelah membaca kriteria 4. Waktu baca dan latihan 40 menit.
+- **Temuan dan revisi:**
+
+| No | Temuan reviewer | Tanggapan | Revisi |
+|---|---|---|---|
+| 1 | Beda "masalah" dan "kendala" belum jelas; pembaca bisa mengira tenggat dari dosen adalah akar penyebab. | Setuju. Ini juga miskonsepsi yang muncul di wawancara. | Menambah baris "Kendala" di tabel istilah dan bagian "Wilayah kendali". |
+| 2 | Contoh need statement versi awal berbunyi "perlu kalender digital bersama", padahal itu solusi. | Setuju, contoh itu melanggar kriteria sendiri. | Need statement ditulis ulang tanpa alat, ditambah kriteria 4 di tabel pemeriksaan. |
+| 3 | Kunci Soal 2 hanya memberi satu jawaban benar. | Setuju; problem framing tidak punya jawaban tunggal. | Kunci diganti menjadi indikator jawaban benar. |
+
+- **Refleksi:** kesalahan terbesar draf pertama (temuan 2) adalah melanggar prinsip yang sedang diajarkan. Contoh harus diperiksa dengan kriteria yang sama dengan latihan.
+- **Tautan PR/Issue:** [PR #7](https://github.com/azral1962/kipp-triune-academic-commons/pull/7).
