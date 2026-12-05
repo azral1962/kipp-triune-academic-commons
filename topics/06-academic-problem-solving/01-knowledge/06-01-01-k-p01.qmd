@@ -12,7 +12,7 @@ ai_usage: "AI generatif dipakai untuk menyusun draf awal, mencari literatur, dan
 
 > **Status kerja:** in-review (menunggu review lintas tim). Status YAML tetap `draft` sampai koordinator memperbarui `ARTIFACT_REGISTER.csv`.
 >
-> **Penanggung jawab peran Knowledge Tim 11:** Mouristio R. A. K. L. Praing. Disusun dan diperiksa oleh Ihsan Fadhlih Akbar (Tim 11).
+> **Penanggung jawab peran Knowledge Tim 11:** Mouristio R. A. K. L. Praing. Disusun dan diperiksa oleh  Mouristio R. A. K. L. Praing  (Tim 11).
 
 ## Sasaran pembelajaran
 
