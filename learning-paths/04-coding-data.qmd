@@ -43,9 +43,14 @@ Untuk artefak yang dikelola **Tim 07** (`04.01.01` -> `04.02.01` -> `04.03.01` -
 - [P-C01 (`04.03.01`) — Code & Data Analysis Assistant (Coding Tutor and Debugging Assistant)](../topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd) · Tim 07
 
 ### Jalur Artefak Tim 08 (Mitra Tema 04 — Dikelola Tim 08)
-- [K-C02 — Analisis data, validasi, dan reproduksibilitas](../topics/04-coding-data/01-knowledge/04-01-02-k-c02.qmd)
-- [S-C02 — Notebook Pandas dan Matplotlib](../topics/04-coding-data/02-skills/04-02-02-s-c02.qmd)
-- [P-C02 — Data Analysis and Result Verification](../topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd)
+
+Jalur Tim 08 adalah **lanjutan** jalur Tim 07: setelah dataset dibersihkan hingga `142` mahasiswa unik (`04.01.01` → `04.02.01` → `04.03.01`), peserta beralih dari pertanyaan *"apakah datanya bersih?"* ke *"apakah kesimpulannya boleh dipercaya dan dapat diulang orang lain?"*. Urutan yang disarankan (estimasi tambahan ±1,5 jam):
+
+1. [K-C02 (`04.01.02`) — Analisis data, validasi, dan reproduksibilitas](../topics/04-coding-data/01-knowledge/04-01-02-k-c02.qmd) · Tim 08. Memahami uji sensitivitas imputasi, Pearson vs Spearman, korelasi ≠ kausalitas, serta syarat reproduksibilitas (versi pustaka, *seed*, *checksum*, *Restart & Run All*).
+2. [S-C02 (`04.02.02`) — Notebook Pandas dan Matplotlib](../topics/04-coding-data/02-skills/04-02-02-s-c02.qmd) · Tim 08. Mempraktikkan `groupby` per Program Studi, uji sensitivitas, diagnostik residu, dan dua grafik informatif pada [`notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb`](../notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb). Prasyarat: `04.01.02` dan `04.02.01`.
+3. [P-C02 (`04.03.02`) — Data Analysis and Result Verification](../topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd) · Tim 08. Memakai AI sebagai **auditor** hasil analisis (bukan pembuat kesimpulan) dan menguji prompt pada kasus jebakan klaim kausal.
+
+Jalur ini bermuara pada studi kasus kolaboratif [`04.04.01 (C-C01)`](../topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd), bagian *Ruang Integrasi Kontribusi Tim 08*.
 
 ### Studi Kasus Kolaboratif Tema 04 (Tim 07 + Tim 08)
 - [C-C01 (`04.04.01`) — Analisis dataset akademik dengan verifikasi](../topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd) · Tim 07+08
@@ -62,6 +67,19 @@ Untuk artefak yang dikelola **Tim 07** (`04.01.01` -> `04.02.01` -> `04.03.01` -
 - **Kepatuhan Validasi Domain (30%):** Seluruh pernyataan `assert` aktif dan lulus 100%.
 - **Verifikasi Statistik & Visualisasi (20%):** Angka korelasi (`r = 0.727` untuk Jam Belajar vs IPK) dan grafik selaras dengan keluaran eksekusi notebook.
 - **Transparansi AI & Refleksi PUDAL (20%):** Peran AI, batasan imputasi median, dan bukti pemeriksaan manusia dicatat jujur.
+
+### Rubrik Tambahan Jalur Tim 08 (Reproduksibilitas & Verifikasi Hasil)
+Tugas: jalankan [`notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb`](../notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb) dengan *Restart & Run All*, lalu tulis ringkasan satu halaman tentang apa yang boleh dan tidak boleh disimpulkan dari `r = 0.727`.
+
+| Kriteria uji reproduksibilitas dan verifikasi | Bobot (dari 100 poin tambahan) | Bukti lulus |
+|---|---:|---|
+| Lingkungan tercatat (versi Python/`pandas`/`numpy`/`matplotlib`, `seed = 42`, checksum, `150` baris input) dan checksum cocok | 20 | Keluaran sel 1 notebook; `assert` checksum lulus |
+| *Pipeline* menghasilkan tepat `142` mahasiswa unik dan seluruh `assert` lulus pada *Restart & Run All* | 20 | Sel 2 tanpa error |
+| Uji sensitivitas dilaporkan lengkap: imputasi (`n = 142`) vs eksklusi (`n = 126`) vs *complete-case* (`n = 108`), serta Pearson vs Spearman | 25 | Tabel sensitivitas sama dengan keluaran notebook |
+| Interpretasi tidak melebihi data: korelasi tidak ditulis sebagai kausalitas, mengutip penurunan koefisien jam belajar pada regresi berganda, dan menyebut batas data sintetis | 25 | Ringkasan satu halaman; skor penuh bila tidak ada klaim *"pasti menyebabkan"* |
+| Dua grafik Tim 08 tersimpan di `visuals/` dan selaras dengan angka tabel | 10 | Berkas `04_02_02_*.png` dapat dibuka |
+
+Penilaian oleh rekan: pertukarkan notebook dengan pasangan, jalankan ulang tanpa mengubah kode, dan catat apakah hasil identik.
 
 ## Bukti penggunaan
 
