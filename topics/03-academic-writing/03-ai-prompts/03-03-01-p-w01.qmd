@@ -331,7 +331,7 @@ Informasi pribadi atau data sensitif tidak diperlukan untuk menggunakan prompt i
 - Reviewer dari tim lain: Davindra Rasya Nugroho (Tim 06)
 - Bukti uji: [Tautan bukti pengujian](https://chatgpt.com/share/6b13d585-d170-83ec-9ba9-c50b16c7d658)
 - Temuan dan revisi: Catatan reviewer ditindaklanjuti melalui penyempurnaan V2, terutama pada penanganan klarifikasi, evaluasi outline, dan verifikasi referensi akademik.
-- Tautan PR/Issue: [Tautan PR/Issue]
+- Tautan PR/Issue: https://github.com/azral1962/kipp-triune-academic-commons/pull/15#issue-6809739601
 
 Refleksi:
 
