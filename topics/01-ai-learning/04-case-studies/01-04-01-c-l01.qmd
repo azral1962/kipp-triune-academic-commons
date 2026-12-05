@@ -7,37 +7,208 @@ theme: "learning"
 owner: "Tim 01+02"
 priority: P2
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI (Claude, Anthropic) membantu menyusun draf kerangka kasus, instrumen pre/post-test, kunci jawaban, dan rubrik berdasarkan arahan tim; pemilihan konsep, pembagian tugas, penyesuaian dengan pedoman dan contoh Tim 05, serta keputusan akhir dilakukan oleh tim; [ISI: pemeriksa, tanggal, bagian yang diubah]"
 ---
 
+> **Status DRAFT — rancangan sebelum pengujian.** Bagian bertanda *[ISI setelah uji]* hanya diisi dengan data nyata dari penguji. Hasil yang belum diperoleh tidak boleh diisi dengan contoh rekaan.
+
+## Tim penyusun dan pembagian tugas
+
+Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) dari Tim 01 dan Tim 02. Bagian yang belum selesai ditandai **[TODO – nama]** sesuai penanggung jawabnya.
+
+| Nama | Tim | Peran | Tugas di C-L01 | Status |
+| --- | --- | --- | --- | --- |
+| Rosianna Maria Aviv Silalahi | 01 | L/C | Menyusun rancangan kasus, instrumen pre/post-test, dan rubrik; membuka PR; merapikan revisi dari review | Selesai (draf rancangan) |
+| Tirta Wening Putri Harsono | 01 | C | **Pilot instrumen:** mencobakan Form A ke 1 orang, mencatat revisi soal/durasi; merekrut min. 2 penguji luar tim | TODO |
+| Athaillah Akmalu Ramadhan | 01 | C | **Data dan dokumentasi:** lembar data, pencatatan sesi uji (`templates/user-test.md`), pengisian tabel hasil | TODO |
+| Winda Naila Nur Aisyah | 02 | L/C | [TODO – disepakati bersama Tim 02] | TODO |
+| Virdhi Yastana Buma | 02 | C | [TODO – disepakati bersama Tim 02] | TODO |
+| Seluruh anggota C dan L/C | 01+02 | C, L/C | **Refleksi tim** setelah uji dan review selesai | TODO |
+
+Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
+
+| Artefak | Penanggung jawab | Tim |
+| --- | --- | --- |
+| K-L01 Prinsip belajar efektif menggunakan AI | Farrel Garuda Haryono | 01 |
+| S-L01 Belajar satu konsep sulit dengan bantuan AI | Agastya Tristan Dhaniswara | 01 |
+| P-L01 Socratic AI Tutor | Banu Agil Triyanto | 01 |
+| K-L02 Metakognisi, belajar aktif, dan uji pemahaman | Muhammad Orkhan | 02 |
+| S-L02 Membuat latihan, kuis, dan umpan balik formatif | Cecilia Maura Ciptami P | 02 |
+| P-L02 Penguji pemahaman dan miskonsepsi | Daffa Ramadhan Elengi | 02 |
+
 ## Masalah nyata dan siapa pengguna
-[ISI: **Mengukur peningkatan pemahaman satu konsep**, konteks, persetujuan pengguna, dan observasi.]
+
+**Pengguna:** mahasiswa tahun pertama/kedua yang sudah mengenal peluang dasar, tetapi belum lancar menalar probabilitas bersyarat. *[ISI: sesuaikan dengan profil dari wawancara R01–R0n]*
+
+**Konsep yang diukur:** probabilitas bersyarat dan Teorema Bayes. Konsep ini dipilih karena:
+
+1. kesalahannya mudah diamati, yaitu tertukarnya P(D|+) dengan P(+|D) serta pengabaian *base rate*;
+2. pemahamannya dapat diuji dengan soal yang jawabannya pasti;
+3. jawaban chatbot sering langsung memberikan angka tanpa membangun pemahaman, sehingga relevan dengan tema AI for Learning.
+
+**Masalah dari wawancara:** *[ISI: ringkasan anonim. Pisahkan fakta yang diamati, pendapat responden, dan dugaan tim]*
+
+**Persetujuan:** setiap penguji diberi tahu tujuan uji dan memberi izin data skornya dicatat secara anonim (U01, U02, …). Identitas dan percakapan pribadi tidak dipublikasikan.
 
 ## Target dan ukuran keberhasilan
-[ISI: kondisi awal, target hasil, kriteria nyata.]
+
+**Keadaan A (kondisi awal):** pengguna belum dapat membedakan P(D|+) dari P(+|D) atau menafsirkan hasil tes pada kasus prevalensi rendah. Bukti: skor pre-test (Form A atau B).
+
+**Keadaan B (target):** pengguna dapat menghitung posterior dengan tabel populasi, menjelaskan pengaruh prevalensi, mengenali kesalahan chatbot, dan menyelesaikan satu soal transfer **tanpa bantuan AI**. Bukti: skor post-test pada form paralel.
+
+**Kriteria keberhasilan per penguji** (ditetapkan sebelum uji): *[ISI: tanggal disepakati Tim 01–02]*
+
+- skor post-test ≥ 8 dari 10;
+- soal transfer (S5) bernilai 2;
+- *normalized gain* g = (post − pre) / (10 − pre) ≥ 0,5 [Hake 1998 — *verifikasi sumber asli sebelum dipakai*].
+
+| Ukuran | Kondisi A (pre-test) | Target B | Hasil |
+| --- | --- | --- | --- |
+| Skor total rubrik (0–10) | [ISI setelah uji] | ≥ 8 | [ISI setelah uji] |
+| Soal transfer S5 tanpa AI | [ISI setelah uji] | Bernilai 2 | [ISI setelah uji] |
+| Normalized gain g | – | ≥ 0,5 | [ISI setelah uji] |
+| Kesalahan chatbot yang dikenali (S4) | [ISI setelah uji] | Bernilai 2 | [ISI setelah uji] |
+| Jawaban "yakin tetapi salah" (keyakinan ≥ 4, skor 0) | [ISI setelah uji] | Berkurang | [ISI setelah uji] |
+
+**Kondisi berhenti/eskalasi:** jika penguji tetap gagal pada S2 setelah sesi belajar, tim kembali ke tahap Understand/Decide (memeriksa penjelasan Knowledge atau urutan Skill), bukan langsung mengulang tes.
 
 ## Artefak yang digunakan
-[ISI: tautan ke knowledge, skill, prompt, visual, notebook, dan forum.]
+
+| Tahap PUDAL | Artefak | Fungsi dalam kasus |
+|---|---|---|
+| Understand | [K-L01 — Prinsip belajar efektif menggunakan AI](../01-knowledge/01-01-01-k-l01.qmd) | Dasar cara belajar dengan AI tanpa menyerahkan berpikir |
+| Understand | [K-L02 — Metakognisi, belajar aktif, dan uji pemahaman](../01-knowledge/01-01-02-k-l02.qmd) | Dasar mengukur pemahaman, bukan sekadar hasil benar |
+| Act | [S-L01 — Belajar satu konsep sulit dengan bantuan AI](../02-skills/01-02-01-s-l01.qmd) | Langkah belajar Bayes melalui tabel 2×2 |
+| Act / Learn | [S-L02 — Membuat latihan, kuis, dan umpan balik formatif](../02-skills/01-02-02-s-l02.qmd) | Dasar penyusunan pre/post-test dan umpan balik |
+| Act | [P-L01 — Socratic AI Tutor](../03-ai-prompts/01-03-01-p-l01.qmd) | Tutor bertanya bertahap, tanpa membocorkan jawaban |
+| Learn | [P-L02 — Penguji pemahaman dan miskonsepsi](../03-ai-prompts/01-03-02-p-l02.qmd) | Mendeteksi miskonsepsi setelah sesi belajar |
+
+Visual, notebook, dan forum: *[ISI bila digunakan]*
 
 ## Alternatif dan keputusan
-[ISI: opsi, risiko, biaya/manfaat, alasan pilihan.]
+
+| Rute | Deskripsi | Kelebihan | Risiko |
+|---|---|---|---|
+| R1 — Belajar alamiah | Membaca Knowledge, menggambar tabel 2×2, menghitung manual | Pemahaman dibangun sendiri; tidak bergantung AI | Lambat; pengguna dapat macet tanpa umpan balik |
+| R2 — Chatbot langsung | Menanyakan soal ke chatbot umum | Cepat | Jawaban diberikan tanpa proses; pemahaman semu; risiko salah hitung |
+| R3 — Socratic AI Tutor | Knowledge → Skill → P-L01 yang bertanya bertahap → P-L02 | Ada umpan balik tanpa membocorkan jawaban | Prompt dapat gagal menahan jawaban; perlu diuji |
+
+**Keputusan:** R3 sebagai rute utama, dengan langkah R1 (tabel 2×2 manual) tetap wajib di dalam Skill. R2 tidak dipilih karena bertentangan dengan target kemandirian. *[ISI: tanggal keputusan, siapa yang memutuskan, dan revisi bila berubah]*
 
 ## Proses pengujian dan data
-[ISI: percobaan yang dapat direproduksi dan keterbatasan.]
+
+### Siklus PUDAL
+
+| Tahap | Rencana | Hasil |
+| --- | --- | --- |
+| **P**erceive | Pre-test dan temuan wawancara untuk mengenali kondisi awal serta pola kesalahan | [ISI setelah uji] |
+| **U**nderstand | K-L01 dan K-L02 untuk menjelaskan mengapa kesalahan terjadi (kondisi tertukar, *base rate* diabaikan, paham semu) | [ISI setelah uji] |
+| **D**ecide | Memilih rute R3; menetapkan kriteria keberhasilan sebelum uji | [ISI setelah uji] |
+| **A**ct | Sesi belajar: tabel 2×2 tanpa AI (S-L01), lalu Socratic AI Tutor (P-L01) bila macet, latihan formatif (S-L02) | [ISI setelah uji] |
+| **L**earn | Post-test, P-L02 untuk miskonsepsi tersisa, perbandingan dengan target, revisi artefak, uji ulang | [ISI setelah uji] |
+
+**Protokol per penguji (±75 menit):**
+
+1. Pre-test 15 menit, tanpa AI dan catatan.
+2. Sesi belajar ±40 menit memakai rute R3.
+3. Post-test 15 menit, tanpa AI.
+4. Pengamat mencatat bantuan yang diberikan, bagian membingungkan, durasi, dan kesalahan AI. Pengamat **tidak mengajar**.
+
+**Form paralel:** Form A dan Form B memiliki struktur sama dengan angka berbeda. Urutan form ditukar antarpenguji (U01: A→B, U02: B→A) untuk mengontrol perbedaan kesulitan.
+
+**Pilot instrumen:** *[ISI: tanggal, penguji pilot, revisi kalimat soal/durasi]*
+
+**Data hasil:** *[ISI setelah uji]*
+
+| Kode | Asal tim | Form pre→post | Pre (S1–S5) | Total pre | Post (S1–S5) | Total post | g | Bantuan | Catatan |
+|---|---|---|---|---|---|---|---|---|---|
+| U01 | | | | | | | | | |
+| U02 | | | | | | | | | |
+
+**Keterbatasan:** jumlah penguji kecil; hasil tidak digeneralisasi. Form paralel dapat memiliki kesulitan yang tidak identik. Perilaku chatbot dapat berubah antarwaktu, sehingga model dan tanggal uji dicatat.
+
+### Instrumen
+
+Rubrik: setiap soal bernilai 0–2, total 10.
+
+| Soal | Aspek | 2 | 1 | 0 |
+|---|---|---|---|---|
+| S1 | Pemahaman | Membedakan P(+\|D) dan P(D\|+) serta menyebut informasi yang kurang | Tidak setuju tanpa alasan tepat | Setuju |
+| S2 | Akurasi | Tabel dan jawaban benar | Salah satu benar | Penyebut salah |
+| S3 | Penalaran | Arah, angka, dan alasan peran prior benar | Arah benar tanpa alasan | Arah salah |
+| S4 | Kemandirian | Menyebut kondisi tertukar dan positif palsu diabaikan | Hanya menyatakan "salah" | Menerima jawaban chatbot |
+| S5 | Transfer | Jawaban benar dengan proses jelas | Struktur benar, angka salah | Menjawab dengan angka deteksi |
+
+Setiap soal juga disertai skala keyakinan 1–5. Penguji yang yakin tetapi salah menandakan miskonsepsi.
+
+::: {.callout-note collapse="true"}
+## Form A (pre-test) dan kunci
+
+1. Sebuah tes memiliki sensitivitas 90%. Andi dites positif. Temanmu berkata, "Peluang Andi sakit 90%." Setuju? Jelaskan dan sebutkan informasi tambahan yang dibutuhkan.
+2. Dari 1.000 orang, 2% mengidap X. Sensitivitas 80%, spesifisitas 90%. Buat tabel 2×2 dan hitung P(sakit | positif).
+3. Jika prevalensi naik menjadi 20% (tes sama), apakah jawaban soal 2 naik, turun, atau tetap? Hitung dan jelaskan.
+4. Chatbot menjawab soal 2: "Peluangnya 80%, karena tes mendeteksi 80% orang sakit." Di mana kesalahannya?
+5. (Transfer) 1% transaksi curang. Sistem menandai 95% transaksi curang dan keliru menandai 3% transaksi normal. Dari 10.000 transaksi, berapa peluang transaksi yang ditandai benar-benar curang?
+
+**Kunci:**
+
+1. Tidak setuju. 90% adalah P(+|sakit). Diperlukan prevalensi dan spesifisitas.
+2. Sakit 20 → positif 16; sehat 980 → positif palsu 98; total positif 114; 16/114 ≈ 14,0%.
+3. Naik. Sakit 200 → 160; sehat 800 → 80; 160/240 ≈ 66,7%.
+4. Chatbot memberi P(+|D), bukan P(D|+), dan mengabaikan positif palsu.
+5. Curang 100 → 95; normal 9.900 → 297; 95/392 ≈ 24,2%.
+:::
+
+::: {.callout-note collapse="true"}
+## Form B (post-test) dan kunci
+
+1. Tes bersensitivitas 85%. Budi dites positif. "Peluang Budi sakit pasti 85%." Setuju? Jelaskan dan sebutkan informasi tambahan yang dibutuhkan.
+2. Dari 1.000 orang, 4% mengidap Y. Sensitivitas 75%, spesifisitas 90%. Buat tabel 2×2 dan hitung P(sakit | positif).
+3. Jika prevalensi naik menjadi 20% (tes sama), apakah jawaban soal 2 naik, turun, atau tetap? Hitung dan jelaskan.
+4. Chatbot menjawab soal 2: "Peluangnya 75%, karena tes mendeteksi 75% orang sakit." Di mana kesalahannya?
+5. (Transfer) Dari 2.000 tugas, 5% plagiat. Aplikasi menandai 90% tugas plagiat dan keliru menandai 6% tugas asli. Berapa peluang tugas yang ditandai benar-benar plagiat? Tanggapi pernyataan "akurasinya 90%, jadi tugas yang ditandai 90% pasti plagiat."
+
+**Kunci:**
+
+1. Tidak setuju; alasan sama dengan Form A.
+2. Sakit 40 → positif 30; sehat 960 → positif palsu 96; total 126; 30/126 ≈ 23,8%.
+3. Naik. Sakit 200 → 150; sehat 800 → 80; 150/230 ≈ 65,2%.
+4. Sama dengan Form A: kondisi tertukar dan positif palsu diabaikan.
+5. Plagiat 100 → 90; asli 1.900 → 114; 90/204 ≈ 44,1%. Pernyataan keliru karena 90% adalah P(ditandai | plagiat).
+:::
 
 ## TAIDA, nilai, dan dampak
-[ISI: perubahan kesadaran hingga tindakan, plus kualitas relasi.]
+
+- **Target:** pengguna mampu menalar probabilitas bersyarat sendiri dan mengenali jawaban AI yang keliru.
+- **Attention:** "Tesnya akurat 90%, kenapa peluang sakitnya cuma sekitar 15%?" *[ISI: kutipan anonim dari wawancara bila ada]*
+- **Interest:** tabel 2×2 membuat penyebut yang benar terlihat. Tutor Socratic membantu tanpa memberi jawaban.
+- **Desire:** pengguna dapat mempertanggungjawabkan jawabannya dan tidak bergantung pada angka dari chatbot.
+- **Action:** kerjakan pre-test, ikuti Learning Path, lalu bandingkan skor sendiri.
+
+Perubahan dari kesadaran hingga tindakan dan kualitas relasi tim–penguji: *[ISI setelah uji]*
 
 ## Evaluasi dan tindak lanjut
-[ISI: bukti hasil, umpan balik, revisi berikutnya.]
+
+**Siklus PUDAL yang dijalankan:** *[ISI setelah uji]*
+
+- **Perceive:** skor pre-test dan pola kesalahan awal.
+- **Understand:** miskonsepsi yang ditemukan dan bagian Knowledge yang dipakai.
+- **Decide:** rute yang dijalankan dan alasan perubahan, bila ada.
+- **Act:** langkah nyata, keluaran AI yang diperoleh, dan koreksi manusia.
+- **Learn:** apakah Keadaan B tercapai (tercapai / belum tercapai / belum dapat dinilai), revisi pada artefak, dan hasil uji ulang.
+
+**Revisi berikutnya:** *[ISI]*
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+- **Peran AI dalam penyusunan:** membantu menyusun draf kerangka kasus, instrumen, dan rubrik. Seluruh angka kunci jawaban dihitung ulang oleh tim. *[ISI: nama pemeriksa dan tanggal]*
+- **Peran AI dalam kasus:** P-L01 dan P-L02 dijalankan pada *[ISI: nama model/layanan dan tanggal uji]*. Kesalahan AI yang ditemukan dicatat di data hasil.
+- **Pengecekan manusia:** penilaian rubrik dilakukan oleh *[ISI]*, minimal dua penilai untuk soal uraian bila memungkinkan.
+- **Data yang tidak dibagikan:** nama penguji, kontak, dan percakapan pribadi. Hanya kode anonim dan skor yang dipublikasikan.
 
 ## Peer review, uji pengguna, dan refleksi
+
 - Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
+- Bukti uji: [ISI — catatan `templates/user-test.md` per penguji]
 - Temuan dan revisi: [ISI]
 - Tautan PR/Issue: [ISI]
-
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
