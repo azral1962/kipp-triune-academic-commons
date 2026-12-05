@@ -8,7 +8,21 @@ title: "AI for Coding & Data Analysis"
 **Status:** rancangan awal / draft.
 
 ## Target pengguna
-[ISI hasil wawancara tentang kebutuhan belajar pada tema ini.]
+Mahasiswa sarjana lintas program studi yang mulai memakai Python/Notebook dan asisten AI untuk mengolah data akademik (survei organisasi, data praktikum, tugas akhir). Kebutuhan belajar yang dituju: (1) memastikan data benar-benar bersih sebelum dianalisis (jalur Tim 07), dan (2) memastikan kesimpulan statistik tervalidasi, tidak melebihi bukti, dan dapat diulang orang lain (jalur Tim 08). Deskripsi ini dirumuskan dari isi artefak, bukan dari hasil wawancara; wawancara pengguna masih perlu dilakukan pada tahap uji pengguna.
+
+## Paket artefak Tim 08 (9 komponen)
+
+| # | Komponen | Lokasi |
+|---|---|---|
+| 1 | Knowledge `04.01.02` (K-C02) | [01-knowledge/04-01-02-k-c02.qmd](01-knowledge/04-01-02-k-c02.qmd) |
+| 2 | Skill `04.02.02` (S-C02) | [02-skills/04-02-02-s-c02.qmd](02-skills/04-02-02-s-c02.qmd) |
+| 3 | Prompt `04.03.02` (P-C02) | [03-ai-prompts/04-03-02-p-c02.qmd](03-ai-prompts/04-03-02-p-c02.qmd) |
+| 4 | Notebook analisis | [04_02_02_pandas_matplotlib_reproduksibilitas.ipynb](../../notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb) |
+| 5 | Visual distribusi Program Studi | [04_02_02_distribusi_prodi.png](../../visuals/04_02_02_distribusi_prodi.png) |
+| 6 | Visual verifikasi residu dan korelasi | [04_02_02_verifikasi_residu_korelasi.png](../../visuals/04_02_02_verifikasi_residu_korelasi.png) |
+| 7 | Dataset bersama (rujukan, milik Tim 07) | [04_akademik_survei_kotor.csv](../../datasets/04_akademik_survei_kotor.csv) |
+| 8 | Bagian Tim 08 pada studi kasus `04.04.01` | [04-case-studies/04-04-01-c-c01.qmd](04-case-studies/04-04-01-c-c01.qmd) |
+| 9 | Jalur artefak Tim 08 pada alur belajar | [learning-paths/04-coding-data.qmd](../../learning-paths/04-coding-data.qmd) |
 
 ## Daftar artefak berdasarkan prioritas
 
