@@ -7,37 +7,285 @@ theme: "research"
 owner: "Tim 03"
 priority: P0
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI digunakan untuk membantu penyusunan draf, pengorganisasian materi, dan penyempurnaan bahasa. Verifikasi sumber dan validasi akhir menjadi tanggung jawab tim."
 ---
 
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **struktur paper dan pembacaan kritis** dan memeriksa contoh.]
+
+Modul ini ditujukan bagi mahasiswa yang ingin mengembangkan kemampuan membaca dan mengevaluasi paper ilmiah sebagai dasar penelitian literatur, baik secara mandiri maupun dengan bantuan AI.
+
+Setelah mempelajari modul ini, mahasiswa mampu:
+
+1. Mengidentifikasi struktur paper ilmiah dan menjelaskan fungsi setiap bagiannya.
+2. Menerapkan metode pembacaan paper secara sistematis sesuai kebutuhan penelitian.
+3. Mengevaluasi kesesuaian antara pertanyaan penelitian, metode, hasil, dan kesimpulan.
+4. Membedakan hubungan korelasional dengan hubungan sebab-akibat.
+5. Mengidentifikasi keterbatasan penelitian dan memverifikasi klaim berdasarkan sumber asli sebelum menggunakannya dalam sintesis literatur.
+
+Keberhasilan pembelajaran ditunjukkan melalui kemampuan mahasiswa dalam mengidentifikasi klaim, bukti pendukung, dan keterbatasan penelitian, serta merumuskan kesimpulan yang sesuai dengan bukti ilmiah.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+
+Pembacaan literatur ilmiah merupakan salah satu tahapan penting dalam penyusunan karya akademik. Pembacaan yang hanya berfokus pada judul, abstrak, dan kesimpulan berpotensi menghasilkan pemahaman yang tidak menyeluruh. Informasi pada bagian tersebut perlu ditinjau kembali melalui metode, hasil, dan keterbatasan penelitian agar dapat diinterpretasikan secara tepat.
+
+Penggunaan AI dapat membantu mahasiswa memahami dan meringkas paper secara lebih efisien. Namun, keluaran AI berpotensi mengandung ketidakakuratan, seperti kesalahan penyajian data, pengabaian hasil yang tidak signifikan, atau interpretasi hubungan korelasional sebagai hubungan sebab-akibat.
+
+Oleh karena itu, kemampuan pembacaan kritis diperlukan untuk mengevaluasi informasi yang diperoleh dari paper maupun ringkasan yang dihasilkan AI. Kemampuan ini membantu mahasiswa memastikan bahwa klaim yang digunakan dalam karya akademik memiliki dasar ilmiah yang dapat dipertanggungjawabkan.
+
+Modul ini menjadi landasan bagi pengembangan keterampilan membaca dan meringkas paper berbantuan AI, penggunaan prompt *Critical Paper Reader*, serta penyusunan sintesis lima paper terverifikasi dalam studi kasus bersama Tim 03 dan Tim 04.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+### 1. Struktur paper ilmiah
+
+Paper ilmiah umumnya disusun secara sistematis untuk menjelaskan permasalahan, proses penelitian, hasil, dan interpretasinya. Salah satu struktur yang umum digunakan dalam penelitian empiris adalah IMRaD (*Introduction, Methods, Results, and Discussion*). Struktur tersebut dapat berbeda sesuai bidang keilmuan dan jenis publikasi.
+
+Pemahaman terhadap fungsi setiap bagian membantu pembaca menemukan informasi yang diperlukan dan mengevaluasi bukti yang disajikan.
+
+| Bagian paper | Fungsi | Pertanyaan kritis |
+|---|---|---|
+| Judul dan abstrak | Memberikan gambaran umum mengenai tujuan, metode, dan hasil penelitian. | Apakah klaim yang disampaikan sesuai dengan hasil penelitian? |
+| Pendahuluan (*Introduction*) | Menjelaskan latar belakang, penelitian terdahulu, kesenjangan penelitian, dan tujuan penelitian. | Apa permasalahan yang ingin dijawab dan mengapa penelitian ini diperlukan? |
+| Metode (*Methods*) | Menjelaskan rancangan penelitian, karakteristik peserta, instrumen, dan teknik analisis data. | Apakah metode yang digunakan sesuai untuk menjawab pertanyaan penelitian? |
+| Hasil (*Results*) | Menyajikan temuan berdasarkan data dan analisis yang dilakukan. | Apa temuan utamanya? Hasil mana yang signifikan dan tidak signifikan? |
+| Diskusi (*Discussion*) | Menginterpretasikan hasil dan menghubungkannya dengan penelitian terdahulu. | Apakah interpretasi penulis didukung oleh data yang tersedia? |
+| Kesimpulan (*Conclusion*) | Merangkum temuan utama dan implikasi penelitian. | Apakah kesimpulan sesuai dengan metode dan hasil penelitian? |
+| Keterbatasan (*Limitations*) | Menjelaskan kondisi yang membatasi interpretasi hasil penelitian. | Sejauh mana hasil penelitian dapat diterapkan atau digeneralisasikan? |
+| Daftar pustaka (*References*) | Mendokumentasikan sumber yang digunakan dalam penelitian. | Apakah sumber yang digunakan relevan dan dapat ditelusuri? |
+
+### 2. Metode pembacaan bertahap (*Three-Pass Approach*)
+
+Keshav (2007) memperkenalkan *Three-Pass Approach*, yaitu metode pembacaan paper melalui hingga tiga tahapan dengan tingkat kedalaman yang berbeda. Pendekatan ini membantu pembaca memperoleh pemahaman umum sebelum mengevaluasi penelitian secara lebih mendalam.
+
+| Tahapan | Aktivitas pembacaan | Estimasi durasi | Hasil yang diharapkan |
+|---|---|---|---|
+| *First Pass* | Membaca judul, abstrak, pendahuluan, judul setiap bagian, kesimpulan, dan meninjau daftar pustaka. | 5–10 menit | Memahami gambaran umum dan menentukan relevansi paper. |
+| *Second Pass* | Membaca isi paper secara lebih menyeluruh dengan memperhatikan metode, tabel, grafik, dan hasil utama tanpa mendalami seluruh detail teknis. | Hingga 1 jam | Memahami substansi penelitian dan menjelaskan temuan beserta bukti pendukungnya. |
+| *Third Pass* | Menelaah penelitian secara mendalam dengan meninjau kembali asumsi, metode, argumentasi, dan proses analisis, serta mencoba membangun ulang penelitian dengan asumsi yang sama seperti penulis (*virtually re-implement*). | 4–5 jam bagi pemula | Mengidentifikasi asumsi tersembunyi, kekuatan, kelemahan, dan keterbatasan penelitian. |
+
+Estimasi durasi mengacu pada Keshav (2007) dan dapat berbeda sesuai kompleksitas paper, pengetahuan awal pembaca, serta tujuan pembacaan.
+
+Pada tahap pertama, pembaca dapat menggunakan lima aspek evaluasi yang dikenal sebagai *Five Cs*.
+
+| Aspek | Deskripsi | Pertanyaan panduan |
+|---|---|---|
+| *Category* | Jenis penelitian yang dilakukan. | Paper ini termasuk jenis penelitian apa? |
+| *Context* | Posisi penelitian terhadap literatur sebelumnya. | Bagaimana penelitian ini berkaitan dengan penelitian terdahulu? |
+| *Correctness* | Kewajaran asumsi yang digunakan dalam penelitian. | Apakah asumsi yang digunakan masuk akal? |
+| *Contributions* | Kontribusi utama penelitian. | Pengetahuan atau temuan apa yang dihasilkan? |
+| *Clarity* | Kejelasan penyampaian informasi. | Apakah isi penelitian disampaikan secara sistematis dan mudah dipahami? |
+
+Kelima aspek tersebut memberikan dasar evaluasi awal terhadap paper. Pemeriksaan lebih mendalam terhadap validitas metode dan kesesuaian kesimpulan dilakukan pada tahapan pembacaan berikutnya.
+
+### 3. Korelasi dan kausalitas
+
+Korelasi merupakan hubungan statistik antara dua variabel yang menunjukkan kecenderungan keduanya untuk berubah secara berkaitan. Sementara itu, kausalitas menunjukkan bahwa perubahan pada suatu variabel menyebabkan perubahan pada variabel lainnya.
+
+| Aspek | Korelasi | Kausalitas |
+|---|---|---|
+| Pengertian | Hubungan statistik antara dua variabel. | Hubungan sebab-akibat antara dua variabel. |
+| Interpretasi | Perubahan suatu variabel berkaitan dengan perubahan variabel lainnya. | Perubahan suatu variabel menyebabkan perubahan variabel lainnya. |
+| Bukti yang diperlukan | Data yang menunjukkan adanya hubungan statistik. | Bukti dan rancangan penelitian yang mendukung inferensi sebab-akibat. |
+| Contoh | Penggunaan video pendek berkaitan dengan skor konsentrasi yang lebih rendah. | Penggunaan video pendek menyebabkan penurunan konsentrasi. |
+
+Hubungan korelasional tidak secara langsung membuktikan kausalitas. Hubungan tersebut dapat dipengaruhi oleh faktor lain (*confounding variables*) atau memiliki arah sebab-akibat yang terbalik (*reverse causality*).
+
+Sebagai contoh, hubungan antara intensitas penggunaan video pendek dan konsentrasi dapat dipengaruhi oleh kualitas tidur, kebiasaan belajar, atau kemampuan pengendalian diri. Kemungkinan lain adalah individu yang mengalami kesulitan berkonsentrasi lebih tertarik untuk mengonsumsi video pendek.
+
+Untuk mendukung kesimpulan kausal, diperlukan rancangan penelitian yang memadai, misalnya eksperimen terkontrol dengan pembagian peserta secara acak.
+
+### 4. Evaluasi klaim dan bukti penelitian
+
+Pembacaan kritis dilakukan dengan membedakan klaim yang disampaikan penulis, bukti yang mendukung klaim tersebut, dan keterbatasan dalam interpretasinya.
+
+| Komponen | Pengertian | Aspek yang diperiksa |
+|---|---|---|
+| Klaim (*Claim*) | Pernyataan atau kesimpulan yang disampaikan penulis. | Ketepatan dan cakupan pernyataan. |
+| Bukti (*Evidence*) | Data atau hasil analisis yang mendukung suatu klaim. | Kesesuaian metode, ukuran sampel, hasil statistik, dan konsistensi data. |
+| Keterbatasan (*Limitation*) | Kondisi yang membatasi interpretasi atau penerapan hasil. | Potensi bias, faktor perancu, keterbatasan metode, dan generalisasi. |
+
+Suatu klaim perlu dinilai berdasarkan kualitas dan kecukupan bukti yang mendukungnya. Apabila bukti hanya menunjukkan hubungan antara dua variabel, kesimpulan tidak seharusnya menyatakan hubungan sebab-akibat tanpa dasar tambahan.
+
+Hasil yang signifikan secara statistik juga tidak selalu menunjukkan bahwa pengaruhnya besar atau penting secara praktis. Sebaliknya, hasil yang tidak signifikan tidak secara langsung membuktikan bahwa suatu hubungan tidak ada.
+
+### 5. Miskonsepsi umum dalam membaca paper
+
+| Miskonsepsi | Penjelasan |
+|---|---|
+| Paper yang telah diterbitkan dalam jurnal selalu menghasilkan kesimpulan yang benar. | Publikasi ilmiah tetap memiliki keterbatasan metode, data, dan interpretasi yang perlu dievaluasi. |
+| Abstrak sudah cukup untuk memahami seluruh penelitian. | Abstrak merupakan ringkasan yang tidak selalu mencakup seluruh detail metode, hasil, dan keterbatasan. |
+| Korelasi yang signifikan membuktikan hubungan sebab-akibat. | Signifikansi statistik tidak secara langsung membuktikan kausalitas. |
+| Kata *impact* atau *effect* pada judul membuktikan adanya pengaruh kausal. | Kekuatan klaim ditentukan oleh rancangan dan bukti penelitian, bukan pemilihan istilah pada judul. |
+| Hasil yang tidak signifikan dapat diabaikan. | Hasil yang tidak signifikan tetap relevan dalam memahami keseluruhan temuan penelitian. |
+| Ringkasan AI dapat langsung digunakan sebagai sumber akademik. | Informasi yang dihasilkan AI perlu diperiksa terhadap sumber ilmiah asli sebelum digunakan. |
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
+
+```{mermaid}
+flowchart TD
+    A[Pertanyaan penelitian] --> B[Metode penelitian]
+    B --> C[Pengumpulan dan analisis data]
+    C --> D[Hasil penelitian]
+    D --> E[Interpretasi dan kesimpulan]
+    B --> F[Evaluasi kritis]
+    D --> F
+    E --> F
+    G[Keterbatasan penelitian] --> F
+    F --> H[Klaim yang didukung bukti]
+```
+
+*Gambar 1. Hubungan antara tahapan penelitian dan proses evaluasi kritis terhadap klaim ilmiah.*
+
+Kesimpulan penelitian perlu ditinjau berdasarkan kesesuaian antara pertanyaan penelitian, metode, hasil analisis, dan keterbatasannya. Evaluasi tersebut membantu pembaca menentukan sejauh mana suatu klaim dapat didukung oleh bukti yang tersedia.
 
 ## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+
+Pembacaan kritis diterapkan pada paper Yan dkk. (2024) berjudul *Mobile Phone Short Video Use Negatively Impacts Attention Functions: An EEG Study*. Penelitian ini membahas hubungan antara kecenderungan kecanduan video pendek melalui perangkat seluler dan fungsi atensi.
+
+### Identifikasi struktur dan temuan penelitian
+
+| Aspek | Hasil pembacaan kritis | Lokasi sumber |
+|---|---|---|
+| Tujuan penelitian | Menganalisis hubungan antara kecenderungan kecanduan video pendek dan fungsi atensi berdasarkan pengukuran perilaku serta aktivitas otak. | Pendahuluan |
+| Rancangan penelitian | Penelitian menggunakan analisis korelasional tanpa pembagian peserta secara acak berdasarkan paparan video pendek. | Bagian 2 |
+| Karakteristik peserta | Melibatkan 48 orang dewasa sehat berusia 18–33 tahun yang direkrut melalui WeChat. | Bagian 2.1 |
+| Instrumen penelitian | Menggunakan kuesioner kecenderungan kecanduan video pendek, *Attention Network Test* (ANT), dan *electroencephalography* (EEG). | Bagian 2 |
+| Jumlah data EEG | Analisis EEG menggunakan data 45 peserta setelah data tiga peserta dikeluarkan karena artefak gerakan kepala. | Bagian 3.3 |
+| Hasil pengukuran perilaku | Tidak ditemukan korelasi signifikan antara kecenderungan kecanduan video pendek dan efisiensi ketiga jaringan atensi pada ANT. | Bagian 3.2.2 |
+| Hasil EEG yang tidak signifikan | Tidak ditemukan korelasi signifikan antara kecenderungan kecanduan video pendek dan indeks EEG standar untuk jaringan *alerting*, *orienting*, dan kontrol eksekutif. | Bagian 3.3.1 |
+| Hasil EEG yang signifikan | Ditemukan korelasi negatif pada daya theta frontal dalam kondisi *incongruent* dikurangi *neutral* (r = −0,395; p = 0,007). Hubungan tetap signifikan setelah memperhitungkan jenis kelamin, usia, kecemasan, dan depresi. | Bagian 3.3.2 dan Tabel 6 |
+| Keterbatasan | Ukuran dan keragaman sampel terbatas, komposisi gender belum seimbang, serta diperlukan penelitian longitudinal untuk mengevaluasi hubungan sebab-akibat. | Bagian 6 |
+
+### Evaluasi menggunakan Five Cs
+
+| Aspek | Hasil evaluasi |
+|---|---|
+| *Category* | Penelitian empiris dengan analisis korelasional yang menggunakan pengukuran perilaku dan EEG. |
+| *Context* | Berkaitan dengan penelitian mengenai penggunaan media digital, pengendalian diri, dan fungsi atensi. |
+| *Correctness* | Metode mendukung evaluasi hubungan antarvariabel, tetapi belum memberikan bukti yang cukup untuk menetapkan kausalitas. |
+| *Contributions* | Memberikan bukti empiris mengenai hubungan kecenderungan kecanduan video pendek dengan ukuran aktivitas otak tertentu. |
+| *Clarity* | Metode, hasil, dan keterbatasan disajikan secara terstruktur. Namun, penggunaan istilah *negatively impacts* pada judul berpotensi memberikan interpretasi kausal. |
+
+### Evaluasi kesesuaian klaim dan bukti
+
+Judul penelitian menggunakan istilah *negatively impacts*, yang dapat diinterpretasikan sebagai pernyataan sebab-akibat. Namun, rancangan penelitian tersebut berfokus pada identifikasi hubungan antara kecenderungan kecanduan video pendek dan fungsi atensi.
+
+Temuan EEG menunjukkan hubungan negatif antara kecenderungan kecanduan video pendek dan ukuran aktivitas theta pada area frontal dalam kondisi tugas tertentu. Hubungan tersebut tetap signifikan setelah memperhitungkan jenis kelamin, usia, kecemasan, dan depresi.
+
+Meskipun demikian, penelitian tidak menemukan korelasi signifikan pada efisiensi ketiga jaringan atensi berdasarkan pengukuran perilaku maupun indeks EEG standarnya. Oleh karena itu, hasil penelitian belum cukup untuk menyimpulkan bahwa penggunaan video pendek secara langsung menyebabkan penurunan kemampuan atensi.
+
+### Perumusan kesimpulan berdasarkan bukti
+
+Berdasarkan hasil pembacaan kritis, kesimpulan penelitian dapat dirumuskan sebagai berikut.
+
+> Pada sampel dewasa muda yang diteliti, kecenderungan kecanduan video pendek berkaitan dengan ukuran aktivitas theta frontal tertentu. Namun, penelitian belum memberikan bukti yang cukup untuk menetapkan hubungan sebab-akibat maupun menunjukkan penurunan fungsi atensi berdasarkan pengukuran perilaku pada ANT.
+
+Contoh tersebut menunjukkan pentingnya membedakan temuan empiris, interpretasi penulis, dan kesimpulan yang dapat didukung oleh rancangan penelitian.
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+### Soal 1 — Identifikasi korelasi dan kausalitas
+
+Sebuah penelitian melalui survei pada satu periode menemukan bahwa mahasiswa dengan intensitas penggunaan video pendek yang tinggi memiliki skor konsentrasi lebih rendah.
+
+Apakah hasil penelitian tersebut cukup untuk menyimpulkan bahwa penggunaan video pendek menyebabkan penurunan konsentrasi? Jelaskan alasan dan berikan satu kemungkinan penjelasan alternatif.
+
+**Indikator jawaban benar:**
+
+- Mengidentifikasi hubungan tersebut sebagai korelasi.
+- Menjelaskan bahwa rancangan penelitian belum cukup untuk menetapkan kausalitas.
+- Memberikan minimal satu kemungkinan faktor perancu atau arah sebab-akibat alternatif.
+
+### Soal 2 — Evaluasi metode dan hasil penelitian
+
+Abstrak sebuah paper menyatakan bahwa suatu metode pembelajaran efektif meningkatkan performa akademik mahasiswa.
+
+Sebutkan tiga aspek yang perlu diperiksa sebelum menerima kesimpulan tersebut.
+
+**Indikator jawaban benar:**
+
+Mahasiswa dapat menyebutkan minimal tiga aspek berikut disertai alasan yang relevan:
+
+- Rancangan penelitian dan keberadaan kelompok pembanding.
+- Jumlah serta karakteristik peserta.
+- Instrumen pengukuran performa akademik.
+- Hasil statistik dan besar pengaruh.
+- Potensi faktor perancu dan keterbatasan penelitian.
+
+### Soal 3 — Verifikasi ringkasan AI
+
+AI menghasilkan ringkasan paper Yan dkk. (2024) dengan pernyataan berikut:
+
+> Penelitian terhadap 48 peserta membuktikan bahwa penggunaan video pendek menyebabkan penurunan konsentrasi yang signifikan.
+
+Identifikasi ketidaktepatan dalam ringkasan tersebut dan rumuskan pernyataan alternatif berdasarkan paper asli.
+
+**Indikator jawaban benar:**
+
+- Mengidentifikasi bahwa penelitian melibatkan 48 peserta, tetapi analisis EEG hanya menggunakan data 45 peserta.
+- Menjelaskan bahwa hasil penelitian bersifat korelasional dan belum membuktikan kausalitas.
+- Menyebutkan bahwa pengukuran perilaku pada ANT tidak menunjukkan korelasi signifikan dengan kecenderungan kecanduan video pendek.
+- Merumuskan kesimpulan yang sesuai dengan hasil dan keterbatasan penelitian.
+
+### Kriteria keberhasilan pembelajaran
+
+| Aspek penilaian | Indikator keberhasilan |
+|---|---|
+| Pemahaman struktur paper | Mampu menentukan bagian paper yang relevan untuk memeriksa suatu klaim. |
+| Pemahaman korelasi dan kausalitas | Mampu membedakan hubungan statistik dengan hubungan sebab-akibat. |
+| Evaluasi bukti | Mampu mengidentifikasi ketidaksesuaian antara klaim dan hasil penelitian. |
+| Verifikasi keluaran AI | Mampu menemukan serta memperbaiki ketidakakuratan berdasarkan sumber asli. |
+| Interpretasi penelitian | Mampu merumuskan kesimpulan tanpa melampaui bukti yang tersedia. |
+
+Mahasiswa dinyatakan mencapai sasaran pembelajaran apabila memenuhi minimal empat dari lima indikator keberhasilan tersebut. Kriteria ini merupakan rancangan asesmen awal yang dapat disesuaikan berdasarkan hasil uji pengguna.
+
+## Keterkaitan dengan Learning Path dan studi kasus
+
+Pemahaman mengenai struktur paper dan pembacaan kritis merupakan dasar dalam *Learning Path AI for Literature Research*. Konsep yang dipelajari dalam modul ini digunakan pada artefak berikutnya untuk menghasilkan penelitian literatur yang sistematis dan terverifikasi.
+
+| Artefak | Keterkaitan dengan modul Knowledge |
+|---|---|
+| 02.02.01 — Membaca dan meringkas paper berbantuan AI | Menerapkan pemahaman struktur paper dalam penyusunan dan pemeriksaan ringkasan. |
+| 02.03.01 — Critical Paper Reader | Menggunakan pertanyaan kritis sebagai dasar instruksi AI untuk mengidentifikasi klaim, bukti, dan keterbatasan penelitian. |
+| 02.04.01 — Sintesis lima paper yang terverifikasi | Menerapkan pembacaan kritis terhadap lima paper sebelum membandingkan dan menyintesis temuan penelitian. |
+| Research Agent Package | Menggunakan prinsip pembacaan kritis sebagai dasar verifikasi informasi yang dihasilkan AI. |
+
+Dalam siklus PUDAL (*Perceive, Understand, Decide, Act, Learn*), modul ini berperan terutama pada tahap *Understand*, yaitu memahami struktur, metode, hasil, dan keterbatasan penelitian. Pemahaman tersebut menjadi dasar pengambilan keputusan pada tahap *Decide*, khususnya dalam menentukan kelayakan klaim dan bukti yang akan digunakan dalam sintesis literatur.
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+
+- Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review, 37*(3), 83–84. https://doi.org/10.1145/1273445.1273458
+
+  Mendukung pembahasan mengenai *Three-Pass Approach* dan *Five Cs*, khususnya bagian 2.1–2.3 pada halaman 83–84.
+
+- Yan, T., Su, C., Xue, W., Hu, Y., & Zhou, H. (2024). Mobile phone short video use negatively impacts attention functions: An EEG study. *Frontiers in Human Neuroscience, 18*, 1383913. https://doi.org/10.3389/fnhum.2024.1383913
+
+  Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC11236742/
+
+  Mendukung contoh penerapan pembacaan kritis, khususnya bagian 2.1, 3.2.2, 3.3, Tabel 6, dan bagian 6.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+Draf modul ini disusun oleh Kezia Josephine Manik (Tim 03) dengan bantuan AI.
+
+AI digunakan sebagai alat bantu dalam penyusunan draf awal, pengorganisasian materi, pengembangan contoh dan latihan, serta penyempurnaan bahasa. 
+
+Pemeriksaan terhadap keluaran AI difokuskan pada ketepatan definisi, metode penelitian, jumlah peserta, hasil analisis statistik, interpretasi temuan, dan keterbatasan penelitian. Pemeriksaan dilakukan oleh penulis dengan membaca ulang serta mencocokkan isi modul dengan teks lengkap Keshav (2007) dan Yan dkk. (2024).
+
+Salah satu koreksi substansi yang tercatat dalam draf awal adalah pembedaan antara indeks EEG standar jaringan atensi yang tidak menunjukkan korelasi signifikan dan ukuran aktivitas theta frontal tertentu yang menunjukkan korelasi signifikan.
+
+Keluaran AI tidak digunakan sebagai pengganti sumber ilmiah. Tim bertanggung jawab melakukan pembacaan ulang, memverifikasi referensi, dan memastikan ketepatan informasi sebelum modul dipublikasikan.
+
+**Kontribusi dan verifikasi mandiri:** Kezia Josephine Manik menyusun draf, membaca ulang, dan memverifikasi isi modul terhadap sumber asli. Pemilik tugas 02.01.01 pada daftar penugasan adalah Ahmad Ibrahim Alhakim. **[TODO – Ahmad]** Dokumentasikan bagian materi yang dibaca ulang, diperiksa, dikembangkan, atau direvisi secara mandiri.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+- **Reviewer dari tim lain:** Keisha Nazla Ananta Putri (Tim 04).
+- **Bukti uji:** **[TODO]** Dokumentasi hasil uji pengguna, mencakup nama dan asal tim pengguna, hasil pengerjaan latihan, serta bagian materi yang mudah dipahami atau masih membingungkan.
+- **Hasil cek sumber (Kezia Josephine Manik):** Keshav (2007) dan Yan dkk. (2024) dibaca ulang dan dicocokkan dengan teks lengkap, mencakup konsep *Three-Pass Approach* dan *Five Cs*, jumlah peserta, metode penelitian, hasil analisis statistik, dan keterbatasan penelitian. Koreksi yang ditemukan pada draf awal AI adalah pembedaan antara indeks EEG standar jaringan atensi (tidak signifikan) dan daya theta frontal tertentu (signifikan).
+- **Temuan dan revisi:** **[TODO – Keisha]** Komentar dan rekomendasi hasil peer review; **[TODO – Ahmad]** revisi materi berdasarkan masukan reviewer dan hasil uji pengguna.
+- **Tautan PR/Issue:** **[TODO]** Tautan Pull Request atau Issue terkait pengembangan artefak Knowledge 02.01.01.
+
+**Refleksi tim:** **[TODO – seluruh anggota Tim 03]** Diisi bersama setelah proses peer review dan uji pengguna selesai, mencakup pembelajaran yang diperoleh, kontribusi anggota, penggunaan dan verifikasi keluaran AI, perbaikan berdasarkan umpan balik, serta rencana pengembangan modul selanjutnya.
+
+> **Status DRAFT:** Modul masih memerlukan validasi akhir oleh tim, penyelesaian peer review, uji pengguna, dan revisi sebelum dinyatakan memenuhi Quality Gate proyek.
