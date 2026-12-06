@@ -725,7 +725,7 @@ Umpan balik langsung pengguna mengenai kemudahan penggunaan, kejelasan keluaran,
 - Status: Review awal telah diterima dan revisi berdasarkan masukan telah dilakukan; pemeriksaan ulang dan review resmi GitHub belum dilakukan.
 - Bukti komunikasi: [Screenshot peer review awal](assets/p-w02/peer-review.png).
 - Tautan Issue: [P-W02 — Issue #36](https://github.com/azral1962/kipp-triune-academic-commons/issues/36).
-- Tautan PR: Belum diajukan.
+- Tautan PR: [P-W02 — Pull Request #37](https://github.com/azral1962/kipp-triune-academic-commons/pull/37).
 
 ### Tindak lanjut masukan reviewer
 
