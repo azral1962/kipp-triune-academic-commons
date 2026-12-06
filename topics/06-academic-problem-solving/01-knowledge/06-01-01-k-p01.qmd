@@ -12,7 +12,7 @@ ai_usage: "AI generatif dipakai untuk menyusun draf awal, mencari literatur, dan
 
 > **Status kerja:** in-review (menunggu review lintas tim). Status YAML tetap `draft` sampai koordinator memperbarui `ARTIFACT_REGISTER.csv`.
 >
-> **Penanggung jawab peran Knowledge Tim 11:** Mouristio R. A. K. L. Praing. Disusun dan diperiksa oleh  Mouristio R. A. K. L. Praing  (Tim 11).
+> **Penanggung jawab peran Knowledge Tim 11:** Mouristio R. A. K. L. Praing. Disusun dan diperiksa oleh Mouristio R. A. K. L. Praing (Tim 11).
 
 ## Sasaran pembelajaran
 
@@ -28,11 +28,11 @@ Sasaran pendukung:
 
 ## Masalah dan relevansi
 
-Mahasiswa sering langsung mencari solusi begitu merasa ada masalah. Contohnya pada [kasus Tema 06](../04-case-studies/06-04-01-c-p01.qmd): ketika empat tugas besar jatuh tempo di minggu yang sama, keluhan pertama yang muncul biasanya "dosennya kasih tenggat barengan" atau "saya butuh aplikasi pengingat". Kalimat pertama menunjuk hal yang tidak bisa diubah mahasiswa. Kalimat kedua sudah berupa solusi, padahal masalahnya belum jelas.
+Mahasiswa sering langsung mencari solusi begitu merasa ada masalah. Contohnya pada [kasus Tema 06](../04-case-studies/06-04-01-c-p01.qmd): ketika beberapa tugas besar jatuh tempo di minggu yang sama, keluhan pertama yang muncul biasanya "dosennya kasih tenggat barengan" atau "saya butuh aplikasi pengingat". Kalimat pertama menunjuk hal yang tidak bisa diubah mahasiswa. Kalimat kedua sudah berupa solusi, padahal masalahnya belum jelas.
 
-Kasus ilustrasi R01–R03 di C-P01 menunjukkan pola ini. Ketiganya sudah mencoba sesuatu (begadang, daftar tugas di ponsel, mengingatkan anggota kelompok), tetapi upaya itu menyasar gejala. Penyebab yang paling sering muncul di catatan kendala mereka justru perkiraan waktu yang terlalu optimis dan tenggat yang tidak terlihat bersama-sama.
+Catatan wawancara R01–R03 (3 Desember 2026, lewat chat) menunjukkan pola yang mirip. Ketiga responden langsung mencari cara menyelesaikan tugas: R01 dan R02 meminta bantuan teman, sedangkan R03 mencatat komponen tugas lalu memecahnya menjadi bagian kecil. Namun cara mereka menyebut masalahnya berbeda jauh. R01 menyebutnya "sulit" dan R02 menyebutnya "stress", sedangkan R03 menjelaskan bahwa ia buntu karena mencoba menyelesaikan sistem yang rumit sekaligus. Dugaan tim: semakin spesifik rumusan masalahnya, semakin jelas tindakan yang bisa diambil. Dugaan ini perlu diuji dengan lebih banyak responden.
 
-Memakai AI tidak otomatis menolong. Jika pertanyaan yang diajukan ke chatbot sudah salah bingkai, misalnya "buatkan jadwal begadang yang efektif", AI akan menjawab pertanyaan yang salah itu dengan sangat rapi. Karena itu *problem framing* adalah langkah pertama dalam siklus PUDAL (Perceive–Understand–Decide–Act–Learn) yang dipakai di tema ini.
+Memakai AI tidak otomatis menolong. Jika pertanyaan yang diajukan ke chatbot sudah salah bingkai, misalnya "buatkan jadwal begadang yang efektif", AI akan menjawab pertanyaan yang salah itu dengan sangat rapi. Pada wawancara, R01 dan R03 pernah bertanya ke AI dan sama-sama menilai jawabannya cukup membantu. Bedanya, R01 bertanya secara umum tentang cara mengerjakan tugas, sedangkan R03 bertanya tentang analogi cara kerja satu konsep dan cara merapikan alur logika, lalu tetap menguji hasilnya sendiri. Karena itu *problem framing* adalah langkah pertama dalam siklus PUDAL (Perceive–Understand–Decide–Act–Learn) yang dipakai di tema ini.
 
 ## Konsep inti
 
@@ -40,8 +40,8 @@ Memakai AI tidak otomatis menolong. Jika pertanyaan yang diajukan ke chatbot sud
 
 | Istilah | Arti | Contoh pada kasus tenggat |
 |---|---|---|
-| **Gejala** | Hal yang terlihat atau dirasakan | Begadang lima malam, tugas dikumpulkan dengan kualitas seadanya |
-| **Masalah** | Selisih antara kondisi sekarang dan kondisi yang diinginkan, dirumuskan untuk pengguna tertentu | Pekerjaan empat tugas besar menumpuk di tujuh hari terakhir, padahal tenggatnya sudah diketahui sejak awal semester |
+| **Gejala** | Hal yang terlihat atau dirasakan | Begadang berhari-hari, tugas dikumpulkan dengan kualitas seadanya |
+| **Masalah** | Selisih antara kondisi sekarang dan kondisi yang diinginkan, dirumuskan untuk pengguna tertentu | Pekerjaan beberapa tugas besar menumpuk di hari-hari terakhir, padahal tenggatnya sudah diketahui sejak awal semester |
 | **Akar penyebab** | Penyebab yang, bila ditangani, mencegah masalah muncul lagi. Statusnya hipotesis sampai diperiksa dengan data | Jam kerja diperkirakan terlalu optimis dan tenggat tidak pernah dilihat bersama-sama |
 | **Kendala (*constraint*)** | Kondisi yang harus diterima dan tidak bisa diubah pengguna | Tanggal tenggat ditetapkan pengampu mata kuliah |
 
@@ -96,9 +96,9 @@ Kebutuhan berbeda dari keinginan dan dari solusi. "Saya butuh aplikasi kalender"
 ```{mermaid}
 %%| fig-cap: "Peta konsep K-P01: dari keluhan menuju problem statement dan need statement. Dibuat oleh Tim 11."
 flowchart TD
-  A["Keluhan awal<br/>'tugas numpuk semua'"] --> B["Kumpulkan data<br/>kasus ilustrasi, catatan kendala"]
+  A["Keluhan awal<br/>'tugas numpuk semua'"] --> B["Kumpulkan data<br/>catatan wawancara, catatan kendala"]
   B --> C{"Pisahkan"}
-  C --> D["Gejala<br/>begadang, kualitas turun"]
+  C --> D["Gejala<br/>terburu-buru, hasil kurang maksimal"]
   C --> E["Kendala<br/>tanggal tenggat dari pengampu"]
   C --> F["Wilayah kendali<br/>kapan mulai, cara mencatat, pembagian kerja"]
   D --> G["Problem statement<br/>siapa, apa, kapan, dampak, bukti"]
@@ -113,45 +113,47 @@ flowchart TD
 
 ## Contoh penerapan
 
-Contoh ini memakai data responden R01 dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd).
+Contoh ini memakai catatan wawancara responden R02 (mahasiswa STI tingkat 2; wawancara lewat chat, 3 Desember 2026). Jawaban R02 singkat dan belum memuat angka seperti jumlah tugas, hari mulai, atau jam kerja, sehingga bukti pada contoh ini bersifat kualitatif.
 
 **Langkah 1 — Tulis keluhan apa adanya.**
-"Minggu ke-13 semua tugas besar tenggatnya barengan, saya begadang terus, dosennya nggak koordinasi."
+Parafrase jawaban R02: "Tenggat tugas berdekatan dan materi kuliah masih tertinggal, jadi saya stress."
 
-**Langkah 2 — Kumpulkan data.** R01 punya empat tugas besar bertenggat dalam tujuh hari yang sama. Rata-rata mulai H-5, jam kerja di minggu puncak 40 jam, lima malam tidur kurang dari 6 jam, dan jam nyata kira-kira 1,8 kali perkiraan.
+**Langkah 2 — Kumpulkan data.** Dari wawancara R02: beberapa tugas bertenggat berdekatan; ada materi kuliah yang tertinggal; tugas dikerjakan dengan terburu-buru dan dengan bantuan teman; tugas selesai tetapi hasilnya kurang maksimal; belum pernah bertanya ke AI soal ini. Bantuan yang paling membantu menurut R02 adalah materi yang diajarkan dari awal hingga akhir.
 
 **Langkah 3 — Pisahkan unsur.**
 
 | Unsur | Isi |
 |---|---|
-| Gejala | Begadang lima malam; laporan dikumpulkan tanpa diperiksa ulang |
-| Kendala | Empat tenggat dalam tujuh hari ditetapkan pengampu |
-| Wilayah kendali | Kapan mulai, perkiraan jam, urutan pengerjaan |
+| Gejala | Stress; tugas dikerjakan terburu-buru; hasil kurang maksimal |
+| Kendala | Tenggat berdekatan yang ditetapkan pengampu |
+| Wilayah kendali | Kapan mulai, cara mengejar materi yang tertinggal, urutan pengerjaan |
 
 **Langkah 4 — Tulis dua rumusan lalu bandingkan (*reframing*).**
 
-- Rumusan A: "Dosen tidak mengoordinasikan tenggat." Rumusan ini berada di luar kendali R01, jadi tidak dipakai sebagai problem statement.
-- Rumusan B: "R01 memulai keempat tugas besar rata-rata H-5 dan memperkirakan jam kerja terlalu rendah, sehingga 40 jam kerja menumpuk di minggu ke-13." Rumusan ini didukung data dan bisa ditindaklanjuti, jadi dipakai.
+- Rumusan A: "Dosen memberi tenggat berdekatan." Rumusan ini berada di luar kendali R02, jadi tidak dipakai sebagai problem statement.
+- Rumusan B: "R02 mengerjakan beberapa tugas bertenggat berdekatan sambil masih mengejar materi yang tertinggal, sehingga tugas dikerjakan terburu-buru dan hasilnya kurang maksimal." Rumusan ini didukung jawaban wawancara dan bisa ditindaklanjuti, jadi dipakai.
 
 **Langkah 5 — Problem statement final.**
 
-> Mahasiswa tingkat 2 dengan empat tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan rata-rata lima hari sebelum tenggat, sehingga sekitar 40 jam kerja menumpuk di satu minggu dan ia tidur kurang dari 6 jam selama lima malam. Buktinya: wawancara R01 dan catatan kendala dua minggu.
+> Mahasiswa yang menghadapi beberapa tugas bertenggat berdekatan sambil masih mengejar materi kuliah yang tertinggal mengerjakan tugas dengan terburu-buru, sehingga tugas selesai tetapi hasilnya kurang maksimal dan ia merasa stress. Buktinya: wawancara R02.
+
+Hipotesis akar penyebab (belum diuji): materi yang tertinggal membuat tugas lebih sulit dimulai dan lebih lama dikerjakan, sehingga waktu yang tersisa habis dipakai terburu-buru. Hipotesis ini diuji dengan data tambahan, misalnya kapan tugas mulai dikerjakan dan berapa jam yang dipakai, sebagaimana dibahas di S-P01.
 
 **Langkah 6 — Need statement.**
 
-> Mahasiswa perlu cara melihat semua tenggat beserta perkiraan jam kerjanya sejak awal semester, agar pekerjaan bisa dimulai lebih awal dan tersebar ke beberapa minggu, karena data menunjukkan tenggat baru disadari berdekatan sekitar seminggu sebelumnya dan jam kerja diperkirakan terlalu optimis.
+> Mahasiswa perlu cara mengejar materi yang tertinggal dan mengatur urutan pengerjaan tugas agar tugas tidak dikerjakan terburu-buru, karena wawancara menunjukkan tenggat berdekatan dan materi tertinggal terjadi bersamaan.
 
 **Langkah 7 — Periksa dengan lima kriteria.**
 
 | Kriteria | Problem statement | Need statement |
 |---|---|---|
 | 1. Menyebut pengguna yang jelas | Ya | Ya |
-| 2. Ada ukuran atau bukti | Ya (H-5, 40 jam, 5 malam) | Ya (merujuk temuan) |
+| 2. Ada bukti dari data (ukuran bila tersedia) | Ya (bukti kualitatif dari wawancara R02; belum ada ukuran angka) | Ya (merujuk temuan) |
 | 3. Berada di wilayah kendali pengguna | Ya | Ya |
 | 4. Tidak menyebut solusi atau alat | Ya | Ya (tidak menyebut aplikasi tertentu) |
-| 5. Akar penyebab ditulis sebagai hipotesis yang bisa diuji | Ya (diuji di S-P01) | — |
+| 5. Akar penyebab ditulis sebagai hipotesis yang bisa diuji | Ya (hipotesis di bawah Langkah 5, diuji di S-P01) | — |
 
-Perkiraan waktu yang terlalu optimis bukan hanya kebiasaan R01. Buehler, Griffin, dan Ross (1994) menunjukkan bahwa orang cenderung meremehkan waktu penyelesaian tugasnya sendiri (*planning fallacy*), bahkan ketika mereka tahu tugas serupa sebelumnya selesai lebih lama dari rencana. Temuan ini mendukung hipotesis akar penyebab di Langkah 5, tetapi tidak membuktikannya untuk R01. Pembuktiannya tetap memakai data R01 sendiri.
+Perkiraan waktu yang terlalu optimis adalah hipotesis lain yang layak diuji. Buehler, Griffin, dan Ross (1994) menunjukkan bahwa orang cenderung meremehkan waktu penyelesaian tugasnya sendiri (*planning fallacy*), bahkan ketika mereka tahu tugas serupa sebelumnya selesai lebih lama dari rencana. Namun catatan R02 belum memuat perkiraan maupun jam nyata, sehingga hipotesis ini belum bisa dinilai untuk R02. Pembuktiannya perlu data R02 sendiri.
 
 ## Latihan dan uji pemahaman
 
@@ -162,9 +164,9 @@ Perkiraan waktu yang terlalu optimis bukan hanya kebiasaan R01. Buehler, Griffin
 
 *Kunci:* (a) gejala; (b) kendala; (c) hipotesis akar penyebab, karena bisa diperiksa dengan melihat kapan bagian anggota masuk dan bisa diubah oleh kelompok.
 
-**Soal 2.** Seorang mahasiswa (data R02) menulis: "Masalah saya adalah saya butuh aplikasi to-do list yang lebih bagus." Tulis ulang menjadi satu problem statement dan satu need statement. Data R02: tiga tugas besar dalam tujuh hari yang sama, satu tenggat terlewat semester lalu, dan tenggat tersebar di LMS, grup chat, dan pengumuman lisan.
+**Soal 2.** Seorang mahasiswa menulis (kalimat hipotetis): "Masalah saya adalah saya butuh aplikasi to-do list yang lebih bagus." Tulis ulang menjadi satu problem statement dan satu need statement. Data dari catatan wawancara R03: tenggat dua tugas yang berbeda sifat (tugas besar yang melibatkan kode dan pekerjaan riset konsep bisnis) sangat berdekatan; daftar kebutuhan yang panjang membuatnya panik di awal; ia buntu karena mencoba menyelesaikan sistem yang rumit sekaligus; setelah tugas dipecah menjadi bagian kecil dan waktu dibagi antara pekerjaan teknis dan riset bisnis, semua selesai tepat waktu. **Untuk problem statement, gunakan hanya kondisi sebelum tugas dipecah.** Hasil setelah tugas dipecah tidak dimasukkan ke problem statement karena itu sudah berupa solusi.
 
-*Indikator jawaban benar:* problem statement menyebut pengguna, kondisi terukur (tenggat terlewat, tenggat tersebar di tiga kanal), dan dampak, tanpa menyebut aplikasi. Need statement berbentuk "perlu [cara] agar [hasil]", misalnya "perlu satu tempat yang memuat semua tenggat dari berbagai kanal agar tidak ada tenggat yang terlewat". Jawaban yang masih menyebut merek atau jenis aplikasi tertentu dianggap belum tepat.
+*Indikator jawaban benar:* problem statement menyebut pengguna, kondisi dari data (dua tugas berbeda sifat bertenggat berdekatan, kebuntuan karena mengerjakan sistem rumit sekaligus), dan dampak (panik di awal, buntu), tanpa menyebut aplikasi dan tanpa memuat hasil setelah tugas dipecah ("selesai tepat waktu"). Need statement berbentuk "perlu [cara] agar [hasil]", misalnya "perlu cara memecah tugas yang rumit menjadi bagian kecil agar tidak buntu saat mengerjakan beberapa tugas bersamaan". Jawaban yang masih menyebut merek atau jenis aplikasi tertentu dianggap belum tepat.
 
 **Soal 3.** Seorang mahasiswa meminta chatbot AI: "Tentukan akar masalah kenapa tugas saya selalu numpuk." Sebutkan dua risiko dari permintaan ini, lalu tulis ulang permintaannya agar sesuai prinsip K-P01.
 
@@ -172,7 +174,7 @@ Perkiraan waktu yang terlalu optimis bukan hanya kebiasaan R01. Buehler, Griffin
 
 ## Referensi terverifikasi
 
-1. Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366 — mendukung hipotesis bahwa perkiraan waktu cenderung optimis (Langkah 5–7).
+1. Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366 — mendukung hipotesis bahwa perkiraan waktu cenderung optimis (Langkah 7).
 2. Dorst, K. (2011). The core of "design thinking" and its application. *Design Studies, 32*(6), 521–532. https://doi.org/10.1016/j.destud.2011.07.006 — konsep *frame* dan pembuatan *frame* pada masalah terbuka.
 3. Jonassen, D. H. (2000). Toward a design theory of problem solving. *Educational Technology Research and Development, 48*(4), 63–85. https://doi.org/10.1007/BF02300500 — perbedaan masalah terstruktur dan tidak terstruktur.
 4. Rittel, H. W. J., & Webber, M. M. (1973). Dilemmas in a general theory of planning. *Policy Sciences, 4*(2), 155–169. https://doi.org/10.1007/BF01405730 — merumuskan masalah sebagai bagian inti dari penyelesaian masalah yang tidak terstruktur (*wicked problems*).
@@ -183,13 +185,23 @@ Metadata keempat artikel jurnal dicek melalui Crossref (DOI aktif). Volume, nomo
 ## Catatan penggunaan AI dan etika
 
 - **Peran AI:** membantu menyusun draf teks konsep, tabel miskonsepsi, contoh penerapan, soal latihan beserta indikator jawaban, serta mencari literatur.
-- **Pengecekan manusia:** kelima referensi dibuka dan klaim yang dikutip dicocokkan dengan isinya; metadata DOI dicek lewat Crossref; angka pada contoh dicocokkan dengan data di C-P01; skenario kasus dipilih dan direvisi tim.
-- **Data yang tidak dibagikan:** responden dan penguji ditulis dengan kode anonim (R01–R03, U01–U02); tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
-- **Batasan:** contoh penerapan hanya memakai satu profil responden, sehingga belum memperlihatkan variasi rumusan masalah pada situasi akademik lain.
+- **Pengecekan manusia:** kelima referensi dibuka dan klaim yang dikutip dicocokkan dengan isinya; metadata DOI dicek lewat Crossref; isi contoh penerapan dicocokkan dengan catatan wawancara R01–R03 (3 Desember 2026); skenario kasus dipilih dan direvisi tim.
+- **Data yang tidak dibagikan:** responden ditulis dengan kode anonim (R01–R03); tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
+- **Batasan:** ketiga responden adalah mahasiswa STI tingkat 2 dan diwawancarai lewat chat, sehingga belum mewakili variasi situasi akademik lain. Contoh penerapan hanya memakai satu responden. Jawaban R01 dan R02 singkat dan belum memuat ukuran seperti jumlah tugas atau jam kerja, sehingga rumusan pada contoh masih bersifat kualitatif.
 
 ## Peer review, uji pengguna, dan refleksi
-- **Reviewer dari tim lain:** **[TODO – reviewer tim lain]** diisi setelah review di Pull Request artefak ini.
-- **Bukti uji:** **[TODO – Tim 11]** uji pengguna dari luar tim.
-- **Temuan dan revisi:** **[TODO – reviewer tim lain]** diisi dari komentar review di Pull Request artefak ini.
+
+- **Reviewer dari tim lain:** Akmal Nararya Hasan (Tim 12), 6 Desember 2026, PR #8.
+- **Bukti uji:** Tiga mahasiswa tingkat 2 dari luar Tim 11 (U05, U06, U07) mengerjakan Soal 1–3 secara mandiri pada 6 Desember 2026 (menurut pengakuan penguji, tanpa bantuan). Waktu baca dan latihan sekitar 45 menit (perkiraan penguji; waktu tidak dicatat saat pengerjaan). Soal yang dikerjakan adalah versi sebelum Soal 2 direvisi. Soal 1: ketiganya menjawab benar 3/3. Soal 2: ketiganya menulis problem statement dan need statement tanpa menyebut aplikasi, tetapi problem statement ketiganya ikut memuat hasil "setelah tugas dipecah, selesai tepat waktu", yang sudah berupa solusi. Soal 3: ketiganya menyebut dua risiko sesuai indikator dan menulis ulang permintaan dengan meminta pertanyaan dan hipotesis, tetapi tidak ada yang menyertakan data nyata (jumlah tugas, kapan mulai). Bagian yang membingungkan: membedakan masalah dari hipotesis akar penyebab; menjaga problem statement bebas solusi sambil tetap memuat bukti; membedakan hal yang bisa dipengaruhi dan yang tidak bisa dikendalikan.
+- **Temuan dan revisi:**
+
+| No | Temuan | Tanggapan | Revisi |
+|---|---|---|---|
+| 1 | R01–R03 disebut data wawancara, padahal berkas lain menyebutnya kasus ilustrasi (Akmal). | Data R01–R03 adalah wawancara (3 Desember 2026, lewat chat). | Penyebutan "wawancara" dipertahankan. Contoh penerapan dan Soal 2 disesuaikan dengan catatan wawancara, dan angka yang tidak ada di catatan dihapus. |
+| 2 | Penguji U01–U02 masih tersebut padahal sudah dihapus dari berkas lain (Akmal). | Setuju. | U01–U02 dihapus dari bagian Catatan penggunaan AI dan etika. |
+| 3 | Uji pengguna dari luar tim masih TODO (Akmal). | Setuju. | Uji dilakukan dengan tiga penguji; hasilnya dicatat di baris Bukti uji. |
+| 4 | Pada Soal 2, ketiga penguji memasukkan hasil penyelesaian ("setelah dipecah, selesai tepat waktu") ke problem statement, padahal itu solusi (uji pengguna). | Setuju. Data soal memuat hasil pemecahan tugas, sehingga memancing jawaban seperti itu. | Soal 2 diberi instruksi menggunakan hanya kondisi sebelum tugas dipecah, dan indikator jawaban diperbarui. |
+| 5 | Penguji bingung membedakan masalah dari hipotesis akar penyebab, dan hal yang bisa dipengaruhi dari yang tidak bisa dikendalikan (uji pengguna). | Setuju, dicatat. | Belum direvisi pada putaran ini. |
+
 - **Refleksi:** diisi setelah review lintas tim.
 - **Tautan PR/Issue:** [PR #8](https://github.com/azral1962/kipp-triune-academic-commons/pull/8).
