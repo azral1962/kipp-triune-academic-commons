@@ -141,7 +141,7 @@ Identifikasi **tiga *red flags* pembacaan kritis** dalam pernyataan tersebut!
 - **Bukti uji:** Modul `K-R01` diujicobakan secara mandiri kepada **2 mahasiswa sarjana di luar Tim 03 (Penguji 1 dan Penguji 2, anonim)** tanpa kunci jawaban. Kedua penguji membutuhkan waktu baca sekitar 7 menit, berhasil menjawab Pertanyaan 1 dan Pertanyaan 2 dengan tepat (identifikasi hasil non-signifikan pada tes perilaku ANT serta 3 *red flags* kausalitas, *self-report*, dan generalisasi sampel), dan menilai tabel perbandingan serta contoh *Strong Claim vs. Weak Claim* paling membantu. Kedua penguji juga mencatat istilah neurofisiologi/statistik (*resting-state EEG*, gelombang *theta* frontal, *serial mediation*, nilai $r$, dan 95% CI) perlu penjelasan singkat, serta Penguji 2 menyarankan agar bagian *Masalah dan relevansi* ditulis mengalir sebagai bahan ajar tanpa istilah laporan internal.
 - **Temuan dan revisi:** (1) Menambahkan blok panduan singkat pembacaan istilah neurofisiologi dan statistik di bawah tabel contoh; (2) menyunting bagian *Masalah dan relevansi* agar terbaca murni sebagai bahan ajar; (3) memperjelas redaksi Pertanyaan 2 ($N = 1.047 + 512 = 1.559$); (4) memformat seluruh tautan DOI dengan `<...>` agar aktif diklik; dan (5) menghapus placeholder `Closes #XX` pada deskripsi PR.
 - **Tautan PR/Issue:**
-  - Issue: https://github.com/azral1962/kipp-triune-academic-commons/issues/43
-  - Pull Request: https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issue-6824594780
+  - Issue: <https://github.com/azral1962/kipp-triune-academic-commons/issues/43>
+  - Pull Request: <https://github.com/azral1962/kipp-triune-academic-commons/pull/40>
 
 > **Status DRAFT:** berkas telah melalui *peer review* lintas tim dan uji dua pengguna; menunggu pemeriksaan akhir koordinator untuk *merge*.
