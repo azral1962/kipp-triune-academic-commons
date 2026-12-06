@@ -8,13 +8,32 @@ title: "AI for Academic Writing"
 
 ## Target pengguna
 
-Mahasiswa S1 yang menulis tugas akademik (esai, makalah, laporan, proposal) dan memakai AI generatif untuk membantu menulis. Kebutuhan mereka diambil dari survei 25 mahasiswa ITB lintas fakultas (capstone Grasella, data agregat) dan dari case study C-W01:
+Mahasiswa S1 yang menulis tugas akademik (esai, makalah, laporan, proposal) dan memakai AI generatif untuk membantu menulis. Kebutuhan mereka diambil dari survei 25 mahasiswa ITB lintas fakultas (capstone Grasella, data agregat), wawancara tiga calon pengguna oleh Tim 05, dan case study C-W01:
 
 - **AI sudah dipakai rutin.** Sebagian besar responden memakai AI untuk menulis setiap minggu atau lebih sering, terutama untuk merapikan bahasa, mencari ide, dan menyusun outline.
 - **Kesulitan utama: memastikan hasil AI benar.** Draf AI terlihat rapi, tetapi bisa memuat angka yang salah konteks, klaim sebab-akibat yang berlebihan, atau referensi yang tidak bisa ditemukan.
 - **Risiko kehilangan kemampuan menulis.** Mahasiswa yang memakai AI sebagai *pengganti* (menyalin draf AI) melaporkan rasa percaya diri menulis tanpa AI yang lebih rendah dibanding yang memakai AI sebagai *pendamping*.
 
-Jadi, pengguna butuh bantuan menyusun argumen dan merevisi tulisan **tanpa** AI mengambil alih proses berpikirnya.
+### Wawancara calon pengguna (Tim 05, 6 Desember 2026)
+
+Tim 05 mewawancarai tiga mahasiswa calon pengguna (anonim, R01–R03) dengan empat pertanyaan: tugas menulis dan bagian tersulit, penggunaan AI, masalah dari hasil AI, dan bantuan yang dibutuhkan. Responden memberi izin jawabannya dicatat secara anonim.
+
+| Responden | Tugas menulis & bagian tersulit | Penggunaan AI | Masalah dari hasil AI | Bantuan yang dibutuhkan |
+| --- | --- | --- | --- | --- |
+| R01 | Esai dan laporan; menyusun argumen dan mencari referensi | Mencari ide, membuat kerangka, memperbaiki tata bahasa | Referensi yang ternyata tidak ditemukan; informasi kurang akurat | Panduan menyusun argumen, mencari sumber terpercaya, dan mengembangkan tulisan dengan bahasa sendiri |
+| R02 | Makalah dan resume jurnal; memahami jurnal dan merangkai kalimat akademik | Merangkum jurnal, menyederhanakan istilah sulit | Ringkasan AI tidak sesuai isi jurnal asli | Contoh penulisan akademik yang baik dan cara memeriksa kebenaran informasi |
+| R03 | Laporan praktikum dan esai; menulis pembahasan dan kesimpulan | *Brainstorming*, mencari sudut pandang, mengecek tata bahasa | Tulisan AI terasa kaku dan tidak mencerminkan gaya sendiri | Bantuan mengembangkan ide dan memperbaiki tulisan tanpa bergantung pada AI |
+
+**Kebutuhan yang muncul dan artefak yang menjawabnya:**
+
+| Kebutuhan pengguna | Disebut oleh | Artefak |
+| --- | --- | --- |
+| Menyusun argumen, pembahasan, dan kesimpulan | R01, R03 | K-W01, S-W01, P-W01 |
+| Memastikan referensi dan informasi dari AI benar | R01, R02 | K-W02, C-W01, Mode Review Writing Agent |
+| Memahami dan merangkum jurnal tanpa salah tangkap | R02 | K-W02 (protokol cek sitasi), C-W01 |
+| Menulis dengan gaya dan pemikiran sendiri, tidak bergantung pada AI | R01, R03 | S-W02, P-W02, batas kewenangan Writing Agent |
+
+Temuan wawancara sejalan dengan survei: AI sudah dipakai rutin, tetapi pengguna kesulitan memastikan kebenaran hasilnya dan ingin tulisan tetap mencerminkan pemikiran sendiri. Jadi, pengguna butuh bantuan menyusun argumen dan merevisi tulisan **tanpa** AI mengambil alih proses berpikirnya.
 
 ## Daftar artefak berdasarkan prioritas
 
