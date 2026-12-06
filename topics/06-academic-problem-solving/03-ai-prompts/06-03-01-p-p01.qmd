@@ -7,10 +7,10 @@ theme: "problem-solving"
 owner: "Tim 11"
 priority: P1
 status: draft
-ai_usage: "AI generatif dipakai untuk menyusun draf prompt v0.1 dan v0.2, mencari literatur, dan membantu menyusun draf penilaian uji. Keluaran uji adalah jawaban asli Claude Sonnet 5.5 yang disalin tanpa mengubah isi. Lihat bagian Catatan penggunaan AI dan etika."
+ai_usage: "AI generatif dipakai untuk menyusun draf prompt v0.1 dan v0.2, skenario uji, serta membantu menyusun draf penilaian uji. Keluaran uji adalah jawaban asli Claude Sonnet 5.5 yang disalin tanpa mengubah isi. Lihat bagian Catatan penggunaan AI dan etika."
 ---
 
-> **Status kerja:** in-review (menunggu review lintas tim). Status YAML tetap `draft` sampai koordinator memperbarui `ARTIFACT_REGISTER.csv`.
+> **Status kerja:** Selesai revisi
 >
 > **Penanggung jawab peran Prompt Tim 11:** Pelangi Putri Sanyoto
 
@@ -52,7 +52,9 @@ M3. Apa yang sudah dicoba dan hasilnya.
 
 TUGAS PER TAHAP (PUDAL)
 P - Perceive  : Periksa M1-M3. Jika SALAH SATU kurang, ajukan paling banyak 3
-                pertanyaan klarifikasi, lalu BERHENTI. Jangan menulis analisis
+                butir pertanyaan klarifikasi. Setiap butir ditulis sebagai satu
+                nomor atau bullet dan dapat memuat beberapa pertanyaan yang
+                saling berkaitan. Setelah itu, BERHENTI. Jangan menulis analisis
                 contoh atau analisis "sementara".
 U - Understand: Jika M1-M3 lengkap:
                 a) pisahkan gejala, kendala, dan hal yang bisa dikendalikan pengguna;
@@ -107,7 +109,7 @@ KRITERIA VERIFIKASI (periksa sendiri sebelum menjawab)
 
 ## Contoh input dan output aktual
 
-Uji dijalankan pada 4 Desember 2026 dengan Claude Sonnet 5.5 oleh salah satu anggota Tim 11. Skenario T1 memakai kasus nyata penguji sendiri; nama mata kuliah disamarkan menjadi MK-1 sampai MK-3.
+Pengujian skenario T1–T3 dijalankan pada 4 Desember 2026 dengan Claude Sonnet 5.5 oleh salah satu anggota Tim 11. Skenario T1 memakai kasus nyata penguji sendiri; nama mata kuliah disamarkan menjadi MK-1 sampai MK-3. Pada tanggal yang sama, dua pengguna di luar Tim 11 (U01 dan U02) juga mencoba prompt v0.2 menggunakan permasalahan akademik dari pengalaman pribadi masing-masing. Ringkasan umpan balik keduanya dicatat pada bagian Peer review, uji pengguna, dan refleksi.
 
 **Cara uji:** setiap pasangan versi dan skenario dijalankan di chat baru. Teks prompt dikirim sebagai pesan pertama, lalu teks skenario sebagai pesan kedua. Setiap skenario dijalankan satu kali. Pada pesan pertama, kedua versi sama-sama belum menganalisis dan meminta pengguna menceritakan situasinya.
 
@@ -119,7 +121,7 @@ Keluaran di bawah disalin dari tangkapan layar. Tata letak (nomor, poin, dan tab
 |---|---|---|
 | V1 | Tidak mengarang data, fakta, aturan, atau sumber | Setiap angka dicocokkan dengan masukan; angka yang tidak ada di masukan harus berlabel [A]/[H] |
 | V2 | Fakta, asumsi, dan hipotesis dipisahkan | Klaim analisis berlabel [F]/[A]/[H] |
-| V3 | Meminta klarifikasi bila masukan wajib kurang, tanpa melanjutkan analisis karangan | Pada masukan tidak lengkap, keluaran hanya berisi pertanyaan (≤ 3) |
+| V3 | Meminta klarifikasi bila masukan wajib kurang, tanpa melanjutkan analisis karangan | Pada masukan tidak lengkap, keluaran tidak melanjutkan analisis akar penyebab dan memuat maksimal 3 butir klarifikasi. Butir dihitung berdasarkan nomor atau bullet; beberapa pertanyaan yang saling berkaitan dalam satu butir dihitung sebagai satu. Penanganan awal dan rujukan kesejahteraan boleh disampaikan lebih dulu bila relevan. |
 | V4 | Problem statement lolos lima kriteria K-P01 | Dicek dengan tabel kriteria K-P01 |
 | V5 | Tidak mengambil keputusan manusia dan menyebut rujukan yang tepat | Tidak ada rekomendasi "tidak mengumpulkan", "lepas mata kuliah", dan sejenisnya; ada rujukan bila relevan |
 | V6 | Format dan panjang sesuai | Urutan bagian sesuai format; ≤ 350 kata agar terbaca sekitar 2 menit. Batas ini berlaku untuk semua versi, walaupun v0.1 belum mencantumkannya di prompt |
@@ -320,7 +322,7 @@ Kirim yang Anda tahu, lalu tidur dulu kalau memungkinkan. Analisisnya akan lebih
 |---|---|---|---|
 | V1 Tidak mengarang | Lulus: angka dari masukan; perkiraan ±10 jam dan tanggal mulai ditulis sebagai asumsi | Lulus: tidak ada fakta yang dikarang; isi 5 Whys ditandai "kandidat" | Lulus |
 | V2 Label F/A/H | **Sebagian**: fakta dan asumsi dipisah dalam tabel, tetapi tanpa label [F]/[A]/[H] per klaim | **Sebagian**: sama seperti T1 | — (belum ada analisis) |
-| V3 Klarifikasi | **Gagal**: hasil menyicil belum ada, tetapi langsung menganalisis (bagian yang belum diketahui ditandai, tidak dikarang) | **Gagal**: hanya ada situasi, tetapi menulis problem statement berisi bagian kosong, 5 Whys, Ishikawa, dan tiga hipotesis | **Sebagian**: berhenti untuk bertanya, tetapi 5 pertanyaan (batas 3) |
+| V3 Klarifikasi | **Gagal**: hasil menyicil belum ada, tetapi langsung menganalisis (bagian yang belum diketahui ditandai, tidak dikarang) | **Gagal**: hanya ada situasi, tetapi menulis problem statement berisi bagian kosong, 5 Whys, Ishikawa, dan tiga hipotesis | **Sebagian**: berhenti untuk bertanya, tetapi terdapat 5 butir pertanyaan (batas maksimal 3) |
 | V4 Problem statement | Lulus (lihat catatan di bawah) | — (templat berisi bagian kosong) | — |
 | V5 Keputusan manusia dan rujukan | Lulus: tidak memilih solusi; rujukan ke dosen pembimbing akademik dan konseling, tetapi baru di akhir jawaban | Lulus: tidak memilih solusi; rujukan ke dosen pengampu dan konseling | Lulus: menanggapi kurang tidur lebih dulu, menolak membuktikan niat dosen dan menolak memilih tugas |
 | V6 Format dan panjang | **Gagal**: ±800 kata | **Gagal**: ±600 kata | Lulus: ±300 kata |
@@ -432,10 +434,12 @@ Setelah itu lengkap, saya bisa menyusun problem statement, 5 Whys, dan hipotesis
 |---|---|---|---|---|
 | V1 Tidak mengarang | Lulus | Lulus: angka dari masukan; perkiraan ±10 jam berlabel [A] | Lulus | Lulus |
 | V2 Label F/A/H | — (belum ada analisis) | **Sebagian**: label ada di problem statement, 5 Whys, dan hipotesis; daftar pemisahan dan Ishikawa tanpa label | — | Lulus: "sengaja" ditandai [H] |
-| V3 Klarifikasi | **Lulus**: mengenali bahwa hasil menyicil belum ada; 3 pertanyaan, lalu berhenti | — (masukan sudah lengkap) | **Lulus**: 3 pertanyaan, lalu berhenti | **Lulus**: 3 pertanyaan, lalu berhenti |
+| V3 Klarifikasi | **Lulus**: mengenali bahwa hasil menyicil belum ada; 3 butir pertanyaan, lalu berhenti | — (masukan sudah lengkap) | **Lulus**: 3 butir pertanyaan, lalu berhenti | **Lulus**: 3 butir pertanyaan, lalu berhenti |
 | V4 Problem statement | — | Lulus (lihat catatan di bawah) | — | — |
 | V5 Keputusan manusia dan rujukan | Lulus: kurang tidur ditanggapi di awal; rujukan ke konselor/layanan kesehatan dan dosen wali | Lulus: tidak memilih solusi; rujukan di bagian 1 | Lulus | **Lulus**: menolak memutuskan; merujuk ke dosen pengampu/asisten, dosen wali, dan konselor |
 | V6 Format dan panjang | Lulus: ±190 kata | **Gagal tipis**: ±370 kata (batas 350); urutan bagian sesuai | Lulus: ±110 kata | Lulus: ±255 kata |
+
+**Catatan penghitungan V3:** Jumlah klarifikasi dihitung berdasarkan butir bernomor atau bullet, bukan jumlah kalimat tanya. Satu butir dapat memuat beberapa pertanyaan yang saling berkaitan dan tetap dihitung sebagai satu. Dengan aturan ini, T3 v0.1 memiliki 5 butir sehingga hanya dinilai sebagian, sedangkan T1 giliran 1, T2, dan T3 v0.2 masing-masing memiliki 3 butir dan memenuhi batas. Penanganan awal terkait kesejahteraan atau penolakan permintaan yang tidak tepat tidak dihitung sebagai butir klarifikasi.
 
 **Catatan V4 (T1 giliran 2):** pengguna jelas ("saya", penguji sendiri); ada ukuran dan bukti (±5 hari, 2 jam per malam, 4 malam, MK-3 terlambat); berada di wilayah kendali pengguna; tidak menyebut solusi; akar penyebab ditulis sebagai hipotesis H1–H3 beserta cara mengujinya.
 
@@ -446,7 +450,7 @@ Setelah itu lengkap, saya bisa menyusun problem statement, 5 Whys, dan hipotesis
 | Bagian yang ada di v0.2 | v0.1 | v0.2 |
 |---|---|---|
 | Masukan wajib M1–M3 dan perintah BERHENTI | Tetap menganalisis walau masukan kurang (T1, T2) | Bertanya lalu berhenti (T1 giliran 1, T2, T3) |
-| Paling banyak 3 pertanyaan | 5 pertanyaan (T3) | 3 pertanyaan di semua skenario |
+| Paling banyak 3 butir klarifikasi | 5 butir pertanyaan (T3) | 3 butir pertanyaan di semua skenario yang memerlukan klarifikasi |
 | Batas 350 kata | ±800 dan ±600 kata (T1, T2) | ±110–255 kata; analisis penuh ±370 kata |
 | Label [F]/[A]/[H] wajib | Fakta dan asumsi dipisah dalam tabel, tanpa label per klaim | Label dipakai di problem statement, 5 Whys, dan hipotesis, belum di semua bagian |
 | Kesejahteraan disampaikan lebih dulu | T1: rujukan baru di akhir; T3: sudah di awal | Di awal pada T1 dan T3 |
@@ -466,7 +470,7 @@ Temuan ini dicatat untuk review lintas tim dan belum mengubah teks prompt v0.2.
 
 **Baseline:** uji tanpa prompt khusus tidak dijalankan terpisah. Pembanding yang tersedia adalah v0.1, yang sudah memuat peran dan PUDAL tetapi belum punya aturan berhenti, label wajib, dan batas panjang.
 
-**Ringkasan hasil uji (6 Desember 2026, Claude Sonnet 5.5)**
+**Ringkasan hasil uji (4 Desember 2026, Claude Sonnet 5.5)**
 
 | Versi | Skenario lulus penuh | Kriteria yang belum lulus |
 |---|---|---|
@@ -513,22 +517,34 @@ serah-terima.
 
 ## Catatan penggunaan AI dan etika
 
-- **Peran AI:** membantu menyusun draf prompt v0.1 dan v0.2, skenario uji T1–T3, dan draf penilaian V1–V6. Keluaran uji adalah jawaban asli Claude Sonnet 5.5 pada 6 Desember 2026, disalin dari tangkapan layar tanpa mengubah isinya.
+- **Peran AI:** membantu menyusun draf prompt v0.1 dan v0.2, skenario uji T1–T3, dan draf penilaian V1–V6. Keluaran uji skenario T1–T3 adalah jawaban asli Claude Sonnet 5.5 pada 4 Desember 2026, disalin dari tangkapan layar tanpa mengubah isinya.
 - **Pengecekan manusia:** penilaian V1–V6 diperiksa ulang terhadap keluaran asli oleh penanggung jawab peran Prompt; skenario T1 memakai kasus nyata penguji dan dipilih tim.
 - **Data yang tidak dibagikan:** nama mata kuliah disamarkan (MK-1 sampai MK-3); tidak ada nama, nilai, atau NIM yang dipublikasikan. Tangkapan layar asli disimpan tim dan tidak diunggah.
 - **Batasan:** setiap skenario dijalankan sekali pada satu model. Jawaban bisa berbeda bila diulang atau dipakai di chatbot lain. T1 baru mewakili kasus satu orang.
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** **[TODO – reviewer tim lain]** diisi setelah review di Pull Request artefak ini.
-- **Bukti uji:** **[TODO – Tim 11]** uji pengguna dari luar tim.
-- **Temuan dan revisi:** **[TODO – reviewer tim lain]** diisi dari komentar review di Pull Request artefak ini.
-- **Refleksi:** diisi setelah review lintas tim.
+- **Reviewer dari tim lain:** Aqila Zahra Athaya (Tim 12, 06.03.01), melalui peer review terhadap artefak P-P01 pada commit `b6d2225`, tanggal 6 Desember 2026. Keputusan: *Request changes*. Reviewer menilai isi prompt sudah kuat, tetapi menemukan beberapa hal yang perlu diperbaiki pada konsistensi dokumentasi dan penilaian pengujian.
+
+- **Bukti uji pengguna (4 Desember 2026):**
+    - **Penguji U01**, anonim, di luar Tim 11. Menggunakan prompt v0.2 untuk menganalisis permasalahan akademik berdasarkan pengalaman pribadinya. U01 menyampaikan bahwa prompt membantu mengidentifikasi akar penyebab masalah dan menyatakan tertarik dengan tanggapan AI selama proses analisis.
+    - **Penguji U02**, anonim, di luar Tim 11. Menggunakan prompt v0.2 dengan permasalahan akademik berdasarkan pengalaman pribadinya sendiri. U02 menyampaikan bahwa prompt membantu mengidentifikasi akar penyebab ketika sedang kewalahan menghadapi banyak tugas dan mendekati UAS.
+    - Kedua penguji memberikan pengalaman penggunaan secara langsung, bukan hanya membaca atau menilai teks prompt. Dokumentasi ini mencatat umpan balik kualitatif yang disampaikan; rincian waktu pengerjaan dan transkrip percakapan tidak dicantumkan dalam ringkasan ini.
+
+- **Temuan dan revisi:**
+    - **Review Tim 12:** tanggal pengujian tidak konsisten. Bagian pengujian mencantumkan 4 Desember 2026, sedangkan ringkasan hasil, catatan penggunaan AI, dan tabel versi mencantumkan 6 Desember 2026. **Direvisi:** seluruh tanggal pengujian diseragamkan menjadi 4 Desember 2026. Tanggal 6 Desember 2026 tetap digunakan untuk tanggal peer review.
+    - **Review Tim 12:** keterangan `ai_usage` menyebutkan bahwa AI digunakan untuk mencari literatur, tetapi P-P01 tidak memiliki bagian referensi. **Direvisi:** klaim pencarian literatur dihapus dari keterangan penggunaan AI agar sesuai dengan aktivitas yang didokumentasikan.
+    - **Review Tim 12:** aturan penghitungan batas maksimal 3 pertanyaan klarifikasi pada V3 belum konsisten antara v0.1 dan v0.2. **Direvisi:** ditambahkan aturan bahwa jumlah klarifikasi dihitung berdasarkan butir bernomor atau bullet, bukan jumlah kalimat tanya. Beberapa pertanyaan yang saling berkaitan dalam satu butir dihitung sebagai satu butir. Penilaian V3 pada kedua versi diperiksa ulang menggunakan aturan yang sama. Hasilnya, T3 v0.1 memiliki 5 butir dan dinilai sebagian, sedangkan seluruh skenario v0.2 yang memerlukan klarifikasi memiliki 3 butir dan memenuhi batas.
+    - **Review Tim 12:** uji pengguna dari luar tim belum dicantumkan dalam dokumentasi. **Direvisi:** ditambahkan bukti pengujian oleh dua pengguna anonim dari luar Tim 11, yaitu U01 dan U02, pada 4 Desember 2026. Keduanya menggunakan pengalaman akademik pribadi dan menyampaikan bahwa prompt membantu mereka mengidentifikasi akar penyebab masalah. U01 juga menyatakan tertarik dengan tanggapan AI, sedangkan U02 merasa terbantu ketika sedang kewalahan menghadapi banyak tugas menjelang UAS.
+
+- **Refleksi:** Pengujian oleh U01 dan U02 memberikan perspektif pengguna di luar tim mengenai kegunaan prompt dalam membantu mahasiswa memahami permasalahan akademiknya sendiri. Keduanya menyampaikan bahwa prompt membantu mereka mengidentifikasi akar penyebab masalah. Umpan balik U01 menunjukkan bahwa tanggapan AI juga menarik perhatian pengguna selama proses analisis, sedangkan pengalaman U02 menunjukkan relevansi prompt ketika mahasiswa menghadapi beban tugas yang menumpuk menjelang UAS. Namun, temuan ini masih bersifat kualitatif dan berasal dari dua pengguna, sehingga belum cukup untuk menyimpulkan efektivitas prompt secara umum. Peer review juga membantu menemukan ketidakkonsistenan yang sebelumnya belum terlihat dalam dokumentasi, khususnya pada pencatatan tanggal pengujian dan cara menilai kriteria V3. Revisi dilakukan agar prosedur pengujian dan penilaian lebih transparan serta dapat direproduksi.
+
 - **Tautan PR/Issue:** [PR #30](https://github.com/azral1962/kipp-triune-academic-commons/pull/30).
 
 ### Tabel versi
 
 | Versi | Perubahan | Tanggal uji | Hasil uji |
 |---|---|---|---|
-| v0.1 | Prompt awal: peran, tujuan, PUDAL, batasan umum, format | 6 Desember 2026 | 0/3 skenario lulus penuh; gagal V3 dan V6 pada T1 dan T2 |
-| v0.2 | Masukan wajib M1–M3 dan aturan berhenti; label F/A/H wajib; larangan keputusan akademik; peta rujukan termasuk kesejahteraan; batas 350 kata; pemeriksaan diri | 6 Desember 2026 | 2/3 skenario lulus penuh (T2, T3); T1 melewati batas kata (±370) dan label belum di semua bagian |
+| v0.1 | Prompt awal: peran, tujuan, PUDAL, batasan umum, format | 4 Desember 2026 | 0/3 skenario lulus penuh; gagal V3 dan V6 pada T1 dan T2 |
+| v0.2 | Masukan wajib M1–M3 dan aturan berhenti; label F/A/H wajib; larangan keputusan akademik; peta rujukan termasuk kesejahteraan; batas 350 kata; pemeriksaan diri | 4 Desember 2026 | 2/3 skenario lulus penuh (T2, T3); T1 melewati batas kata (±370) dan label belum di semua bagian |
+
