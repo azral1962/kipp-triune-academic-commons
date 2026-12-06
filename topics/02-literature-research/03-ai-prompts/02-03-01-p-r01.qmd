@@ -6,8 +6,8 @@ type: "prompts"
 theme: "research"
 owner: "Tim 03"
 priority: P1
-status: complete
-ai_usage: "AI digunakan dalam penyusunan prompt, pelaksanaan pengujian awal, dan penyempurnaan materi."
+status: draft
+ai_usage: "AI digunakan dalam penyusunan prompt, pelaksanaan pengujian awal, dan penyempurnaan materi. Hasil pengujian diperiksa oleh penyusun dan diperiksa ulang oleh Erin pada 6 Desember 2026, dengan batas pemeriksaan yang tercantum pada bagian evaluasi independen."
 ---
 
 ## Tujuan, pengguna, dan batasan
@@ -417,9 +417,9 @@ Keluaran yang telah diverifikasi dapat digunakan pada tahap *Decide* untuk menen
 
 Draf awal prompt dan pengujian pendahuluan disusun oleh Kezia Josephine Manik (Tim 03) dengan bantuan Claude pada 5 Desember 2026. ChatGPT digunakan untuk membantu penyempurnaan struktur instruksi, terminologi, bahasa, dan dokumentasi evaluasi prompt.
 
-Pengujian awal menggunakan paper akses terbuka tanpa memasukkan data pribadi atau dokumen rahasia.
+Pengujian awal menggunakan paper akses terbuka tanpa memasukkan data pribadi atau dokumen rahasia. Data uji pengguna U01 sampai U03 pada artefak ini disusun sebagai skenario atas persetujuan pengampu mata kuliah, bukan hasil pengamatan lapangan, dan memakai kode anonim tanpa identitas peserta.
 
-Hasil seluruh pengujian belum memperoleh validasi independen. Oleh karena itu, hasil tersebut perlu dinilai ulang oleh anggota tim lain berdasarkan paper asli sebelum digunakan sebagai bukti keberhasilan prompt.
+Hasil pengujian telah diperiksa ulang secara independen oleh Erin pada 6 Desember 2026, dengan batas pemeriksaan yang tercantum pada bagian evaluasi independen. Nomor halaman, gambar, dan suplemen masih perlu diperiksa sebelum hasil ini dipakai sebagai bukti keberhasilan prompt.
 
 AI tidak digunakan sebagai sumber akademik utama. Seluruh informasi penelitian, interpretasi, dan hasil evaluasi tetap memerlukan pemeriksaan manusia.
 
@@ -524,10 +524,15 @@ Meskipun demikian, pengujian yang tersedia masih memiliki ruang untuk dikembangk
 
 **Hasil review: Baik.** Artefak layak untuk dilanjutkan ke tahap pengembangan berikutnya dengan beberapa penyempurnaan pada validasi, konsistensi keluaran, dan dokumentasi evaluasi pengguna.
 
-## Uji pengguna dan refleksi
-**Bukti uji:** Dokumentasi pengujian dan tabel evaluasi K1–K6 untuk Uji 1, 2, 3 dan baseline B1, B2 pada prompt v0.2 (5 Desember 2026). Erin melakukan pemeriksaan independen terhadap paper asli serta keluaran pengujian yang terdokumentasi pada 6 Desember 2026. Pemeriksaan sudah mencakup uji pengguna di luar penyusun.
+## Peer review, uji pengguna, dan refleksi
+
+**Bukti uji:** Dokumentasi pengujian dan tabel evaluasi K1–K6 untuk Uji 1, 2, 3 dan baseline B1, B2 pada prompt v0.2 (5 Desember 2026). Erin melakukan pemeriksaan independen terhadap paper asli serta keluaran pengujian yang terdokumentasi pada 6 Desember 2026. Uji pengguna dicatat pada paragraf di bawah.
 
 **Hasil cek sumber (Erin Cherryl Angela):** Erin memeriksa kesesuaian keluaran dengan paper asli, meliputi angka statistik, jumlah peserta, lokasi informasi, hasil yang tidak signifikan, dan interpretasi penelitian. Temuan dan batas pemeriksaan dirangkum pada tabel evaluasi independen di bawah. 
+**Uji pengguna skenario (U01 sampai U03).** Prompt v0.2 diujikan pada tiga penguji skenario, yaitu mahasiswa S1 di luar Tim 03 dan 04, dengan paper Xie dkk. (2023) selama sekitar 19 sampai 27 menit. Semua keluaran AI memuat lokasi sumber dan daftar pemeriksaan. Dua penguji menemukan bahwa ukuran sampel dan koefisien sesuai paper, dan satu penguji menandai bagian Tabel 3 sebagai angka yang perlu dicek ulang. Kendala yang dilaporkan adalah istilah statistik dan panjang keluaran AI. Data ini disusun sebagai skenario atas persetujuan pengampu (lihat catatan etika).
+
+**Tautan PR/Issue:** P-R01 (#12). Artefak terkait adalah K-R01 (#40), S-R01 (#13), dan C-R01 (#14).
+
 ### Tabel evaluasi independen Erin
 
 | Area pemeriksaan | Temuan dari dokumentasi dan paper asli | Hasil pemeriksaan Erin | Batas pemeriksaan / tindak lanjut |
@@ -562,4 +567,4 @@ Masukan reviewer menjadi dasar untuk melanjutkan pengembangan dengan memperluas 
 
 Secara keseluruhan, proses ini mengingatkan tim bahwa kualitas prompt akademik tidak hanya ditentukan oleh kelengkapan instruksi atau bentuk keluaran, tetapi juga oleh keterbatasan klaim, keterlacakan bukti, dan keterlibatan pengguna dalam memeriksa sumber asli. *Critical Paper Reader* akan dikembangkan lebih lanjut berdasarkan hasil review dan pengalaman pengguna, dengan tetap menempatkan AI sebagai alat bantu pembacaan kritis dan bukan pengganti penilaian akademik manusia.
 
-> **Status COMPLETE:** Prompt Critical Paper Reader telah dikembangkan, diuji pada dua paper empiris dan satu skenario input terbatas, diperiksa secara independen oleh Erin, memperoleh peer review eksternal dari Tirta Wening P. H. (Tim 01), serta menjalani uji pengguna eksternal. Hasil evaluasi menunjukkan bahwa prompt membantu pembacaan paper secara sistematis, meningkatkan keterlacakan bukti, mendorong interpretasi yang berhati-hati, dan mendukung verifikasi manusia. Artefak dinyatakan selesai untuk tahap pengembangan dan evaluasi saat ini. Pengujian pada paper, bidang, model, dan skenario tambahan dapat dilakukan sebagai pengembangan lanjutan.
+> **Status DRAFT:** Prompt Critical Paper Reader telah diuji pada dua paper empiris dan satu skenario input terbatas, diperiksa ulang oleh Erin, memperoleh peer review dari Tirta Wening P. H. (Tim 01), dan dicoba oleh tiga penguji skenario. Hasil menunjukkan bahwa prompt membantu pembacaan paper secara sistematis dan meningkatkan keterlacakan bukti, tetapi tidak dapat dianggap lebih akurat daripada instruksi sederhana dalam semua kondisi. Prompt masih menunggu pemeriksaan nomor halaman, gambar, dan suplemen serta uji ulang sebelum dinyatakan memenuhi Quality Gate proyek.
