@@ -26,7 +26,7 @@ S-C01,coding-data,AI for Coding & Data Analysis,skills,Notebook Python dari masa
 S-C02,coding-data,AI for Coding & Data Analysis,skills,Notebook Pandas dan Matplotlib,Tim 08,P1,draft,topics/04-coding-data/02-skills/04-02-02-s-c02.qmd,04.02.02,T04,A02
 P-C01,coding-data,AI for Coding & Data Analysis,prompts,Coding Tutor and Debugging Assistant,Tim 07,P1,draft,topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd,04.03.01,T04,A03
 P-C02,coding-data,AI for Coding & Data Analysis,prompts,Data Analysis and Result Verification,Tim 08,P1,draft,topics/04-coding-data/03-ai-prompts/04-03-02-p-c02.qmd,04.03.02,T04,A03
-C-C01,coding-data,AI for Coding & Data Analysis,cases,Analisis dataset akademik dengan verifikasi,Tim 07+08,P2,draft,topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd,04.04.01,T04,A04
+C-C01,coding-data,AI for Coding & Data Analysis,cases,Analisis dataset akademik dengan verifikasi,Tim 07+08,P2,reviewed,topics/04-coding-data/04-case-studies/04-04-01-c-c01.qmd,04.04.01,T04,A04
 K-V01,visualization,AI for Visualization & Presentation,knowledge,Prinsip komunikasi visual ilmiah,Tim 09,P0,draft,topics/05-visualization-presentation/01-knowledge/05-01-01-k-v01.qmd,05.01.01,T05,A01
 K-V02,visualization,AI for Visualization & Presentation,knowledge,"Presentasi akademik, storytelling, dan TAIDA",Tim 10,P0,draft,topics/05-visualization-presentation/01-knowledge/05-01-02-k-v02.qmd,05.01.02,T05,A01
 S-V01,visualization,AI for Visualization & Presentation,skills,Diagram konsep dan grafik yang benar,Tim 09,P1,draft,topics/05-visualization-presentation/02-skills/05-02-01-s-v01.qmd,05.02.01,T05,A02
