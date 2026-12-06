@@ -24,10 +24,13 @@ Pengguna dapat membuat diagram konsep dan grafik dari data secara benar: memilih
 **Data aman:** gunakan data dummy/contoh buatan sendiri, atau data publik yang bebas dipakai ulang. Jangan pernah memakai data pribadi orang lain (nama, nilai individu, dll.) tanpa izin eksplisit.
 
 ## Prosedur praktikum
-1. Tentukan satu temuan/angka yang mau divisualisasikan, beserta sumber dan lokasinya (judul paper/tabel, halaman).
+1. Tentukan satu temuan/angka yang mau divisualisasikan, beserta sumber dan lokasinya (judul paper/tabel, halaman). Untuk data latihan, tulis sumbernya sebagai judul tabel, kolom, dan tahun. Contoh: "Tabel BPS, kolom Perkotaan+Perdesaan, 2024".
 2. Pilih jenis grafik sesuai jenis data: kategori → bar chart; perubahan dari waktu ke waktu → line chart; proporsi dari keseluruhan (maks 5–6 kategori) → pie/bar chart; hubungan dua variabel numerik → scatter plot.
 3. Buat draf pertama: masukkan data persis seperti di sumber (jangan dibulatkan dulu), baru pilih jenis grafik.
 4. Terapkan 3 aturan jujur: (a) sumbu mulai dari nol untuk bar chart, (b) satu grafik = satu skala, kecuali memang dipisah jadi panel berbeda, (c) label sumbu dan satuan ditulis lengkap.
+
+   **PENTING: bar chart wajib dimulai dari nol.** Di Google Sheets: klik grafik → titik tiga → Edit chart → Customize → Vertical axis → isi Min dengan 0. Judul grafik sebaiknya menyebut siapa yang diukur dan tahunnya.
+
 5. Uji akal sehat: coba potong sumbu atau ubah skalanya — kalau kesan datanya berubah drastis, itu tanda grafik aslinya perlu diperbaiki.
 6. Minta satu rekan memeriksa: apakah tiap angka di grafik cocok dengan angka di sumber aslinya (tabel verifikasi sederhana: angka di grafik vs lokasi di sumber vs cocok/tidak).
 
@@ -45,7 +48,7 @@ Versi kiri (SALAH) memotong sumbu Y mulai dari 80, sehingga selisih 2,7 poin ter
 Versi kiri (SALAH) memakai dua sumbu Y yang rentangnya diatur manual, sehingga dua garis terlihat "menyatu"/berkorelasi kuat padahal skalanya tidak sebanding. Versi kanan (BENAR) memisahkan jadi dua panel dengan skala masing-masing dari 0, sehingga tiap tren dinilai secara jujur dan terpisah.
 
 ## Troubleshooting dan verifikasi
-- **Grafik terlihat "flat"/tidak ada bedanya:** cek apakah rentang sumbu terlalu lebar dibanding variasi datanya — lebar sumbu, bukan arah panah, yang menentukan cocok tidaknya.
+- **Selisih antar batang terlihat sangat kecil:** untuk bar chart, sumbu tetap dimulai dari nol. Tampilkan angka di atas batang, atau pakai jenis grafik lain, daripada memotong sumbu.
 - **Dua variabel beda satuan dipaksa satu grafik:** pisahkan jadi panel/subplot berbeda, jangan pakai sumbu ganda kecuali benar-benar perlu dan dijelaskan di caption.
 - **Angka di grafik tidak cocok dengan sumber:** cek ulang apakah ada pembulatan berlapis atau salah kolom saat menyalin dari tabel asli.
 - **Cara memeriksa cepat:** tutup grafik, baca angkanya saja dari tabel sumber — apakah kesan yang didapat dari grafik sama dengan kesan dari angka mentahnya?
@@ -66,12 +69,13 @@ Versi kiri (SALAH) memakai dua sumbu Y yang rentangnya diatur manual, sehingga d
 Data dummy dibuat sendiri untuk keperluan ilustrasi, bukan dari sumber berhak cipta. Prinsip sumbu/skala mengacu pada Knowledge 05.01.01 dan referensi Rougier, Droettboom, Bourne (2014), *Ten Simple Rules for Better Figures*, PLOS Computational Biology 10(9): e1003833.
 
 ## Catatan penggunaan AI dan etika
+AI digunakan untuk menyusun draf prosedur, membuat skrip dan dua pasang contoh grafik salah/benar dari data dummy, dan menyusun dokumen panduan uji untuk penguji; keluaran diperiksa dengan [ISI: apa yang kamu lakukan sendiri, mis. membandingkan dengan Knowledge 05.01.01 dan membuka tiap gambar]; bagian yang diubah adalah [ISI: bagian yang kamu ubah sendiri, mis. kalimat langkah 4 dan butir troubleshooting]; keterbatasan yang tersisa: belum ada hasil uji pengguna nyata dan belum ada review tim lain. Data pada contoh adalah data dummy tanpa informasi pribadi.
 
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI setelah dapat reviewer — sesuai panduan, minta ke Tim 08, bukan Tim 10]
-- Bukti uji: [ISI -- U01 & U02]
-- Temuan dan revisi: [ISI setelah uji pengguna selesai]
-- Tautan PR/Issue: [ISI]
+- Reviewer dari tim lain: Tim 10 (Jevon/Aquilla, diatur Olsen); belum direview.
+- Bukti uji: uji pengguna U01 dan U02 (penguji di luar Tim 09 dan 10) sedang berjalan; hasil belum dicatat.
+- Temuan dan revisi: belum ada; akan dicatat setelah review dan uji pengguna selesai.
+- Tautan PR/Issue: PR #27, Issue #48.
 
 > **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
