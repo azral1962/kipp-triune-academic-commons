@@ -218,6 +218,14 @@ Perubahan dari kesadaran hingga tindakan dan kualitas relasi tim–penguji: pada
 ## Peer review, uji pengguna, dan refleksi
 
 - Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI — catatan `templates/user-test.md` per penguji]
+- Bukti uji: data per peserta di tabel *Proses pengujian dan data* (U01–U04, sesi uji 6 Desember 2026) dan catatan pilot P01–P05.
 - Temuan dan revisi: [ISI]
 - Tautan PR: https://github.com/azral1962/kipp-triune-academic-commons/pull/61
+- Artefak terkait: [Learning Path #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63), [index dan Agent Package #64](https://github.com/azral1962/kipp-triune-academic-commons/pull/64).
+
+### Refleksi
+
+- **Rosianna (L/C, Tim 01):** saya menyusun instrumen Form A/B, mengoordinasikan Tim 01–02, menilai jawaban peserta bersama Winda, serta menyusun berkas kasus, Learning Path, dan Agent Package dari isian anggota. Pelajaran terbesar saya: temuan pilot tentang soal 4 seharusnya langsung ditindaklanjuti, karena masalah yang sama muncul lagi di sesi uji. Jika mengulang, saya akan menyepakati jadwal dan pembagian tugas lebih awal agar ada waktu untuk merevisi instrumen sebelum sesi uji.- **Winda (L/C, Tim 02):** [ISI – Winda]
+- **Tirta (C, Tim 01):** [ISI – Tirta]
+- **Athaillah (C, Tim 01):** [ISI – Athaillah]
+- **Virdhi (C, Tim 02):** [ISI – Virdhi]
