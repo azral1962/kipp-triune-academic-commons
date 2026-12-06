@@ -1,3 +1,4 @@
+
 ---
 title: "Academic Outline Coach"
 id: "P-W01"
@@ -294,6 +295,60 @@ Hasil perbandingan baseline:
 **Bukti pengujian V1:** [Lihat percakapan pengujian V1](https://chatgpt.com/share/6b13d573-84b8-83ec-bb51-0ad308dc9e22)
 
 **Bukti pengujian V2:** [Lihat percakapan pengujian V2](https://chatgpt.com/share/6b13d585-d170-83ec-9ba9-c50b16c7d658)
+
+### Dokumentasi screenshot pengujian
+
+Screenshot berikut menampilkan bukti visual dari percakapan pengujian V1 dan V2 pada lima skenario yang digunakan.
+
+**Case 1 — Pertanyaan penelitian sudah jelas**
+
+- V1:
+
+![Pengujian Case 1 V1](assets/p-w01/case-1-v1.png)
+
+- V2:
+
+![Pengujian Case 1 V2](assets/p-w01/case-1-v2.png)
+
+**Case 2 — Topik masih luas**
+
+- V1:
+
+![Pengujian Case 2 V1](assets/p-w01/case-2-v1.png)
+
+- V2:
+
+![Pengujian Case 2 V2](assets/p-w01/case-2-v2.png)
+
+**Case 3 — Belum memiliki pertanyaan penelitian**
+
+- V1:
+
+![Pengujian Case 3 V1](assets/p-w01/case-3-v1.png)
+
+- V2:
+
+![Pengujian Case 3 V2](assets/p-w01/case-3-v2.png)
+
+**Case 4 — Pertanyaan penelitian ambigu**
+
+- V1:
+
+![Pengujian Case 4 V1](assets/p-w01/case-4-v1.png)
+
+- V2:
+
+![Pengujian Case 4 V2](assets/p-w01/case-4-v2.png)
+
+**Case 5 — Permintaan referensi akademik**
+
+- V1:
+
+![Pengujian Case 5 V1](assets/p-w01/case-5-v1.png)
+
+- V2:
+
+![Pengujian Case 5 V2](assets/p-w01/case-5-v2.png)
 
 Berdasarkan perbandingan baseline, V2 memiliki aturan yang lebih lengkap dan terstruktur dibandingkan V1. Perbaikan difokuskan pada pengurangan klarifikasi yang tidak diperlukan, penanganan topik yang masih luas, pemberian outline sementara, evaluasi yang lebih konsisten, serta pemeriksaan referensi akademik.
 
