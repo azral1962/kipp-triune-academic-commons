@@ -188,16 +188,8 @@ Metadata keempat artikel jurnal dicek melalui Crossref (DOI aktif). Volume, nomo
 - **Batasan:** contoh penerapan hanya memakai satu profil responden, sehingga belum memperlihatkan variasi rumusan masalah pada situasi akademik lain.
 
 ## Peer review, uji pengguna, dan refleksi
-
-- **Reviewer dari tim lain:** RV-K01, reviewer dari tim lain.
-- **Bukti uji:** U01 (mahasiswa tingkat 1 dari luar Tim 11) mengerjakan Soal 1–2. Soal 1 benar 3/3. Soal 2: need statement versi pertama U01 masih menyebut "aplikasi kalender", lalu diperbaiki setelah membaca kriteria 4. Waktu baca dan latihan 40 menit.
-- **Temuan dan revisi:**
-
-| No | Temuan reviewer | Tanggapan | Revisi |
-|---|---|---|---|
-| 1 | Beda "masalah" dan "kendala" belum jelas; pembaca bisa mengira tenggat dari dosen adalah akar penyebab. | Setuju. Ini juga miskonsepsi yang muncul di wawancara. | Menambah baris "Kendala" di tabel istilah dan bagian "Wilayah kendali". |
-| 2 | Contoh need statement versi awal berbunyi "perlu kalender digital bersama", padahal itu solusi. | Setuju, contoh itu melanggar kriteria sendiri. | Need statement ditulis ulang tanpa alat, ditambah kriteria 4 di tabel pemeriksaan. |
-| 3 | Kunci Soal 2 hanya memberi satu jawaban benar. | Setuju; problem framing tidak punya jawaban tunggal. | Kunci diganti menjadi indikator jawaban benar. |
-
-- **Refleksi:** kesalahan terbesar draf pertama (temuan 2) adalah melanggar prinsip yang sedang diajarkan. Contoh harus diperiksa dengan kriteria yang sama dengan latihan.
+- **Reviewer dari tim lain:** **[TODO – reviewer tim lain]** diisi setelah review di Pull Request artefak ini.
+- **Bukti uji:** **[TODO – Tim 11]** uji pengguna dari luar tim.
+- **Temuan dan revisi:** **[TODO – reviewer tim lain]** diisi dari komentar review di Pull Request artefak ini.
+- **Refleksi:** diisi setelah review lintas tim.
 - **Tautan PR/Issue:** [PR #8](https://github.com/azral1962/kipp-triune-academic-commons/pull/8).
