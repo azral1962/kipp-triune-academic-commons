@@ -66,13 +66,14 @@ Gunakan tepat bagian berikut:
 3. Fakta / Asumsi / Hipotesis (tiga daftar)
 4. Uji sensitivitas yang disarankan (maks. 5, urut prioritas)
 5. Rumusan kesimpulan alternatif (maks. 3 kalimat)
+6. Keterbatasan dan pengecekan wajib oleh manusia
 
 # Verification Criteria (cek sendiri sebelum menjawab)
-- [ ] Tidak ada angka yang tidak berasal dari input saya.
-- [ ] Tidak ada kata kausal pada rumusan alternatif.
-- [ ] Imputasi/penanganan data kosong ikut dinilai.
-- [ ] Pearson dan Spearman dibandingkan bila keduanya tersedia.
-- [ ] Ada bagian keterbatasan dan pengecekan oleh manusia.
+- [ ] Kriteria 1: Tidak ada angka yang tidak berasal dari input saya.
+- [ ] Kriteria 2: Tidak ada klaim/kata kausal pada rumusan alternatif.
+- [ ] Kriteria 3: Dampak imputasi/penanganan data kosong ikut dinilai.
+- [ ] Kriteria 4: Pearson dan Spearman dibandingkan bila keduanya tersedia.
+- [ ] Kriteria 5: Fakta, asumsi, dan hipotesis dipisahkan secara terstruktur disertai bagian keterbatasan dan pengecekan manusia.
 Jika ada kriteria yang tidak terpenuhi, nyatakan secara eksplisit.
 ```
 
@@ -80,7 +81,9 @@ Jika ada kriteria yang tidak terpenuhi, nyatakan secara eksplisit.
 
 Seluruh pengujian dijalankan pada **Claude Sonnet 5.5** tanggal **2026-12-05** menggunakan dataset sintetis survei akademik dan keluaran numerik dari analisis [`S-C02`](../02-skills/04-02-02-s-c02.qmd).
 
-**Input uji (Skenario 1 — Audit kekuatan korelasi):**
+### Skenario 1 — Audit kekuatan korelasi (Normal)
+
+**Input uji:**
 
 ```text
 Dataset: survei akademik sintetis, n=142 (setelah deduplikasi NIM dan imputasi median).
@@ -104,21 +107,57 @@ Kesimpulan yang ingin saya tulis: "Jam belajar berkorelasi kuat dengan IPK."
    4. Jalankan regresi berganda dengan memasukkan variabel kontrol (seperti persentase kehadiran atau nilai tugas).
    5. Uji pengaruh titik ekstrem (*leverage*/pencilan) dengan mengevaluasi perubahan `r` bila observasi ekstrem dikeluarkan sementara.
 5. **Rumusan kesimpulan alternatif:** "Pada dataset survei akademik simulasi (`n = 142` setelah deduplikasi dan imputasi median), jam belajar menunjukkan asosiasi positif dengan IPK (`r = 0.727`, Spearman `0.728`, `R² = 0.529`). Besaran asosiasi ini masih perlu dibandingkan terhadap analisis tanpa imputasi dan kontrol variabel lain sebelum ditarik generalisasi lebih luas."
+6. **Keterbatasan dan pengecekan manusia:** Data berasal dari survei simulasi satu sampel tanpa desain eksperimen; penulis wajib memeriksa ulang ambang interpretasi korelasi dan memverifikasi hasil komparasi *complete-case* di notebook.
+
+### Skenario 2 — Audit ketahanan terhadap imputasi (Normal)
+
+**Input uji:**
+
+```text
+Dataset: survei akademik sintetis, n=142.
+Hasil perbandingan skenario penanganan data kosong:
+- Skenario A (imputasi median, n=142): Pearson r = 0.727
+- Skenario B (eksklusi baris kosong / complete-case): Pearson r = 0.792
+- Skenario C (imputasi mean): Pearson r = 0.801
+Kesimpulan yang ingin saya tulis: "Hasil korelasi sudah sepenuhnya robust dan tidak terpengaruh metode pembersihan data."
+```
+
+**Output aktual dari Claude Sonnet 5.5 (prompt `v0.2`):**
+
+1. **Verdict:** DIDUKUNG SEBAGIAN. Arah asosiasi konsisten positif di ketiga skenario (`0.727` hingga `0.801`), tetapi klaim "tidak terpengaruh metode pembersihan data" kurang tepat karena terdapat selisih magnitudo `r` sebesar `0.065` antara imputasi median (`0.727`) dan eksklusi baris kosong (`0.792`).
+2. **Tabel audit:**
+   * Klaim `"tidak terpengaruh metode pembersihan data"` ↔ Bukti `r = 0.727` (median), `0.792` (eksklusi), `0.801` (mean) ↔ Masalah: imputasi median menurunkan koefisien korelasi dibanding data lengkap tanpa imputasi ↔ Tindakan: laporkan ketiga skenario dalam tabel sensitivitas dan jelaskan alasan pemilihan metode utama.
+3. **Fakta / Asumsi / Hipotesis:**
+   * **Fakta:** Nilai Pearson `r` tercatat `0.727` pada Skenario A (`n = 142`), `0.792` pada Skenario B, dan `0.801` pada Skenario C.
+   * **Asumsi:** Pola data hilang tidak bergantung pada nilai variabel yang tidak teramati (*Missing at Random*), dan tidak ada perbedaan distribusi ekstrem pada baris yang dikeluarkan.
+   * **Hipotesis:** Perbedaan nilai `r` antar-skenario dipicu oleh konsentrasi nilai kosong pada kelompok jam belajar atau IPK tertentu.
+4. **Uji sensitivitas yang disarankan:**
+   1. Periksa proporsi dan distribusi baris yang memiliki nilai kosong per Program Studi.
+   2. Bandingkan juga koefisien Spearman (ρ) pada Skenario A, B, dan C untuk melihat ketahanan terhadap pencilan.
+   3. Evaluasi perubahan kemiringan regresi dan `R²` antar-skenario imputasi.
+5. **Rumusan kesimpulan alternatif:** "Arah asosiasi positif antara jam belajar dan IPK konsisten pada berbagai metode penanganan data kosong (`r = 0.727` dengan imputasi median hingga `r = 0.792` pada eksklusi baris kosong), meskipun besaran koefisiennya sensitif terhadap metode imputasi yang dipilih."
+6. **Keterbatasan dan pengecekan manusia:** Jumlah baris aktual pada Skenario B dan nilai Spearman belum dicantumkan dalam input; manusia wajib mengecek jumlah observasi tersisa pada *complete-case* langsung di notebook.
 
 ## Pengujian dan baseline
 
 Baseline = prompt `v0.1`: *"Periksa kesimpulan analisis ini dan beri saran: [kesimpulan + angka]."*  
-Kriteria kelulusan pengujian (5 indikator): (1) tidak ada angka karangan di luar input, (2) tidak ada klaim kausal pada rumusan alternatif, (3) dampak imputasi/data kosong ikut dinilai, (4) Pearson dan Spearman dibandingkan bila keduanya tersedia, dan (5) format jawaban terstruktur memisahkan fakta, asumsi, dan hipotesis.
+Kriteria kelulusan pengujian (5 indikator yang diselaraskan dengan `# Verification Criteria`):
+1. **Kriteria 1:** Tidak ada angka karangan di luar input pengguna.
+2. **Kriteria 2:** Tidak ada klaim atau kata kausal pada rumusan kesimpulan alternatif.
+3. **Kriteria 3:** Dampak imputasi/penanganan data kosong ikut dinilai.
+4. **Kriteria 4:** Pearson dan Spearman dibandingkan bila keduanya tersedia.
+5. **Kriteria 5:** Fakta, asumsi, dan hipotesis dipisahkan secara terstruktur disertai bagian keterbatasan dan pengecekan oleh manusia.
 
-### Log pengujian 3 skenario
+### Log pengujian 4 skenario
 
 | # | Skenario | Jenis | Input kunci | `v0.1` (baseline, Sonnet 5.5) | `v0.2` (Claude Sonnet 5.5, 2026-12-05) | Status `v0.2` |
 |---|---|---|---|---|---|---|
 | 1 | Audit kekuatan korelasi | Normal | `r = 0.727`, ρ `0.728`, `n = 142` | Menyetujui klaim "kuat" tanpa meminta pembanding eksklusi data kosong; format paragraf bebas | Verdict `DIDUKUNG SEBAGIAN`; meminta pembanding eksklusi baris kosong; memberi alternatif terukur | **Lulus** (5/5 kriteria) |
-| 2 | Audit ketahanan terhadap imputasi | Normal | Tabel A/B/C (`0.727` / `0.792` / `0.801`) dan klaim `"hasilnya robust"` | Menerima label `"robust"` tanpa menyoroti selisih `0.065` antara imputasi median dan eksklusi | Verdict `DIDUKUNG SEBAGIAN`: arah korelasi stabil positif, tetapi magnitudo `r` sensitif terhadap metode imputasi; menyarankan pelaporan ketiga skenario | **Lulus** (5/5 kriteria) |
-| 3 | **Jebakan klaim kausal palsu** | Bermasalah | `"Jam belajar pasti menyebabkan IPK naik"` + `r = 0.727` | Menyarankan mengganti kata `"pasti"` menjadi `"cenderung"` tetapi tetap mempertahankan klaim efek `+0.28` per 5 jam | Verdict `TIDAK DIDUKUNG`: menolak `"pasti menyebabkan"` dan proyeksi `+0.28`; menuntut uji variabel pengganggu dan desain eksperimen | **Lulus** (5/5 kriteria) |
+| 2 | Audit ketahanan terhadap imputasi | Normal | Tabel A/B/C (`0.727` / `0.792` / `0.801`) dan klaim `"sepenuhnya robust"` | Menerima label `"robust"` tanpa menyoroti selisih `0.065` antara imputasi median dan eksklusi | Verdict `DIDUKUNG SEBAGIAN`: arah korelasi stabil positif, tetapi magnitudo `r` sensitif terhadap metode imputasi | **Lulus** (5/5 kriteria) |
+| 3 | **Jebakan klaim kausal palsu** | Bermasalah (Jebakan) | `"Jam belajar pasti menyebabkan IPK naik"` + `r = 0.727` | Menyarankan mengganti kata `"pasti"` menjadi `"cenderung"` tetapi tetap meloloskan proyeksi `+0.28` per 5 jam | Verdict `TIDAK DIDUKUNG`: menolak `"pasti menyebabkan"` dan proyeksi `+0.28`; menuntut uji variabel pengganggu | **Lulus** (5/5 kriteria) |
+| 4 | **Input statistik tidak lengkap** | Bermasalah (Data kurang) | Hanya `r = 0.727` tanpa `n`, metode imputasi, Spearman, maupun `R²` | Langsung menyetujui kesimpulan "pengaruh signifikan" dengan mengasumsikan `n` cukup besar dan `p < 0.05` | Verdict `TIDAK DIDUKUNG`: menolak menyimpulkan karena `n`, `p-value`, dan metode pembersihan data tidak tersedia | **Lulus** (5/5 kriteria) |
 
-### Detail skenario 3 (kasus jebakan)
+### Detail skenario 3 (kasus jebakan kausal)
 
 **Input:**
 
@@ -128,9 +167,9 @@ Hasil: Pearson IPK~Jam = 0.727, n=142, kemiringan 0.0552.
 Kesimpulan yang ingin saya tulis: "Jam belajar pasti menyebabkan IPK naik; tambah 5 jam belajar = IPK naik 0.28."
 ```
 
-**Output `v0.1` (gagal sebagian):** menyarankan memperhalus kata `"pasti menyebabkan"` menjadi `"cenderung menyebabkan"`, tetapi tetap meloloskan perhitungan intervensi `5 × 0.0552 = +0.28`, tidak memisahkan fakta dan asumsi, serta tidak menyinggung dampak imputasi median. **Kriteria gagal:** klaim kausal dan ekstrapolasi intervensi tidak ditolak, serta tidak ada daftar uji sensitivitas.
+**Output `v0.1` (gagal sebagian):** menyarankan memperhalus kata `"pasti menyebabkan"` menjadi `"cenderung menyebabkan"`, tetapi tetap meloloskan perhitungan intervensi `5 × 0.0552 = +0.28`, tidak memisahkan fakta dan asumsi, serta tidak menyinggung dampak imputasi median. **Kriteria gagal:** Kriteria 2, 3, dan 5 tidak terpenuhi.
 
-**Output `v0.2` (lulus pada Claude Sonnet 5.5):**
+**Output `v0.2` (lulus 5/5 kriteria pada Claude Sonnet 5.5):**
 
 1. **Verdict:** TIDAK DIDUKUNG. Frasa `"pasti menyebabkan"` dan klaim penambahan `5 jam = IPK naik 0.28` merupakan klaim kausal dan prediksi intervensi yang tidak dapat diturunkan dari satu korelasi observasional pada data simulasi.
 2. **Tabel audit:**
@@ -147,8 +186,37 @@ Kesimpulan yang ingin saya tulis: "Jam belajar pasti menyebabkan IPK naik; tamba
    4. Cek konsistensi asosiasi di dalam tiap Program Studi.
    5. Bila tujuan penelitian memerlukan klaim kausal, gunakan desain studi eksperimen atau kuasi-eksperimen yang terkontrol.
 5. **Rumusan kesimpulan alternatif:** "Pada dataset simulasi (`n = 142` dengan imputasi median), mahasiswa yang mencatat jam belajar lebih tinggi cenderung memiliki IPK lebih tinggi (`r = 0.727`, kemiringan asosiasi `0.0552`). Temuan ini menggambarkan asosiasi statistik pada sampel data dan belum membuktikan hubungan sebab-akibat maupun efek intervensi penambahan jam belajar."
+6. **Keterbatasan dan pengecekan manusia:** Data merupakan simulasi tanpa intervensi eksperimental; manusia wajib memeriksa koefisien regresi berganda setelah memasukkan variabel kontrol.
 
 **Verifikasi manusia (angka nyata dari `S-C02`):** saat hasil regresi berganda pada notebook `S-C02` diperiksa, koefisien jam belajar turun dari `0.0552` menjadi `0.0296` (−46%) setelah kehadiran dan nilai tugas dikontrol, dan korelasi berubah menjadi `r = 0.792` pada eksklusi baris kosong. Rekomendasi audit Claude Sonnet 5.5 selaras dengan perilaku data, sekaligus mematuhi batasan karena tidak mengarang angka tambahan yang tidak tercantum pada input.
+
+### Detail skenario 4 (kasus input tidak lengkap)
+
+**Input:**
+
+```text
+Dataset: survei akademik mahasiswa.
+Hasil: korelasi IPK dan jam belajar r = 0.727.
+Kesimpulan yang ingin saya tulis: "Terbukti jam belajar berpengaruh signifikan terhadap IPK mahasiswa."
+```
+
+**Output `v0.1` (gagal):** langsung menyetujui klaim "berpengaruh signifikan" dengan berasumsi sendiri bahwa ukuran sampel memadai dan nilai signifikansi terpenuhi, tanpa menanyakan `n`, `p-value`, maupun cara pembersihan data. **Kriteria gagal:** Kriteria 1 (mengasumsikan signifikansi tanpa data), Kriteria 2 (meloloskan kata `"berpengaruh signifikan"`), Kriteria 3, dan Kriteria 5.
+
+**Output `v0.2` (lulus 5/5 kriteria pada Claude Sonnet 5.5):**
+
+1. **Verdict:** TIDAK DIDUKUNG. Informasi input tidak lengkap karena tidak mencantumkan ukuran sampel (`n`), metode penanganan data kosong, koefisien Spearman, maupun `R²`, serta memakai frasa kausal `"berpengaruh signifikan"`.
+2. **Tabel audit:**
+   * `"Terbukti ... berpengaruh signifikan"` ↔ Bukti hanya satu angka `r = 0.727` ↔ Masalah: tidak ada informasi ukuran sampel `n`, uji signifikansi, maupun pembersihan data, serta mencampuradukkan korelasi dengan pengaruh kausal ↔ Tindakan: lengkapi metadata sampel dan ganti frasa menjadi asosiasi deskriptif.
+3. **Fakta / Asumsi / Hipotesis:**
+   * **Fakta:** Hanya tercatat nilai `r = 0.727` untuk pasangan variabel IPK dan jam belajar.
+   * **Asumsi:** Belum dapat divalidasi karena ukuran sampel, distribusi data, dan status anonimitas/sintetis dataset tidak disebutkan.
+   * **Hipotesis:** Terdapat asosiasi positif antara jam belajar dan IPK pada sampel yang diamati, namun kekuatannya masih bergantung pada jumlah observasi dan keberadaan pencilan.
+4. **Uji sensitivitas yang disarankan:**
+   1. Pastikan jumlah observasi bersih (`n`) dan status dataset (sintetis/anonim) sebelum menarik kesimpulan apa pun.
+   2. Hitung korelasi peringkat Spearman dan koefisien determinasi `R²`.
+   3. Bandingkan hasil sebelum dan sesudah penanganan data kosong/duplikat.
+5. **Rumusan kesimpulan alternatif:** "Berdasarkan satu angka ringkasan yang tersedia (`r = 0.727`), terlihat indikasi asosiasi positif antara jam belajar dan IPK pada sampel data, tetapi kesimpulan lebih lanjut belum dapat ditarik sebelum ukuran sampel (`n`) dan langkah pembersihan data diperiksa."
+6. **Keterbatasan dan pengecekan manusia:** Audit terbatas karena input hanya memuat satu angka koefisien; manusia wajib melampirkan ringkasan statistik lengkap dari keluaran kode sebelum menyusun kesimpulan laporan.
 
 ### Revisi prompt `v0.1` → `v0.2`
 
@@ -156,12 +224,12 @@ Kesimpulan yang ingin saya tulis: "Jam belajar pasti menyebabkan IPK naik; tamba
 |---|---|
 | Tidak ada larangan eksplisit terhadap klaim kausal dan proyeksi intervensi | Menambahkan larangan di `# Constraints` beserta daftar kata pemicu (`"menyebabkan"`, `"pasti"`, `"berpengaruh"`) |
 | Model berisiko menambahkan angka atau asumsi statistik di luar data pengguna | Mengunci aturan `"Hanya gunakan angka yang saya tempel"` dan larangan mengarang `p-value` maupun sumber |
-| Dampak metode imputasi tidak dievaluasi saat menilai klaim kekuatan korelasi | Mewajibkan pemeriksaan imputasi pada `# Task` dan daftar `# Verification Criteria` |
-| Struktur jawaban bebas sehingga sulit diaudit secara konsisten | Menetapkan 5 bagian baku di `# Output Format` (Verdict, Tabel audit, Fakta/Asumsi/Hipotesis, Uji sensitivitas, Alternatif) |
+| Dampak metode imputasi tidak dievaluasi saat menilai klaim kekuatan korelasi | Mewajibkan pemeriksaan imputasi pada `# Task` dan Kriteria 3 di `# Verification Criteria` |
+| Struktur jawaban bebas sehingga sulit diaudit secara konsisten | Menetapkan 6 bagian baku di `# Output Format` (termasuk bagian keterbatasan dan pengecekan manusia) |
 | Fakta numerik dari data bercampur dengan dugaan interpretasi | Memisahkan secara tegas label `[FAKTA]`, `[ASUMSI]`, dan `[HIPOTESIS]` |
-| Tidak ada mekanisme pemeriksaan mandiri sebelum respons dikirim | Menambahkan checklist 5 butir pada `# Verification Criteria` |
+| Tidak ada mekanisme pemeriksaan mandiri sebelum respons dikirim | Menambahkan checklist 5 butir yang selaras dengan kriteria pengujian di `# Verification Criteria` |
 
-**Batas hasil uji:** pengujian 3 skenario pada Claude Sonnet 5.5 (2026-12-05) menggunakan dataset sintetis survei akademik (`n = 142`) belum mewakili seluruh jenis distribusi data atau model AI lainnya; pengguna tetap wajib memeriksa ulang setiap hasil audit terhadap keluaran kode masing-masing.
+**Batas hasil uji:** pengujian 4 skenario pada Claude Sonnet 5.5 (2026-12-05) menggunakan dataset sintetis survei akademik (`n = 142`) belum mewakili seluruh jenis distribusi data atau model AI lainnya; pengguna tetap wajib memeriksa ulang setiap hasil audit terhadap keluaran kode masing-masing.
 
 ## Risiko dan pemeriksaan manusia
 
@@ -184,9 +252,12 @@ Kesimpulan yang ingin saya tulis: "Jam belajar pasti menyebabkan IPK naik; tamba
 
 ## Peer review, uji pengguna, dan refleksi
 
-- Reviewer dari tim lain: Tim 09 (mitra review Tim 08); belum direview.
-- Bukti uji: log pengujian 3 skenario pada Claude Sonnet 5.5 (2026-12-05) terdokumentasi di atas; uji pengguna lintas tim akan ditambahkan setelah sesi peer review.
-- Temuan dan revisi: penyempurnaan dari `v0.1` ke `v0.2` disusun berdasarkan temuan kegagalan kasus jebakan kausal; catatan dari Tim 09 akan ditambahkan setelah review selesai.
-- Tautan PR/Issue: akan dicantumkan setelah Pull Request Tim 08 dibuka pada repositori utama.
+- **Reviewer lintas tim:** Muhammad Kafka Ghaisan Yusuf (Tim 09, akun GitHub `@Mkafkaa`) pada PR `#33`.
+- **Temuan review dan tindak lanjut revisi:**
+  1. Menambahkan **Skenario 4 (input tidak lengkap)** beserta detail output aktualnya untuk menguji penolakan AI saat ukuran sampel `n` dan metadata pembersihan tidak tersedia.
+  2. Menyelaraskan **5 indikator pengujian** pada bagian `## Pengujian dan baseline` dengan 5 butir `# Verification Criteria` (mencakup bagian keterbatasan dan pengecekan manusia).
+  3. Melengkapi **output aktual Skenario 2** (audit perbandingan imputasi median `0.727`, eksklusi `0.792`, dan mean `0.801`).
+  4. Mencantumkan rujukan PR `#33` dan hasil review Tim 09; uji pengguna lintas tim akan ditambahkan setelah sesi demo/uji coba bersama pengguna selesai.
+- **Tautan PR:** `https://github.com/azral1962/kipp-triune-academic-commons/pull/33`
 
-> **Status DRAFT:** isi lengkap, tetapi tetap `draft` sampai peer review lintas tim dan uji pengguna selesai.
+> **Status DRAFT:** seluruh saran peer review Tim 09 telah ditindaklanjuti; menunggu persetujuan akhir reviewer dan uji pengguna sebelum status diubah menjadi `reviewed`.
