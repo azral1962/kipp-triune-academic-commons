@@ -111,6 +111,8 @@ Peserta mengumpulkan satu paket berisi:
 | Case study C-W01: satu draf direvisi tiga kali (v0.1 → v0.2 → v1.0) dengan 9 perbaikan tercatat | Selesai uji lintas-subtim (disusun Tim 05, ditinjau Tim 06) & diperbarui | [PR #39](https://github.com/azral1962/kipp-triune-academic-commons/pull/39) |
 | Simulasi uji alur (*walkthrough*) ringkas oleh pengguna luar (`U01` mencakup Sesi 1–3 beserta `P-W01` dan `P-W02`) | Selesai (6 Desember 2026) | Catatan uji di bawah |
 | Hasil review rubrik terhadap paket tugas penguji | Skor `U01`: **19/20** — dinilai oleh tim penyusun (Tim 06) (Struktur 4, Integritas 4, Revisi 3, Penggunaan AI 4, Kepemilikan 4) | Memenuhi batas lulus (≥ 14) |
+| Simulasi uji alur ringkas oleh pengguna luar (`U02`, Tim 04; Sesi 3 dengan `P-W02`) | Selesai (6 Desember 2026) | Catatan uji `U02` di bawah |
+| Skor rubrik `U02` | Menunggu penilaian Tim 06 | – |
 | Peer review independen oleh tim berbeda (Tim 10) | Selesai (6 Desember 2026) & ditindaklanjuti | PR #57 |
 | Revisi alur berdasarkan masukan penguji (`U01`) dan reviewer (Tim 10) | Ditindaklanjuti (penyelarasan klaim simulasi, penilai rubrik, pemisahan indikator sitasi, & label prompt) | Diterapkan pada alur ini & `P-W02` |
 
@@ -123,9 +125,17 @@ Peserta mengumpulkan satu paket berisi:
 - **Skor rubrik:** **19/20**, dinilai oleh **tim penyusun (Tim 06)** menggunakan rubrik asesmen terhadap keluaran praktik `U01` (Struktur dan argumen: 4, Integritas sumber: 4, Proses revisi: 3, Penggunaan AI: 4, Kepemilikan tulisan: 4).
 - **Bagian yang membingungkan & perbaikan:** (1) Perbedaan penamaan antara rujukan di panduan dan label urutan prompt saat dibagikan terpisah; diperbaiki dengan mencantumkan kode `P-W01` dan `P-W02` secara konsisten di tabel PUDAL. (2) Banyaknya kolom pada `INPUT PENGGUNA` di `P-W02` (Judul, Jenis tulisan, Tujuan, Draf, Bahan referensi, Ketentuan) berpotensi memicu skor `N/A` jika pengguna hanya menguji potongan paragraf singkat; ditindaklanjuti dengan menambahkan keterangan kolom wajib (`Draf`) vs opsional pada petunjuk penggunaan `P-W02`.
 
+**Catatan uji pengguna (`U02` — penguji di luar Tim 05 & 06, Tim 04):**
+
+- **Sesi & durasi:** Menjalankan Sesi 3 saja (merevisi 1 paragraf dengan `P-W02`, Critical Writing Reviewer) selama **±15 menit** pada topik dampak scrolling TikTok yang ditulis sendiri oleh penguji. Sesi 1, Sesi 2, dan pemeriksaan sitasi tidak dijalankan.
+- **Hasil praktik & uji pemahaman:** Setelah dievaluasi AI, penguji memperbaiki alur sebab-akibat, memperjelas contoh, dan membuat batasan argumen lebih spesifik (durasi, tujuan penggunaan, dan pengendalian diri). Penguji mampu menyebut argumen utama dan alasan revisinya.
+- **Skor rubrik:** menunggu penilaian Tim 06 dengan rubrik yang sama seperti `U01`. Catatan untuk penilai: pemeriksaan sitasi belum dikerjakan dan paragraf tidak memakai sumber ilmiah.
+- **Bagian yang membingungkan:** pembedaan bukti dan penjelasan; penguji belum tahu kapan memakai pengalaman pribadi dan kapan memakai sumber penelitian.
+- **Saran perbaikan dari penguji (belum diterapkan):** contoh perbedaan klaim, bukti, penjelasan, dan batasan; contoh paragraf sebelum dan sesudah revisi; panduan singkat memeriksa sumber dan sitasi; penegasan bahwa hasil evaluasi AI tetap perlu diperiksa sendiri.
+
 ### Keterbatasan
 
-- Durasi penuh 6–8 jam pada tabel sesi merupakan estimasi untuk penulisan naskah utuh (±800–1.500 kata) dari awal, sedangkan uji pengguna `U01` baru mencakup **1 penguji eksternal** dalam format **simulasi uji alur ringkas** satu kerangka dan satu paragraf utama (±35–45 menit); penambahan penguji kedua (`U02`) dijadwalkan pada pembaruan berikutnya.
+- Durasi penuh 6–8 jam pada tabel sesi merupakan estimasi untuk penulisan naskah utuh (±800–1.500 kata) dari awal, sedangkan uji pengguna `U01` baru mencakup **1 penguji eksternal** dalam format **simulasi uji alur ringkas** satu kerangka dan satu paragraf utama (±35–45 menit); penguji kedua (`U02`, Tim 04) hanya menjalankan Sesi 3 (±15 menit) dengan `P-W02` dan belum mencoba Sesi 1–2 maupun pemeriksaan sitasi.
 - Rubrik belum diuji keandalannya antar-penilai (misalnya, apakah dua reviewer memberi skor yang sama untuk satu paket).
 - Alur ini dirancang untuk tulisan pendek. Untuk tugas akhir atau skripsi, langkah S-W01 dan S-W02 perlu diulang per bab.
 
