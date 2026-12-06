@@ -113,7 +113,7 @@ flowchart TD
 
 ## Contoh penerapan
 
-Contoh ini memakai kasus ilustrasi R01 dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd).
+Contoh ini memakai data responden R01 dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd).
 
 **Langkah 1 — Tulis keluhan apa adanya.**
 "Minggu ke-13 semua tugas besar tenggatnya barengan, saya begadang terus, dosennya nggak koordinasi."
@@ -135,7 +135,7 @@ Contoh ini memakai kasus ilustrasi R01 dari [C-P01](../04-case-studies/06-04-01-
 
 **Langkah 5 — Problem statement final.**
 
-> Mahasiswa tingkat 2 dengan empat tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan rata-rata lima hari sebelum tenggat, sehingga sekitar 40 jam kerja menumpuk di satu minggu dan ia tidur kurang dari 6 jam selama lima malam. Buktinya: kasus ilustrasi R01 dan catatan kendala dua minggu.
+> Mahasiswa tingkat 2 dengan empat tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan rata-rata lima hari sebelum tenggat, sehingga sekitar 40 jam kerja menumpuk di satu minggu dan ia tidur kurang dari 6 jam selama lima malam. Buktinya: wawancara R01 dan catatan kendala dua minggu.
 
 **Langkah 6 — Need statement.**
 
@@ -184,11 +184,10 @@ Metadata keempat artikel jurnal dicek melalui Crossref (DOI aktif). Volume, nomo
 
 - **Peran AI:** membantu menyusun draf teks konsep, tabel miskonsepsi, contoh penerapan, soal latihan beserta indikator jawaban, serta mencari literatur.
 - **Pengecekan manusia:** kelima referensi dibuka dan klaim yang dikutip dicocokkan dengan isinya; metadata DOI dicek lewat Crossref; angka pada contoh dicocokkan dengan data di C-P01; skenario kasus dipilih dan direvisi tim.
-- **Data yang tidak dibagikan:** kasus ilustrasi ditulis dengan kode anonim (R01–R03); tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
+- **Data yang tidak dibagikan:** responden dan penguji ditulis dengan kode anonim (R01–R03, U01–U02); tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
 - **Batasan:** contoh penerapan hanya memakai satu profil responden, sehingga belum memperlihatkan variasi rumusan masalah pada situasi akademik lain.
 
 ## Peer review, uji pengguna, dan refleksi
-
 - **Reviewer dari tim lain:** **[TODO – reviewer tim lain]** diisi setelah review di Pull Request artefak ini.
 - **Bukti uji:** **[TODO – Tim 11]** uji pengguna dari luar tim.
 - **Temuan dan revisi:** **[TODO – reviewer tim lain]** diisi dari komentar review di Pull Request artefak ini.
