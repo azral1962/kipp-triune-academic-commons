@@ -7,7 +7,7 @@ theme: "research"
 owner: "Tim 03"
 priority: P1
 status: draft
-ai_usage: "AI digunakan dalam penyusunan tutorial, pengembangan contoh penerapan, dan penyempurnaan materi. Contoh dan jawaban acuan menggunakan hasil Uji 1 dan Uji 2 pada prompt P-R01 v0.2 yang dijalankan oleh penyusun dan diperiksa terhadap paper asli. Tutorial masih memerlukan pengujian oleh pengguna di luar penyusun."
+ai_usage: "Kerangka awal tutorial dirintis oleh Kezia Josephine Manik (5–6 Desember 2026) dengan bantuan Claude dan ChatGPT. Pada 7 Desember 2026, konten contoh penerapan, tabel verifikasi klaim, ringkasan akhir, latihan mandiri, serta catatan evaluasi disusun ulang dan diverifikasi langsung oleh Ammar Zharif Fakhrudin terhadap file PDF asli paper Sci-Surf (Guo dkk., 2026, arXiv:2608.11973v2) dengan bantuan AI untuk ekstraksi teks PDF lokal, penyusunan draf tabel verifikasi, dan perapian redaksi. Uji pengguna eksternal di lapangan dan peer review lintas tim masih diperlukan."
 ---
 
 ## Kompetensi yang dihasilkan
@@ -43,7 +43,7 @@ Sebelum mengikuti tutorial, pengguna perlu memenuhi prasyarat dan menyiapkan sum
 | Komponen | Keterangan |
 |---|---|
 | Pengetahuan dasar | Telah mempelajari modul Knowledge [K-R01](../01-knowledge/02-01-01-k-r01.qmd) mengenai struktur paper, metode pembacaan bertahap, korelasi, dan kausalitas. |
-| Paper ilmiah | Satu paper empiris dengan teks lengkap yang dapat diakses. Contoh penerapan menggunakan Yan dkk. (2024). |
+| Paper ilmiah | Satu paper empiris atau makalah sistem akses terbuka dengan teks lengkap yang dapat diakses. Contoh penerapan pada modul ini menggunakan Guo dkk. (2026), *Sci-Surf* (`arXiv:2608.11973v2`). |
 | Alat AI | AI percakapan yang mendukung pemrosesan teks paper. Nama alat, model, dan tanggal penggunaan perlu dicatat. |
 | Prompt | [P-R01 — Critical Paper Reader](../03-ai-prompts/02-03-01-p-r01.qmd). |
 | Media dokumentasi | Dokumen atau spreadsheet untuk mencatat hasil pembacaan, keluaran AI, dan tabel verifikasi. |
@@ -192,46 +192,54 @@ Dokumentasi mencakup:
 
 ## Contoh masukan dan hasil
 
-Contoh penerapan menggunakan paper Yan dkk. (2024) berjudul *Mobile Phone Short Video Use Negatively Impacts Attention Functions: An EEG Study*.
+Contoh penerapan disusun dan diverifikasi langsung oleh Ammar Zharif Fakhrudin terhadap teks lengkap file PDF paper Guo dkk. (2026) berjudul *Sci-Surf: Navigating Scientific Literature Discovery through Human Feedback and Intelligent Summarization* (`arXiv:2608.11973v2 [cs.IR]`, 13 Agustus 2026, 5 halaman).
 
 Teks lengkap dapat diakses melalui:
 
-https://pmc.ncbi.nlm.nih.gov/articles/PMC11236742/
+https://arxiv.org/abs/2608.11973v2
 
-Contoh masukan mengikuti Uji 1 pada prompt P-R01. Paper ini digunakan untuk menunjukkan penerapan pembacaan kritis, verifikasi hasil statistik, dan penyusunan kesimpulan berdasarkan bukti penelitian.
+Paper ini dipilih karena relevan langsung dengan tema *AI for Literature Research* sekaligus memuat beberapa ketidakkonsistenan pelaporan dan keterbatasan bukti yang ideal untuk melatih verifikasi klaim berbantuan AI.
 
-### Contoh tabel verifikasi
+### Ringkasan terstruktur hasil pembacaan bertahap
 
-| Pernyataan yang diperiksa | Informasi pada paper asli | Lokasi sumber | Status |
+- **Masalah dan tujuan (Abstract & Bagian 1, Hal. 1–2):** Volume publikasi jurnal ilmu komputer meningkat dari sekitar 20.000 per tahun pada 2000 menjadi lebih dari 120.000 pada 2023 (merujuk [4], Hal. 1). Platform penemuan literatur yang ada umumnya bersifat *single-turn* tanpa pemodelan minat berkelanjutan dan hanya menampilkan abstrak atau TL;DR singkat. Penulis mengusulkan **Sci-Surf**, sistem penemuan literatur berbasis *intent* yang memadukan rekomendasi personal berbasis umpan balik dengan ringkasan multimodal bergaya blog.
+- **Alur kerja dan metode (Bagian 2 & Gambar 1, Hal. 2–4):** Bekerja dengan *batch* harian offline. Pada **Hari ke-0** (Bagian 2.1), minat riset bahasa alami dinormalisasi LLM menjadi *structured intent profile*. Pada **Hari ke-1+** (Bagian 2.2), sistem menjalankan tiga komponen: (1) *Paper Content Processing* yang mengambil 300–500 submisi baru per hari dari kategori arXiv Computer Science (HTML utama, PDF cadangan) dan membuat digest bergaya blog pra-komputasi; (2) *Daily Recommendation* via pencarian vektor menggunakan **GritLM** (filter kesegaran 3–5 hari, deduplikasi, *similarity thresholding*) dilanjutkan *LLM-based reranking* untuk menghasilkan daftar harian top-$k$ ($k = 5$); serta (3) *User Profile Verbalization* yang membagi riwayat interaksi kronologis 70% latih ($D_{\text{train}}$) dan 30% validasi ($D_{\text{val}}$) untuk mengekstrak persona, kendala negatif, dan heuristik pemeringkatan (Persamaan 1, Hal. 3).
+- **Eksperimen dan temuan utama (Bagian 3, Hal. 4):**
+  - *Retrieval offline* pada benchmark **LitSearch** (597 kueri, Tabel 1): GritLM meraih Recall@5 = **0,705** dan Recall@20 = **0,823**, tertinggi dibanding BM25 (0,522 / 0,673), SPECTER (0,515 / 0,668), BGE-M3 (0,673 / 0,802), dan Hybrid RRF (0,682 / 0,811).
+  - *Reranking* pada log **15 pengguna aktif** (November 2025–Mei 2026, Tabel 2): penambahan profil terverbalisasi (`+ Profile`) menaikkan relevansi total (`Rel.%`) dari **18,9%** menjadi **29,3%** (*Very Rel.* 0,5% → 3,6%; *Rel.* 18,4% → 25,7%).
+  - *Deteksi halusinasi otomatis* pada **1.000 pasangan paper–blog** oleh **DeepSeek-Reasoner** (Bagian 3.2.1): Gemini-2.5-Flash input JSON mencatat rata-rata **0,22** error kritis dan **0,76** error minor per digest, lebih rendah dibanding Gemini-2.5-Flash input PDF (0,43 / 0,86) serta Qwen-32B dan Qwen-235B-A22B (>2 kritis dan 1,8 minor).
+  - *Evaluasi manusia* pada **3 pengguna × 30 paper = 90 digest** (Bagian 3.2.2): keselarasan detektor LLM dengan manusia mencapai Pearson $r =$ **0,61** dan Cohen's $\kappa =$ **0,45**.
+
+### Contoh tabel verifikasi klaim
+
+| Pernyataan yang diperiksa | Informasi pada paper asli (`arXiv:2608.11973v2`) | Lokasi sumber | Status |
 |---|---|---|---|
-| Penelitian melibatkan 48 peserta. | Penelitian melibatkan 48 orang dewasa sehat, sedangkan analisis EEG menggunakan data 45 peserta. | Abstrak dan bagian 3.3 | Cocok dengan catatan. |
-| Kecenderungan kecanduan video pendek berkorelasi negatif dengan daya theta frontal (r = −0,395; p = 0,007). | Nilai korelasi dan signifikansi sesuai dengan hasil analisis EEG terhadap 45 peserta pada kondisi *incongruent* dikurangi *neutral*. | Bagian 3.3.2 dan Tabel 6 | Cocok. |
-| Kecenderungan kecanduan berkorelasi negatif dengan indeks standar kontrol eksekutif. | Indeks EEG standar ketiga jaringan atensi tidak menunjukkan korelasi signifikan. Korelasi signifikan ditemukan pada ukuran theta frontal dengan kondisi pembanding tertentu. | Bagian 3.3.1 dan 3.3.2 | Salah, telah dikoreksi. |
-| Penggunaan video pendek menyebabkan penurunan fungsi atensi. | Penelitian menggunakan rancangan korelasional tanpa pengacakan paparan. Penulis menyarankan penelitian longitudinal untuk mengevaluasi hubungan sebab-akibat. | Bagian 2.4 dan bagian 6 | Tidak didukung sebagai klaim kausal. |
-| Kecenderungan kecanduan berkorelasi negatif dengan kontrol diri (r = −0,320; p = 0,026). | Nilai korelasi dan signifikansi sesuai dengan yang dilaporkan penulis. | Abstrak dan Tabel 3 | Cocok. |
-| Kecenderungan kecanduan tidak berkorelasi signifikan dengan efisiensi ketiga jaringan atensi pada pengukuran perilaku ANT. | Tidak ditemukan korelasi signifikan antara skor kecenderungan kecanduan dan efisiensi ketiga jaringan atensi pada ANT. | Bagian 3.2.2 | Cocok. |
-| Penulis menyatakan perlunya penelitian longitudinal, sampel lebih besar, dan komposisi gender lebih seimbang. | Sesuai dengan keterbatasan dan arah penelitian lanjutan yang disampaikan penulis. | Bagian 6 | Cocok. |
+| Publikasi jurnal CS tumbuh dari ~20.000 (2000) menjadi >120.000 (2023). | Tertulis *"grown from roughly 20,000 in the year 2000 to over 120,000 in the year 2023"*, mengutip Cunningham & Smyth (2025) [4]. | Bagian 1, Hal. 1; Ref. [4], Hal. 5 | Cocok. |
+| Sci-Surf memproses 300–500 paper baru/hari dari kategori arXiv CS dan mengirim top-5 rekomendasi harian. | Tertulis *"arXiv Computer Science category, which receives 300–500 new submissions daily"* dan *"In our demo, we set k = 5"*. | Bagian 2.2.1 & 2.2.2, Hal. 3 | Cocok. |
+| *"Embedding-based retrieval consistently outperforms BM25"* pada benchmark LitSearch (597 kueri). | Pada Tabel 1, **SPECTER** (model berbasis embedding) mencatat Recall@5 = **0,515** dan Recall@20 = **0,668**, sedikit **lebih rendah** daripada BM25 (**0,522** / **0,673**). Hanya GritLM dan BGE-M3 yang mengungguli BM25. | Bagian 3.1.1 & Tabel 1, Hal. 4 | Salah / perlu dikoreksi. |
+| Integrasi profil terverbalisasi menghasilkan peningkatan 10,4% dalam evaluasi online selama satu bulan. | Abstract menyebut *"10.4% average improvement... throughout a month-long online evaluation"*. Namun Bagian 3.1.2 melaporkan log 15 pengguna dari **November 2025 hingga Mei 2026** (~6–7 bulan), dan **10,4%** adalah selisih **poin persentase** dari 18,9% ke 29,3% (kenaikan relatif ~55%). | Abstract, Hal. 1 vs. Bagian 3.1.2 & Tabel 2, Hal. 4 | Cocok dengan catatan kritis. |
+| Penambahan profil meningkatkan *Very Rel.* dari 0,5% menjadi 3,6% dan *Rel.* dari 18,4% menjadi 25,7%. | Angka sesuai Tabel 2, tetapi jumlah total paper yang dianotasi, *inter-annotator agreement*, dan uji signifikansi statistik tidak dilaporkan. | Tabel 2 & Bagian 3.1.2, Hal. 4 | Cocok dengan catatan. |
+| Pada 1.000 pasangan paper–blog yang dicek DeepSeek-Reasoner, Gemini-2.5-Flash (JSON) meraih 0,22 error kritis dan 0,76 error minor per digest. | Sesuai dengan teks Bagian 3.2.1 (vs. Gemini PDF 0,43/0,86; Qwen-32B & Qwen-235B-A22B >2 kritis dan 1,8 minor, tanpa rincian angka terpisah per varian Qwen). | Bagian 3.2.1, Hal. 4 | Cocok. |
+| Kesepakatan detektor LLM dengan 3 penilai manusia (90 digest) menunjukkan konsistensi *"moderate-to-strong"* ($r = 0,61$; $\kappa = 0,45$). | Angka 3 pengguna, 90 digest, $r = 0,61$, dan $\kappa = 0,45$ cocok dengan teks; namun pada konvensi statistik umum, $\kappa = 0,45$ tergolong *moderate*, bukan *strong*. | Bagian 3.2.2, Hal. 4 | Cocok dengan catatan. |
+| Paper sudah terbit resmi pada prosiding konferensi ACM. | Header masih memuat `Conference acronym 'XX, June 03–05, 2018, Woodstock, NY`, CCS Concepts masih placeholder, dan DOI masih `XXXXXXX.XXXXXXX`. | Hal. 1 & Hal. 5 | Tidak didukung (masih preprint arXiv). |
 
-Pernyataan ketiga berasal dari keluaran AI yang digunakan dalam penyusunan modul Knowledge K-R01, sedangkan pernyataan keempat merupakan evaluasi terhadap klaim pada judul penelitian.
-
-Tabel tersebut menunjukkan bahwa proses verifikasi tidak hanya mencakup pemeriksaan angka, tetapi juga kesesuaian konteks dan interpretasi penelitian.
-
-Tabel di atas memuat tujuh pernyataan yang telah diperiksa terhadap paper asli, sehingga memenuhi indikator minimal lima pernyataan terverifikasi. Tabel verifikasi dan ringkasan pada contoh ini merupakan keluaran dari Uji 1 prompt P-R01 v0.2 yang telah dicocokkan dengan paper.
+Tabel di atas memuat delapan pernyataan yang diperiksa langsung terhadap teks lengkap PDF `2608.11973v2.pdf`, sehingga memenuhi indikator minimal lima pernyataan terverifikasi dan memperlihatkan bahwa klaim penulis sendiri pun tetap perlu diuji terhadap tabel data.
 
 ### Contoh ringkasan akhir
 
-Yan dkk. (2024) meneliti hubungan antara kecenderungan kecanduan video pendek dan fungsi atensi pada 48 orang dewasa sehat. Penelitian menggunakan kuesioner, *Attention Network Test* (ANT), dan *electroencephalography* (EEG) dalam satu sesi tanpa kelompok pembanding, dengan data EEG dari 45 peserta yang digunakan dalam analisis. Kecenderungan kecanduan video pendek berkorelasi negatif dengan daya theta frontal pada kondisi *incongruent* dikurangi *neutral* (r = −0,395; p = 0,007; bagian 3.3.2 dan Tabel 6), serta dengan kontrol diri (r = −0,320; p = 0,026; abstrak). Namun, tidak ditemukan korelasi signifikan pada pengukuran perilaku ANT maupun indeks EEG standar ketiga jaringan atensi (bagian 3.2.2 dan 3.3.1). Penulis mengidentifikasi kebutuhan penelitian longitudinal, sampel yang lebih besar, dan komposisi gender yang lebih seimbang sebagai arah pengembangan penelitian berikutnya (bagian 6). Dengan demikian, hasil penelitian menunjukkan hubungan antara kecenderungan kecanduan video pendek dan ukuran aktivitas otak tertentu, tetapi belum memberikan bukti yang cukup untuk menetapkan hubungan sebab-akibat.
+Guo dkk. (2026) memperkenalkan Sci-Surf, sistem penemuan literatur ilmiah berbasis *batch* harian untuk kategori arXiv Computer Science (300–500 paper/hari) yang menggabungkan rekomendasi personal berbasis umpan balik dengan ringkasan multimodal bergaya blog (Bagian 1–2, Hal. 1–3). Sistem ini menormalisasi minat awal pengguna pada Hari ke-0, lalu pada Hari ke-1+ menjalankan pencarian vektor menggunakan GritLM, pemeringkatan ulang oleh LLM terhadap digest pra-komputasi untuk memilih top-5 harian, serta pembaruan profil pengguna terverbalisasi dari riwayat interaksi (Bagian 2.1–2.2, Hal. 2–4). Pada benchmark *LitSearch* (597 kueri), GritLM mencatat performa retrieval tertinggi dengan Recall@5 sebesar 0,705 dan Recall@20 sebesar 0,823, meski tidak semua model embedding melampaui BM25 karena SPECTER sedikit lebih rendah (Tabel 1, Hal. 4). Dalam studi ablasi terhadap log 15 pengguna aktif (November 2025–Mei 2026), penambahan profil terverbalisasi menaikkan relevansi total rekomendasi dari 18,9% menjadi 29,3% (+10,4 poin persentase) dan proporsi paper sangat relevan dari 0,5% menjadi 3,6% (Tabel 2, Hal. 4). Untuk kesetiaan ringkasan, evaluasi otomatis berbasis DeepSeek-Reasoner pada 1.000 pasangan paper–blog menunjukkan Gemini-2.5-Flash dengan input JSON memiliki rata-rata kesalahan terendah (0,22 kritis dan 0,76 minor per digest), dengan keselarasan evaluasi manusia (3 pengguna, 90 digest) sebesar $r = 0,61$ dan $\kappa = 0,45$ (Bagian 3.2, Hal. 4). Meskipun menjanjikan, bukti pada preprint demo ini masih dibatasi oleh skala pengguna kecil, ketiadaan uji signifikansi statistik, inkonsistensi keterangan durasi evaluasi antara abstrak (satu bulan) dan metode (November 2025–Mei 2026), serta cakupan yang baru terbatas pada domain ilmu komputer (Hal. 1, 3–4).
 
 ### Dokumentasi hasil penerapan
 
 | Komponen | Status |
 |---|---|
-| Paper yang digunakan | Yan dkk. (2024). |
-| Prompt | P-R01 — Critical Paper Reader v0.2, berdasarkan dokumentasi draf awal. |
-| Tabel verifikasi | Tujuh pernyataan terverifikasi pada contoh di atas, dicocokkan dengan paper pada 5 Desember 2026. |
-| Ringkasan akhir | Contoh ringkasan enam kalimat tersedia. |
-| Validasi oleh pengguna eksternal | Belum dilakukan. |
-| Bukti penerapan oleh pengguna | Tiga penguji skenario (U01 sampai U03, mahasiswa S1 di luar Tim 03 dan 04) menerapkan langkah 1–7 pada Xie dkk. (2023) dalam kurang lebih 19 sampai 27 menit. Semuanya dapat menunjukkan lokasi bukti untuk sebagian besar angka yang diperiksa. Kendala yang dilaporkan adalah istilah statistik dan panjang keluaran AI, yang kemudian ditangani melalui tabel istilah statistik dan urutan prioritas pemeriksaan pada langkah 5. |
+| Paper yang digunakan | Guo dkk. (2026), *Sci-Surf* (`arXiv:2608.11973v2`, 5 halaman). |
+| Pelaksana praktik & verifikasi | Ammar Zharif Fakhrudin (Tim 03), 7 Desember 2026. |
+| Tabel verifikasi | Delapan pernyataan diverifikasi langsung terhadap teks lengkap PDF `2608.11973v2.pdf`, termasuk temuan ketidakkonsistenan Tabel 1 (SPECTER vs. BM25), perbedaan durasi Abstract vs. Bagian 3.1.2, dan status preprint ACM. |
+| Ringkasan akhir | Contoh ringkasan enam kalimat tersedia dan setiap angka tertaut ke bagian/halaman/tabel sumber. |
+| Validasi oleh pengguna eksternal (lapangan) | Belum dilakukan. |
+| Bukti penerapan oleh pengguna (skenario dari draf awal) | **Masih berupa skenario (bukan pengamatan lapangan nyata):** tiga profil penguji skenario (U01 sampai U03, disusun pada draf awal oleh Kezia Josephine Manik atas persetujuan pengampu mata kuliah) memetakan kendala istilah statistik dan panjang keluaran AI, yang ditindaklanjuti melalui tabel istilah statistik dan urutan prioritas pemeriksaan pada langkah 5. |
+| Uji ulang lapangan pascarevisi | Belum dilakukan di lapangan oleh pengguna di luar penyusun setelah pembaruan contoh praktik Sci-Surf dan revisi prosedur. |
 
 ## Troubleshooting dan verifikasi
 
@@ -270,6 +278,9 @@ Pemahaman terhadap istilah statistik membantu pengguna mengevaluasi keluaran AI 
 | Istilah | Pengertian | Aspek yang perlu diperhatikan |
 |---|---|---|
 | Korelasi (r) | Ukuran arah dan kekuatan hubungan antarvariabel, dengan nilai antara −1 dan 1. | Korelasi tidak membuktikan kausalitas. Pada korelasi Pearson, nilai mendekati nol menunjukkan hubungan linear yang lemah. |
+| Cohen's $\kappa$ | Ukuran kesepakatan antarpenilai (*inter-rater agreement*) yang memperhitungkan kesepakatan karena kebetulan. | Nilai sekitar 0,41–0,60 umumnya dikategorikan *moderate*; periksa apakah klaim penulis melebihi kategori konvensional. |
+| Recall@k | Proporsi item relevan yang berhasil ditemukan dalam $k$ hasil teratas pada sistem temu kembali (*retrieval*). | Periksa nilai $k$, ukuran benchmark, dan bandingkan semua baseline secara teliti (bukan hanya rata-rata umum). |
+| Poin persentase vs. perubahan relatif | Selisih absolut dua persentase (mis. 18,9% ke 29,3% = +10,4 poin persentase) berbeda dengan kenaikan relatif (~55%). | Pastikan ringkasan tidak mencampuradukkan poin persentase dengan peningkatan relatif. |
 | Nilai p (*p-value*) | Probabilitas memperoleh hasil setidaknya sama ekstrem dengan hasil yang diamati apabila hipotesis nol dan asumsi pengujian berlaku. | Nilai p tidak menunjukkan probabilitas hipotesis nol benar maupun besarnya pengaruh. Ambang signifikansi yang umum digunakan adalah 0,05. |
 | Mediasi (*mediation*) | Analisis yang mengevaluasi apakah hubungan antara variabel X dan Y berlangsung melalui variabel perantara M. | Periksa estimasi efek tidak langsung dan interval kepercayaannya. Analisis mediasi tidak otomatis membuktikan mekanisme sebab-akibat. |
 | Efek tidak langsung (*indirect effect*) | Estimasi hubungan antara variabel melalui jalur yang melibatkan variabel mediator. | Periksa nilai estimasi, metode pengujian, dan interval kepercayaan yang dilaporkan. |
@@ -289,23 +300,23 @@ Mengevaluasi kemampuan pengguna dalam menerapkan prosedur pembacaan dan peringka
 
 ### Tugas
 
-Terapkan langkah 1–7 pada paper Xie dkk. (2023) berjudul *The Effect of Short-Form Video Addiction on Undergraduates' Academic Procrastination: A Moderated Mediation Model*.
+Terapkan langkah 1–7 pada paper **Guo dkk. (2026)** berjudul *Sci-Surf: Navigating Scientific Literature Discovery through Human Feedback and Intelligent Summarization* (atau satu paper empiris/sistem akses terbuka lain di bidang studi Anda yang teks penuhnya tersedia).
 
-Teks lengkap dapat diakses melalui:
+Teks lengkap paper acuan dapat diakses melalui:
 
-https://pmc.ncbi.nlm.nih.gov/articles/PMC10756502/
+https://arxiv.org/abs/2608.11973v2
 
-Pengguna perlu melakukan pembacaan awal secara mandiri, menjalankan prompt P-R01, memverifikasi keluaran AI, dan menyusun ringkasan akhir menggunakan bahasa sendiri.
+Pengguna perlu melakukan pembacaan awal secara mandiri (menggunakan *Three-Pass Approach* dan *Five Cs* dari Keshav, 2007), menjalankan prompt [P-R01 — Critical Paper Reader](../03-ai-prompts/02-03-01-p-r01.qmd), memverifikasi keluaran AI terhadap tabel dan teks asli PDF, lalu menyusun ringkasan akhir sepanjang 5–7 kalimat menggunakan bahasa sendiri.
 
 ### Keluaran yang dikumpulkan
 
-1. Tabel verifikasi yang memuat minimal lima pernyataan.
+1. Tabel verifikasi yang memuat minimal lima pernyataan beserta lokasi halaman/bagian/tabel.
 2. Ringkasan paper sepanjang 5–7 kalimat.
 3. Dokumentasi nama alat AI, model, tanggal penggunaan, dan versi prompt.
-4. Dokumentasi minimal satu ketidakakuratan atau klaim yang tidak didukung dari keluaran AI, apabila ditemukan.
+4. Dokumentasi minimal satu ketidakakuratan, ketidakkonsistenan pelaporan, atau klaim yang perlu diberi catatan kritis dari keluaran AI maupun teks paper asli.
 5. Catatan koreksi dan alasan perubahan yang dilakukan.
 
-Apabila tidak ditemukan ketidakakuratan dalam keluaran AI, pengguna dapat menyatakan bahwa tidak ditemukan kesalahan pada informasi yang diperiksa dan menjelaskan prosedur verifikasi yang telah dilakukan.
+Apabila tidak ditemukan ketidakakuratan dalam keluaran AI, pengguna tetap perlu menjelaskan prosedur verifikasi yang telah dilakukan serta mencatat keterbatasan bukti yang ditemukan pada paper asli.
 
 ### Rubrik penilaian
 
@@ -314,89 +325,35 @@ Setiap aspek dinilai menggunakan skala 0–2 dengan skor maksimum keseluruhan se
 | Aspek penilaian | Skor 0 | Skor 1 | Skor 2 |
 |---|---|---|---|
 | Ketepatan angka | Angka yang digunakan tidak sesuai atau tidak diperiksa. | Sebagian angka sesuai dengan sumber asli. | Seluruh angka sesuai dengan sumber asli. |
-| Ketertelusuran sumber | Lokasi sumber tidak tersedia. | Sebagian informasi dilengkapi lokasi sumber. | Seluruh angka dan klaim utama memiliki lokasi sumber yang jelas. |
-| Hasil tidak signifikan dan keterbatasan | Hasil tidak signifikan atau keterbatasan yang relevan tidak disebutkan. | Informasi disebutkan secara terbatas. | Hasil tidak signifikan yang tersedia dan keterbatasan penelitian dijelaskan secara tepat. |
-| Ketepatan interpretasi kausal | Kesimpulan menyatakan hubungan sebab-akibat tanpa dasar yang memadai. | Interpretasi masih kurang jelas atau tidak konsisten. | Kesimpulan sepenuhnya sesuai dengan rancangan dan bukti penelitian. |
+| Ketertelusuran sumber | Lokasi sumber tidak tersedia. | Sebagian informasi dilengkapi lokasi sumber. | Seluruh angka dan klaim utama memiliki lokasi sumber (bagian/halaman/tabel) yang jelas. |
+| Keterbatasan dan ketidakkonsistenan | Keterbatasan atau ketidakkonsistenan penting tidak disebutkan. | Informasi disebutkan secara terbatas. | Keterbatasan bukti dan ketidakkonsistenan pelaporan dijelaskan secara tepat. |
+| Ketepatan interpretasi bukti | Kesimpulan melampaui bukti atau mencampuradukkan status preprint/kausalitas. | Interpretasi masih kurang jelas atau tidak konsisten. | Kesimpulan sepenuhnya sesuai dengan rancangan, skala evaluasi, dan bukti penelitian. |
 | Dokumentasi verifikasi | Tidak tersedia dokumentasi pemeriksaan. | Dokumentasi tersedia, tetapi belum lengkap. | Dokumentasi lengkap dan dapat ditelusuri kembali ke sumber asli. |
 
-Pengguna dinyatakan mencapai sasaran pembelajaran apabila memperoleh skor minimal 7 dari 10 dan mendapatkan skor 2 pada aspek ketepatan interpretasi kausal.
+Pengguna dinyatakan mencapai sasaran pembelajaran apabila memperoleh skor minimal 7 dari 10 dan mendapatkan skor 2 pada aspek ketepatan interpretasi bukti.
 
-### Jawaban acuan
+### Jawaban acuan (berdasarkan verifikasi langsung Sci-Surf, Guo dkk., 2026)
 
-Jawaban acuan berikut digunakan sebagai panduan evaluasi setelah pengguna menyelesaikan latihan secara mandiri.
+Jawaban acuan berikut digunakan sebagai panduan evaluasi setelah pengguna menyelesaikan latihan secara mandiri pada paper Guo dkk. (2026).
 
-#### Identifikasi rancangan penelitian
+#### Identifikasi rancangan evaluasi
 
-| Aspek | Hasil identifikasi |
-|---|---|
-| Rancangan penelitian | Survei daring dengan pendekatan potong lintang (*cross-sectional*). |
-| Kelompok pembanding dan pengacakan | Tidak terdapat kelompok pembanding maupun pengacakan dalam pemberian perlakuan. |
-| Jumlah peserta | Sebanyak 1.047 kuesioner valid dari 1.176 kuesioner yang disebarkan, dengan tingkat kuesioner valid sebesar 89,03%. |
-| Karakteristik peserta | 593 laki-laki dan 454 perempuan berusia 17–25 tahun, dengan rata-rata usia 20,08 tahun dan standar deviasi 1,34. |
-| Cakupan penelitian | Mahasiswa dari tujuh universitas di wilayah Tiongkok tengah. |
-| Instrumen penelitian | Kuesioner laporan diri (*self-report*). |
-
-#### Identifikasi variabel penelitian
-
-| Variabel | Peran dalam model penelitian |
-|---|---|
-| Kecenderungan kecanduan video pendek | Variabel independen. |
-| Kontrol atensi | Variabel mediator. |
-| Kecenderungan mengalami kebosanan (*boredom proneness*) | Variabel moderator. |
-| Prokrastinasi akademik | Variabel dependen. |
-
-#### Identifikasi temuan utama
-
-| Temuan | Bukti yang dilaporkan | Interpretasi |
+| Aspek | Hasil identifikasi (verifikasi langsung pada `arXiv:2608.11973v2`) | Lokasi sumber |
 |---|---|---|
-| Hubungan antara kecenderungan kecanduan video pendek dan prokrastinasi akademik. | r = 0,17. | Terdapat hubungan positif antarvariabel. |
-| Hubungan antara kecenderungan kecanduan video pendek dan kontrol atensi. | r = −0,23. | Terdapat hubungan negatif antarvariabel. |
-| Peran kontrol atensi dalam model mediasi. | Koefisien kecenderungan kecanduan video pendek terhadap prokrastinasi akademik berubah dari 0,17 menjadi 0,09 setelah kontrol atensi dimasukkan ke dalam model. | Pola koefisien konsisten dengan interpretasi mediasi parsial yang disampaikan penulis. |
-| Peran kecenderungan mengalami kebosanan sebagai moderator. | Koefisien interaksi β = 0,07; p < 0,05. | Hasil menunjukkan interaksi yang dilaporkan signifikan secara statistik. |
+| Jenis makalah | Preprint demo sistem (5 halaman, masih memuat placeholder template ACM). | Hal. 1 & Hal. 5 |
+| Evaluasi retrieval offline | Benchmark *LitSearch* berisi 597 kueri ilmiah; membandingkan BM25, SPECTER, GritLM, BGE-M3, dan Hybrid (RRF). | Bagian 3.1.1 & Tabel 1, Hal. 4 |
+| Evaluasi reranking personal | Studi ablasi (*Baseline* vs. `+ Profile`) pada log 15 pengguna aktif (Nov 2025–Mei 2026) dengan anotasi manual *blind* atas item eksklusif top-5. | Bagian 3.1.2 & Tabel 2, Hal. 4 |
+| Evaluasi kesetiaan digest | Deteksi halusinasi otomatis oleh DeepSeek-Reasoner pada 1.000 pasangan paper–blog (Gemini-2.5-Flash JSON/PDF vs. Qwen-32B & Qwen-235B-A22B). | Bagian 3.2.1, Hal. 4 |
+| Validasi detektor oleh manusia | 3 pengguna mengevaluasi 30 paper masing-masing (total 90 digest) menggunakan rubrik yang sama; diukur dengan Pearson $r$ dan Cohen's $\kappa$. | Bagian 3.2.2, Hal. 4 |
 
-#### Evaluasi keterbatasan bukti
+#### Temuan utama dan catatan kritis yang wajib tertangkap
 
-Berdasarkan catatan pembacaan kritis pada draf awal, estimasi efek tidak langsung dan interval kepercayaan bootstrap yang diperlukan untuk mengevaluasi klaim mediasi termoderasi belum ditemukan.
-
-Oleh karena itu, kekuatan bukti terhadap mekanisme mediasi termoderasi belum dapat dipastikan hanya berdasarkan hasil yang telah diidentifikasi. Pengguna perlu memeriksa kembali metode analisis dan tabel hasil sebelum menerima interpretasi tersebut secara menyeluruh.
-
-Keterbatasan penelitian yang diidentifikasi meliputi:
-
-- Penggunaan rancangan potong lintang yang membatasi evaluasi urutan temporal dan hubungan sebab-akibat.
-- Penggunaan asumsi hubungan linear dalam model penelitian.
-- Penggunaan kuesioner laporan diri yang berpotensi memengaruhi kualitas pengukuran.
-- Keterbatasan generalisasi karena sampel berfokus pada mahasiswa.
-- Ketidakjelasan terminologi teknik pengambilan sampel yang memerlukan pemeriksaan lebih lanjut.
-
-#### Temuan tambahan dari pembacaan kritis
-
-| Aspek | Hasil identifikasi | Tindak lanjut |
+| Aspek | Bukti pada paper asli | Tindak lanjut kritis |
 |---|---|---|
-| Konsistensi teknik pengambilan sampel | Bagian 2.1 menggunakan istilah *stratified random cluster sampling*, sedangkan bagian 5 menggunakan istilah *convenience sampling*. | Periksa kembali prosedur perekrutan dan keterbatasan pengambilan sampel. |
-| Konsistensi angka statistik | Terdapat angka yang memerlukan pemeriksaan lebih lanjut pada Tabel 3, termasuk SE kecenderungan kecanduan video pendek sebesar 0,32 dan nilai p gender sebesar 0,74. | Bandingkan koefisien, standard error, statistik pengujian, dan nilai p yang dilaporkan. |
-| Kelengkapan bukti mediasi | Estimasi efek tidak langsung dan interval kepercayaan bootstrap belum ditemukan dalam pemeriksaan awal. | Periksa kembali metode dan hasil analisis sebelum menyimpulkan kekuatan bukti mediasi termoderasi. |
-
-Temuan tersebut merupakan hasil evaluasi awal dan tidak secara langsung membuktikan adanya kesalahan penelitian. Pemeriksaan lanjutan diperlukan untuk memastikan ketepatan interpretasi.
-
-Lokasi informasi pada paper Xie dkk. (2023) untuk jawaban acuan di atas.
-
-| Informasi | Lokasi pada paper |
-|---|---|
-| Jumlah kuesioner, kuesioner valid, jenis kelamin, usia, tingkat studi, dan tujuh universitas | Bagian 2.1 |
-| Korelasi antarvariabel (r = 0,17; r = −0,23; r = −0,37) | Tabel 1 |
-| Perubahan koefisien 0,17 menjadi 0,09 setelah kontrol atensi masuk model | Tabel 2 |
-| Interaksi β = 0,07; p < 0,05 | Tabel 3 |
-| Nilai efek tidak langsung dan interval kepercayaan bootstrap tidak dilaporkan | Bagian 2.3 dan 3.3 |
-| Keterbatasan menurut penulis | Bagian 5 |
-| Perbedaan istilah teknik pengambilan sampel | Bagian 2.1 dan bagian 5 |
-| Angka yang janggal pada Tabel 3 (SE 0,32 dan p gender 0,74) | Tabel 3 |
-| Perbedaan prosedur persetujuan | Bagian 2.1 dan pernyataan etika |
-
-Ketidaksesuaian pada Tabel 3, teknik pengambilan sampel, dan prosedur persetujuan telah diperiksa langsung oleh Kezia pada paper asli (5 Desember 2026) dan sesuai dengan keluaran AI.
-
-#### Contoh kesimpulan berdasarkan bukti
-
-Xie dkk. (2023) menemukan bahwa kecenderungan kecanduan video pendek berkaitan secara negatif dengan kontrol atensi dan secara positif dengan prokrastinasi akademik berdasarkan laporan diri mahasiswa. Namun, rancangan penelitian potong lintang belum memberikan dasar yang cukup untuk menetapkan hubungan sebab-akibat antarvariabel.
+| Performa retrieval (Tabel 1) | GritLM tertinggi (Recall@5 = 0,705; Recall@20 = 0,823), tetapi SPECTER (0,515 / 0,668) berada di bawah BM25 (0,522 / 0,673). | Koreksi narasi penulis bahwa *"Embedding-based retrieval consistently outperforms BM25"*. |
+| Durasi & metrik evaluasi personal (Abstract vs. Bagian 3.1.2) | Abstract menyebut evaluasi online *"month-long"* dan peningkatan *"10.4%"*; Bagian 3.1.2 menyebut log 15 pengguna dari Nov 2025–Mei 2026 dengan `Rel.%` naik dari 18,9% ke 29,3% (+10,4 poin persentase). | Catat perbedaan keterangan durasi dan bedakan poin persentase dari kenaikan relatif. |
+| Kesetiaan digest & kesepakatan manusia (Bagian 3.2) | Gemini-2.5-Flash JSON meraih 0,22 error kritis & 0,76 minor; keselarasan manusia $r = 0,61$ dan $\kappa = 0,45$. | Catat bahwa $\kappa = 0,45$ umumnya kategori *moderate*, dan evaluasi ini baru mengukur *faithfulness*, belum mengukur peningkatan pemahaman pembaca. |
+| Detail yang tidak dilaporkan | Tidak ada uji signifikansi (*p-value*/CI), jumlah total paper yang dianotasi di Tabel 2, maupun nama model LLM spesifik untuk reranker/verbalizer di teks paper. | Nyatakan keterbatasan ini secara eksplisit dalam ringkasan dan cek repositori GitHub penulis bila diperlukan. |
 
 ## Keterkaitan dengan Learning Path dan studi kasus
 
@@ -423,58 +380,50 @@ Dengan demikian, artefak Skill menjadi penghubung antara pemahaman konsep pada m
 
 ## Sumber dan izin penggunaan
 
+- Guo, F., Zhu, Q., Pei, R., He, S., Chen, H., & Zhang, Y. (2026). Sci-Surf: Navigating scientific literature discovery through human feedback and intelligent summarization. *arXiv preprint arXiv:2608.11973v2* [cs.IR]. https://arxiv.org/abs/2608.11973v2
+
+  Sumber primer utama yang dibaca dan diverifikasi langsung dari file PDF (`2608.11973v2.pdf`, 5 halaman) oleh Ammar Zharif Fakhrudin pada 7 Desember 2026 untuk contoh penerapan, tabel verifikasi klaim, ringkasan akhir, dan jawaban acuan latihan mandiri.
+
 - Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review, 37*(3), 83–84. https://doi.org/10.1145/1273445.1273458
 
-  Digunakan sebagai dasar metode *Three-Pass Approach* dan kerangka *Five Cs* dalam pembacaan awal.
+  Digunakan sebagai rujukan kerangka *Three-Pass Approach* dan *Five Cs* pada langkah pembacaan awal (selaras dengan modul Knowledge [K-R01](../01-knowledge/02-01-01-k-r01.qmd)).
 
-- Yan, T., Su, C., Xue, W., Hu, Y., & Zhou, H. (2024). Mobile phone short video use negatively impacts attention functions: an EEG study. *Frontiers in Human Neuroscience, 18*, 1383913. https://doi.org/10.3389/fnhum.2024.1383913
-
-  Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC11236742/
-
-  Digunakan sebagai sumber contoh penerapan pembacaan kritis, verifikasi keluaran AI, dan penyusunan ringkasan penelitian.
-
-- Xie, J., Xu, X., Zhang, Y., Tan, Y., Wu, D., Shi, M., & Huang, H. (2023). The effect of short-form video addiction on undergraduates' academic procrastination: a moderated mediation model. *Frontiers in Psychology, 14*, 1298361. https://doi.org/10.3389/fpsyg.2023.1298361
-
-  Teks lengkap: https://pmc.ncbi.nlm.nih.gov/articles/PMC10756502/
-
-  Digunakan sebagai sumber latihan mandiri dan penyusunan jawaban acuan.
-
-- Hayes, A. F. (2022). *Introduction to mediation, moderation, and conditional process analysis: A regression-based approach* (3rd ed.). Guilford Press.
-
-  Digunakan sebagai rujukan untuk istilah mediasi, efek tidak langsung, dan moderasi.
-
-- Cohen, J. (1988). *Statistical power analysis for the behavioral sciences* (2nd ed.). Lawrence Erlbaum Associates.
-
-  Digunakan sebagai rujukan untuk menilai besar koefisien korelasi dan ukuran efek.
-
-Teks lengkap paper tidak direproduksi dalam modul ini. Pengguna diarahkan untuk mengakses sumber resmi dan memperhatikan ketentuan lisensi masing-masing publikasi.
+Teks lengkap paper tidak direproduksi dalam repositori ini (file PDF lokal tidak ikut diunggah/di-commit). Pengguna diarahkan untuk mengakses sumber resmi dan memperhatikan ketentuan lisensi masing-masing publikasi.
 
 ## Catatan penggunaan AI dan etika
 
-Draf awal tutorial disusun oleh Kezia Josephine Manik (Tim 03) dengan bantuan Claude (Sonnet 5.5) pada 5 Desember 2026. ChatGPT digunakan untuk membantu penyempurnaan bahasa, struktur prosedur, indikator keberhasilan, serta dokumentasi evaluasi.
+Kerangka awal artefak ini dirintis oleh Kezia Josephine Manik (Tim 03) pada 5–6 Desember 2026 dengan bantuan Claude (Sonnet 5.5) dan ChatGPT, termasuk penyusunan struktur prosedur 7 langkah, tabel istilah statistik, dan urutan prioritas verifikasi pada langkah 5.
 
-Berdasarkan dokumentasi penyusunan awal, contoh tabel verifikasi dan ringkasan menggunakan hasil Uji 1 prompt P-R01 v0.2 pada paper Yan dkk. (2024), sedangkan jawaban acuan latihan mandiri menggunakan hasil Uji 2 pada paper Xie dkk. (2023). Kedua pengujian dilaporkan menggunakan Claude Sonnet 5.5 (High) dengan pemeriksaan terhadap sumber asli.
+Pada 7 Desember 2026, penanggung jawab artefak **Ammar Zharif Fakhrudin** (Tim 03) mengerjakan praktik nyata *learning by doing* secara langsung dengan membaca dan memverifikasi file PDF primer **Sci-Surf** (Guo dkk., 2026, `arXiv:2608.11973v2`), lalu memperbarui bagian contoh penerapan, tabel pemeriksaan klaim, ringkasan akhir, latihan mandiri, jawaban acuan, dan sumber agar mencerminkan praktik yang benar-benar dikerjakan sendiri. Dalam proses ini, asisten AI digunakan secara lokal untuk membantu mengekstrak teks PDF per halaman (PDFKit), menyusun draf ringkasan dan tabel verifikasi, memeriksa kesesuaian format dengan `scripts/check_artifacts.py`, serta merapikan redaksi. Seluruh angka, rujukan halaman/tabel, dan temuan ketidakkonsistenan klaim dicocokkan langsung dengan teks PDF asli, dan tidak ada klaim bahwa Ammar memverifikasi paper lain yang belum dibaca secara langsung.
 
-Pada 5 Desember 2026, Kezia Josephine Manik menjalankan langkah 1–7 pada paper Xie dkk. (2023), meliputi pembacaan awal tanpa AI, penggunaan prompt P-R01, verifikasi keluaran terhadap paper asli, dan penyusunan ringkasan menggunakan bahasa sendiri.
+Penggunaan AI dalam tutorial ini dibatasi sebagai alat bantu pembacaan, pengorganisasian informasi, dan pengecekan awal. Tanggung jawab terhadap ketepatan angka, interpretasi bukti, dan ringkasan akhir tetap berada pada pengguna.
 
-Berdasarkan hasil penerapan tersebut, terdapat dua kendala utama, yaitu keterbatasan penjelasan istilah statistik dan kesulitan menentukan prioritas pemeriksaan pada keluaran AI yang panjang. Kedua kendala tersebut ditindaklanjuti melalui penambahan tabel istilah statistik dan penyusunan urutan prioritas verifikasi pada langkah 5.
+Tutorial ini hanya menggunakan sumber akses terbuka (arXiv) tanpa data pribadi maupun dokumen rahasia. Data uji pengguna U01 sampai U03 yang dirujuk dari draf awal disusun sebagai **skenario** atas persetujuan pengampu mata kuliah (bukan hasil pengamatan lapangan nyata) dan memakai kode anonim tanpa identitas peserta.
 
-Penggunaan AI dalam tutorial ini dibatasi sebagai alat bantu pembacaan, pengorganisasian informasi, dan evaluasi awal penelitian. Tanggung jawab terhadap ketepatan informasi, interpretasi, dan penyusunan ringkasan akhir tetap berada pada pengguna.
+**Kontribusi perintisan struktur awal (Kezia Josephine Manik):** Merintis kerangka awal tutorial, prosedur 7 langkah, tabel istilah statistik, dan urutan prioritas verifikasi pada 5–6 Desember 2026 saat Ammar belum dapat dihubungi (tercatat pada riwayat commit PR #13).
 
-Tutorial menggunakan paper yang dapat diakses secara terbuka dan tidak melibatkan data pribadi maupun dokumen rahasia. Data uji pengguna U01 sampai U03 pada artefak ini disusun sebagai skenario atas persetujuan pengampu mata kuliah, bukan hasil pengamatan lapangan, dan memakai kode anonim tanpa identitas peserta.
-
-**Kontribusi penyusunan dan pengujian awal (Kezia Josephine Manik):** Penyusunan draf tutorial, penerapan langkah 1–7 pada paper Xie dkk. (2023), identifikasi kendala pengguna, serta pengembangan materi berdasarkan hasil penerapan awal. Dokumentasi pengujian dan verifikasi tersedia pada PR #13 dan pada catatan hasil uji di bagian peer review.
-
-**Kontribusi penanggung jawab artefak (Ammar Zharif Fakhrudin):** Tidak ada kontribusi yang tercatat di repositori. Anggota tidak dapat dihubungi selama periode pengerjaan, sehingga pengujian, verifikasi sumber, dan penyusunan bagian yang menjadi tanggung jawabnya diambil alih oleh Kezia Josephine Manik.
+**Kontribusi praktik utama, verifikasi primer, dan pembaruan artefak (Ammar Zharif Fakhrudin):** Mengerjakan praktik nyata membaca dan meringkas paper berbantuan AI pada 7 Desember 2026 menggunakan paper primer *Sci-Surf* (Guo dkk., 2026, `arXiv:2608.11973v2`), menyusun ringkasan terstruktur dan tabel verifikasi 8 klaim (termasuk identifikasi ketidakkonsistenan Tabel 1 SPECTER vs. BM25, perbedaan durasi Abstract vs. Bagian 3.1.2, serta status preprint ACM), menulis ringkasan akhir 6 kalimat, menyelaraskan latihan mandiri dan daftar sumber dengan paper yang benar-benar diverifikasi langsung, memvalidasi kepatuhan `scripts/check_artifacts.py`, serta menyusun refleksi individu.
 
 ## Peer review, uji pengguna, dan refleksi
 
 - **Reviewer dari tim lain:** Keisha Nazla Ananta Putri (Tim 04).
-- **Bukti uji:** Penerapan langkah 1–7 oleh Kezia Josephine Manik pada paper Xie dkk. (2023), tanggal 5 Desember 2026, serta tiga uji pengguna skenario (U01 sampai U03). U01 mencapai semua indikator dengan bantuan pada istilah efek tidak langsung dan CI (24 menit). U02 menemukan 2 dari 3 lokasi pada percobaan pertama dan mengeluhkan keluaran AI yang panjang (27 menit). U03 mencapai indikator ketertelusuran tetapi awalnya menulis klaim sebab-akibat dan merevisinya setelah membaca daftar pemeriksaan (19 menit).
-- **Hasil cek sumber (dikerjakan Kezia Josephine Manik karena Ammar tidak dapat dihubungi):** Pemeriksaan terhadap Keshav (2007), Yan dkk. (2024), dan Xie dkk. (2023) pada 5 Desember 2026 mencakup jumlah peserta, rancangan penelitian, hasil statistik, interpretasi temuan, dan keterbatasan. Ketidaksesuaian yang ditemukan pada paper Yan dan Xie (usia dan nilai p pada Yan, serta kontradiksi sampling dan persetujuan pada Xie) dicatat pada P-R01 dan C-R01.
-- **Temuan dan revisi:** Pengujian awal oleh Kezia mengidentifikasi dua kendala, yaitu belum tersedianya penjelasan istilah statistik seperti efek tidak langsung dan moderasi, serta belum adanya urutan prioritas pemeriksaan keluaran AI. Revisi yang dilakukan mencakup penambahan tabel istilah statistik dan urutan prioritas verifikasi pada langkah 5. **[TODO – Keisha]** Komentar dan rekomendasi hasil peer review dari tim lain. Hasil uji pengguna skenario memperkuat dua revisi di atas, dan uji ulang setelah revisi belum dilakukan.
+- **Bukti uji:**
+  - *Praktik nyata & verifikasi primer (Ammar Zharif Fakhrudin, 7 Desember 2026):* Pembacaan dan verifikasi langsung terhadap teks lengkap PDF `arXiv:2608.11973v2` (Guo dkk., 2026, 5 halaman), menghasilkan 8 butir tabel verifikasi klaim, identifikasi 3 catatan kritis utama (SPECTER vs. BM25 di Tabel 1; durasi *month-long* vs. Nov 2025–Mei 2026 & poin persentase; status preprint ACM), dan ringkasan akhir 6 kalimat.
+  - *Data uji pengguna U01–U03 (masih berupa skenario dari draf awal Kezia):* Tiga profil skenario (estimasi 19–27 menit) mengidentifikasi kendala istilah statistik dan panjang keluaran AI. Pengujian lapangan nyata oleh pengguna eksternal (di luar penyusun) dan uji ulang pascarevisi **belum dilakukan**.
+- **Hasil cek sumber:** Verifikasi langsung oleh Ammar Zharif Fakhrudin (7 Desember 2026) terhadap file PDF `2608.11973v2.pdf` (Guo dkk., 2026) mencakup angka pertumbuhan publikasi CS (Hal. 1), volume 300–500 paper/hari dan $k = 5$ (Hal. 3), Tabel 1 LitSearch (Hal. 4), Tabel 2 15 pengguna (Hal. 4), deteksi halusinasi DeepSeek-Reasoner pada 1.000 pasangan paper–blog (Hal. 4), evaluasi 3 manusia / 90 digest (Hal. 4), serta pemeriksaan status preprint ACM (Hal. 1 & 5). Adapun paper lain yang sempat digunakan pada draf awal (Yan dkk., 2024; Xie dkk., 2023) tidak diklaim sebagai hasil verifikasi Ammar dan telah digantikan oleh paper yang dibaca langsung.
+- **Temuan dan revisi:** Revisi awal oleh Kezia menambahkan tabel istilah statistik dan urutan prioritas verifikasi pada langkah 5. Pembaruan oleh Ammar pada 7 Desember 2026 mengganti contoh penerapan dan latihan mandiri menjadi paper *Sci-Surf* (`arXiv:2608.11973v2`) yang diverifikasi langsung, menambahkan istilah statistik terkait evaluasi *retrieval*/kesepakatan penilai (Recall@k, Cohen's $\kappa$, poin persentase vs. perubahan relatif), serta menandai secara eksplisit bahwa data U01–U03 masih berupa skenario yang menunggu uji lapangan. **[TODO – Keisha]** Komentar dan rekomendasi hasil peer review dari tim lain.
 - **Tautan PR/Issue:** S-R01 (#13). Artefak terkait adalah K-R01 (#40), P-R01 (#12), dan C-R01 (#14).
 
-**Refleksi (Kezia Josephine Manik):** Menerapkan langkah 1–7 pada Xie dkk. memperlihatkan bahwa kesulitan terbesar pemula bukan membaca paper, melainkan memutuskan bagian mana dari keluaran AI yang harus diperiksa lebih dulu. Dua kendala yang muncul, yaitu istilah statistik yang belum dijelaskan dan keluaran yang panjang, mendorong penambahan tabel istilah dan urutan prioritas verifikasi. Pada paper yang diuji juga ditemukan ketidakkonsistensi pelaporan, sehingga pengecekan ke sumber asli tidak bisa dilewati. Refleksi anggota Tim 03 lain belum tersedia karena mereka tidak dapat dihubungi selama pengerjaan.
+**Refleksi (Kezia Josephine Manik — catatan draf awal 5–6 Desember 2026):** Menerapkan langkah 1–7 memperlihatkan bahwa kesulitan terbesar pemula bukan membaca paper, melainkan memutuskan bagian mana dari keluaran AI yang harus diperiksa lebih dulu. Dua kendala yang muncul, yaitu istilah statistik yang belum dijelaskan dan keluaran yang panjang, mendorong penambahan tabel istilah dan urutan prioritas verifikasi. Pada paper yang diuji juga ditemukan ketidakkonsistensi pelaporan, sehingga pengecekan ke sumber asli tidak bisa dilewati.
 
-> **Status DRAFT:** Tutorial telah diterapkan oleh penyusun dan tiga penguji skenario. Masih menunggu review dari tim lain, validasi independen terhadap isi, dan uji ulang setelah revisi sebelum dinyatakan memenuhi Quality Gate proyek.
+**Refleksi (Ammar Zharif Fakhrudin):**
+
+Mengerjakan praktik nyata membaca dan meringkas paper *Sci-Surf* (Guo dkk., 2026, `arXiv:2608.11973v2`) secara langsung memberikan pengalaman belajar yang jauh lebih konkret dibandingkan sekadar meninjau draf yang sudah ada. Saat membaca teks lengkap 5 halaman tersebut secara bertahap dan membandingkan setiap klaim dengan tabel data aslinya, saya langsung melihat mengapa verifikasi manusia tidak boleh dilewati. Pada Bagian 3.1.1, penulis menyatakan bahwa metode *embedding-based retrieval* secara konsisten mengungguli BM25, tetapi ketika angka Tabel 1 diperiksa baris demi baris, model SPECTER (0,515 untuk Recall@5 dan 0,668 untuk Recall@20) ternyata sedikit lebih rendah daripada BM25 (0,522 dan 0,673). Selain itu, saya juga menemukan perbedaan keterangan durasi evaluasi antara abstrak (*month-long online evaluation*) dan Bagian 3.1.2 (log 15 pengguna pada periode November 2025 hingga Mei 2026), serta fakta bahwa angka 10,4% merupakan selisih poin persentase (dari 18,9% ke 29,3%), bukan kenaikan relatif. Temuan-temuan seperti ini mudah terlewat bila pembaca hanya mengandalkan ringkasan cepat AI tanpa kembali ke tabel dan teks sumber.
+
+Dari sisi pengujian dan verifikasi, pengalaman ini menegaskan pentingnya menjaga batas yang tegas antara bukti yang benar-benar saya kerjakan sendiri dan bagian yang masih belum teruji di lapangan. Dalam pembaruan artefak ini, saya sengaja mengganti contoh penerapan dan jawaban acuan dengan paper *Sci-Surf* yang benar-benar saya baca langsung, sekaligus memastikan tidak ada klaim bahwa saya memverifikasi paper lain yang tidak saya buka. Pada saat yang sama, saya tetap menandai secara terbuka bahwa data uji pengguna U01–U03 dari draf awal masih berupa skenario, dan pengujian lapangan nyata oleh pengguna di luar penyusun serta peer review dari Tim 04 (`[TODO – Keisha]`) masih dibutuhkan sebelum status dapat dinaikkan dari `draft`.
+
+Praktik ini juga memperjelas batasan penggunaan AI dalam alur kerja akademik. AI sangat membantu untuk mempercepat ekstraksi teks dari PDF lokal, menyusun draf tabel verifikasi, memeriksa kesesuaian metadata dengan `scripts/check_artifacts.py`, dan merapikan bahasa. Namun, ekstraksi teks tidak menangkap tata letak visual gambar secara utuh, dan AI tetap dapat mengulang narasi penulis tanpa menguji konsistensinya terhadap angka tabel apabila tidak diarahkan untuk melakukan pengecekan kritis. Oleh karena itu, keputusan akhir atas setiap angka, kategori status verifikasi, dan redaksi ringkasan tetap menjadi tanggung jawab saya.
+
+Akhirnya, dari aspek kerja sama tim, saya mengakui bahwa keterlambatan respons saya pada 5–6 Desember 2026 membuat Kezia Josephine Manik harus merintis kerangka awal artefak ini terlebih dahulu. Saya menghargai fondasi struktur yang telah dirintis Kezia, lalu menindaklanjutinya dengan mengerjakan praktik primer secara mandiri agar kontribusi saya nyata, orisinal, dan dapat dipertanggungjawabkan. Langkah berikutnya adalah berkoordinasi dengan Kezia dan Keisha (Tim 04) untuk menyelesaikan peer review lintas tim serta melaksanakan uji pengguna lapangan agar artefak ini memenuhi seluruh kriteria *Quality Gate* proyek.
+
+> **Status DRAFT:** Konten contoh penerapan, tabel verifikasi klaim, ringkasan akhir, dan latihan mandiri telah disusun dan diverifikasi langsung oleh Ammar Zharif Fakhrudin (7 Desember 2026) menggunakan paper *Sci-Surf* (`arXiv:2608.11973v2`), di atas kerangka awal yang dirintis Kezia Josephine Manik. Data uji pengguna U01–U03 masih berupa skenario; artefak ini masih menunggu peer review dari tim lain (`[TODO – Keisha]`) dan uji pengguna lapangan nyata sebelum dinyatakan memenuhi Quality Gate proyek.
