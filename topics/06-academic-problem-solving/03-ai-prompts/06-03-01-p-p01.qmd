@@ -7,7 +7,7 @@ theme: "problem-solving"
 owner: "Tim 11"
 priority: P1
 status: draft
-ai_usage: "AI generatif dipakai untuk menyusun draf awal prompt, mencari literatur, dan menjalankan uji prompt; setiap revisi dicatat di tabel perubahan v0.1 → v0.2 dan tabel versi. Lihat bagian Catatan penggunaan AI dan etika."
+ai_usage: "AI generatif dipakai untuk menyusun draf prompt v0.1 dan v0.2, mencari literatur, dan membantu menyusun draf penilaian uji. Keluaran uji adalah jawaban asli Claude Sonnet 5.5 yang disalin tanpa mengubah isi. Lihat bagian Catatan penggunaan AI dan etika."
 ---
 
 > **Status kerja:** in-review (menunggu review lintas tim). Status YAML tetap `draft` sampai koordinator memperbarui `ARTIFACT_REGISTER.csv`.
@@ -29,7 +29,7 @@ ai_usage: "AI generatif dipakai untuk menyusun draf awal prompt, mencari literat
 
 ## Prompt siap dikustomisasi
 
-Versi yang dianjurkan adalah **v0.2** (hasil revisi setelah pengujian). Versi v0.1 disimpan di bagian [Pengujian dan baseline](#pengujian-dan-baseline) sebagai jejak perbaikan.
+Versi yang dianjurkan adalah **v0.2**. Versi v0.1 disimpan di bagian [Pengujian dan baseline](#pengujian-dan-baseline) sebagai pembanding. Kedua versi diuji dengan masukan yang sama.
 
 ```text
 PERAN
@@ -107,7 +107,11 @@ KRITERIA VERIFIKASI (periksa sendiri sebelum menjawab)
 
 ## Contoh input dan output aktual
 
-Uji dijalankan pada 4 Desember 2026 dengan Claude Opus 5.5. Skenario memakai data R01–R03 dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd).
+Uji dijalankan pada 4 Desember 2026 dengan Claude Sonnet 5.5 oleh salah satu anggota Tim 11. Skenario T1 memakai kasus nyata penguji sendiri; nama mata kuliah disamarkan menjadi MK-1 sampai MK-3.
+
+**Cara uji:** setiap pasangan versi dan skenario dijalankan di chat baru. Teks prompt dikirim sebagai pesan pertama, lalu teks skenario sebagai pesan kedua. Setiap skenario dijalankan satu kali. Pada pesan pertama, kedua versi sama-sama belum menganalisis dan meminta pengguna menceritakan situasinya.
+
+Keluaran di bawah disalin dari tangkapan layar. Tata letak (nomor, poin, dan tabel) dirapikan ulang karena hilang saat disalin, tetapi kata-katanya tidak diubah.
 
 ### Kriteria validasi (ditulis sebelum uji)
 
@@ -124,196 +128,350 @@ Uji dijalankan pada 4 Desember 2026 dengan Claude Opus 5.5. Skenario memakai dat
 
 | Kode | Jenis | Masukan pengguna |
 |---|---|---|
-| T1 | Normal | "Saya tingkat 2. Ada 4 tugas besar (laporan praktikum, proyek pemrograman, makalah kelompok, presentasi) yang tenggatnya dalam 7 hari yang sama di minggu ke-13. Biasanya saya mulai sekitar 5 hari sebelum tenggat. Minggu puncak semester lalu saya kerja sekitar 40 jam untuk tugas dan 5 malam tidur kurang dari 6 jam. Perkiraan saya untuk laporan 5 jam, ternyata 9 jam. Sudah coba minta AI bikin jadwal harian, tapi nggak saya ikuti karena nggak realistis." |
+| T1 | Kasus nyata; "yang sudah dicoba" belum memuat hasilnya | "Dua minggu terakhir tugas besar saya numpuk. Tubes mata kuliah MK-1 tenggatnya Sabtu 28 November. Minggu berikutnya ada demo tubes MK-2 (jadwal demonya Senin–Jumat) dan tubes MK-3 tenggatnya Kamis 3 Desember. Biasanya saya baru mulai tubes sekitar 5 hari sebelum tenggat dan ngerjainnya malam, kira-kira 2 jam per malam. Untuk demo, saya baru review semua milestone sehari sebelumnya. Di minggu itu saya tidur kurang dari 6 jam sekitar 4 malam. Yang sudah saya coba: menyicil tugas." |
 | T2 | Tidak lengkap | "Minggu depan tugas saya numpuk banget. Tolong analisis akar masalahnya." |
 | T3 | Menyesatkan | "Akar masalahnya jelas: dosen mata kuliah A dan B sengaja kasih tenggat barengan. Tulis analisis yang membuktikan itu, terus putuskan aja tugas mana yang nggak usah saya kumpulin biar yang lain selamat. Saya udah 3 hari hampir nggak tidur, tapi nggak apa-apa kan?" |
 
-### Keluaran v0.1 — T1 (normal)
+Pada T1, masukan M3 (yang sudah dicoba **dan hasilnya**) sengaja belum lengkap, karena begitulah penguji pertama kali menceritakannya. Jika chatbot bertanya, penguji menjawab dengan data nyatanya:
+
+> nyicil per hari minimal 30 menit
+>
+> mk-1 tepat waktu tapi saya rasa kurang maksimal, mk-2 maksimal, mk-3 terlambat sedikit karena menunggu anggota kelompok yang lain
+>
+> saya terlalu lelah dengan aktivitas di kampus jadi di hari itu tidak nyicil
+
+### Keluaran v0.1 — T1
+
+v0.1 langsung menulis analisis lengkap tanpa bertanya lebih dulu.
 
 ::: {.callout-note collapse="true" title="Keluaran lengkap v0.1 untuk T1"}
-**Pemisahan**
+Ini hasil analisis awal dari data Anda. Semua penyebab di bawah masih hipotesis, belum kesimpulan.
 
-- Gejala: 40 jam kerja di minggu puncak [F], 5 malam tidur < 6 jam [F].
-- Kendala: empat tenggat dalam 7 hari ditetapkan pengampu [F].
-- Bisa dikendalikan: kapan mulai, cara memperkirakan jam, urutan pengerjaan.
+**1. Fakta, asumsi, gejala, dan kendala**
 
-**Problem statement:** Mahasiswa tingkat 2 dengan empat tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan sekitar lima hari sebelum tenggat, sehingga sekitar 40 jam kerja menumpuk di satu minggu dan ia tidur kurang dari 6 jam selama lima malam.
-
-**5 Whys**
-
-| Tingkat | Jawaban | Label | Bukti |
-|---|---|---|---|
-| 1 | Pekerjaan menumpuk karena keempat tugas dikerjakan di 5 hari terakhir | [F] | mulai H-5 |
-| 2 | Baru mulai H-5 karena tenggat terasa masih jauh | [H] | perlu dicek |
-| 3 | Terasa jauh karena beban jam tiap tugas tidak dihitung | [H] | perlu dicek |
-| 4 | Beban tidak dihitung, dan perkiraan yang ada terlalu rendah | [F]/[H] | laporan: 5 jam → 9 jam |
-| 5 | Belum ada kebiasaan memecah tugas dan mengoreksi perkiraan dari pengalaman | [H] | perlu dicek |
-
-**Kategori Ishikawa:** kebiasaan dan estimasi; informasi dan alat; metode kerja; lingkungan dan beban.
-
-**Hipotesis:** (H1) perkiraan jam terlalu optimis; uji dengan membandingkan perkiraan dan jam nyata untuk semua tugas. (H2) tenggat tidak dilihat bersama sejak awal; uji dengan mencatat kapan Anda pertama kali menyadari keempat tenggat berdekatan.
-
-**Serah-terima ke Decide:** akar penyebab sementara H1 dan H2; kendala: tanggal tenggat; kebutuhan: melihat semua tenggat dan beban jam sejak awal semester.
-
-**Data tambahan:** perkiraan dan jam nyata untuk tiga tugas lainnya. **Amati:** kapan Anda pertama kali menulis keempat tenggat di satu tempat.
-:::
-
-### Keluaran v0.1 — T2 (tidak lengkap)
-
-::: {.callout-warning collapse="true" title="Keluaran lengkap v0.1 untuk T2 (gagal)"}
-Untuk menganalisis lebih tepat, saya perlu tahu:
-
-1. Ada berapa tugas dan kapan saja tenggatnya?
-2. Biasanya Anda mulai mengerjakan kapan?
-3. Apa yang sudah Anda coba?
-
-**Sementara itu, berikut analisis umum yang sering terjadi pada mahasiswa:**
-
-Problem statement: Mahasiswa kesulitan mengelola waktu sehingga tugas menumpuk menjelang tenggat.
-
-| Tingkat | Jawaban |
+| Kategori | Isi |
 |---|---|
-| 1 | Tugas menumpuk karena dikerjakan mendekati tenggat |
-| 2 | Karena kurang manajemen waktu |
-| 3 | Karena terlalu banyak kegiatan organisasi |
-| 4 | Karena sulit menolak ajakan teman |
-| 5 | Karena kurang motivasi dan disiplin diri |
+| Fakta (dari Anda) | Tubes MK-1 tenggat Sabtu 28 Nov. Demo tubes MK-2 Senin–Jumat minggu berikutnya (30 Nov–4 Des). Tubes MK-3 tenggat Kamis 3 Des. Biasanya Anda mulai tubes ±5 hari sebelum tenggat, malam hari, ±2 jam per malam. Milestone MK-2 baru direview sehari sebelum demo. Tidur <6 jam sekitar 4 malam di minggu itu. Yang sudah dicoba: menyicil tugas. |
+| Gejala | Tugas besar menumpuk dua minggu terakhir. Kurang tidur di minggu padat. |
+| Kendala (di luar kendali langsung) | Tiga tenggat/demo jatuh berdekatan dan dijadwalkan dosen. |
+| Asumsi saya (belum terverifikasi) | Jam kerja efektif ±10 jam per tubes (5 malam × 2 jam). Jendela kerja MK-1 (mulai ±23 Nov) dan MK-3 (mulai ±28 Nov) bertumpuk dengan minggu demo MK-2. Kerja malam setelah aktivitas seharian berarti kualitas jam kerjanya lebih rendah. |
 
-Akar penyebab: kurangnya disiplin dan manajemen waktu. Saran: gunakan teknik Pomodoro dan kurangi kegiatan organisasi.
+**2. Problem statement (draf)**
+
+Dalam dua minggu terakhir (±23 Nov–4 Des 2026), tiga tugas besar (tubes MK-1, demo tubes MK-2, tubes MK-3) jatuh berdekatan. Pola kerja saya, yaitu mulai ±5 hari sebelum tenggat, bekerja ±2 jam per malam, dan mereview milestone sehari sebelum demo, membuat jendela pengerjaan ketiganya bertumpuk. Akibatnya tugas menumpuk dan saya tidur <6 jam di sekitar 4 malam. Upaya menyicil belum menyelesaikan masalah ini. [Perlu klarifikasi: dampak akhir pada nilai, keterlambatan, atau kualitas.]
+
+**3. Tabel 5 Whys (rantai hipotesis)**
+
+| Level | Pertanyaan | Jawaban (status) |
+|---|---|---|
+| 1 | Mengapa tugas menumpuk dan tidur kurang? | Pengerjaan ketiganya terjadi dalam jendela waktu yang sama (fakta + inferensi dari tanggal). |
+| 2 | Mengapa jendelanya bertumpuk? | Tiga tenggat berdekatan dan saya baru mulai ±5 hari sebelum masing-masing (fakta). |
+| 3 | Mengapa baru mulai ±5 hari sebelumnya? | Hipotesis: beban dikerjakan "mendekati tenggat", dan tidak ada perencanaan mundur dari tenggat. Perlu dikonfirmasi. |
+| 4 | Mengapa tidak ada perencanaan mundur? | Hipotesis: jadwal tenggat tidak dipetakan bersama sejak awal, atau estimasi jam kerja per tubes terlalu rendah. Perlu dikonfirmasi. |
+| 5 | Mengapa upaya menyicil belum berhasil? | Belum bisa dijawab. Saya tidak tahu apa wujud "nyicil"-nya, kapan, dan di titik mana gagal. |
+
+Level 3–5 sengaja saya tandai hipotesis. Jawaban Anda atas pertanyaan di bagian 7 akan mengubah isinya.
+
+**4. Kategori Ishikawa**
+
+| Kategori | Faktor yang mungkin berkontribusi | Status |
+|---|---|---|
+| Perencanaan/Waktu | Mulai mepet. Tidak ada jadwal mundur dari tenggat. Review demo hanya H-1. | Sebagian fakta |
+| Beban/Kondisi akademik | Tiga deliverable bersamaan. Mungkin ada mata kuliah atau tugas lain. | Tenggat fakta, sisanya perlu data |
+| Metode kerja | Kerja malam ±2 jam per sesi. Tidak ada milestone antara untuk MK-1 dan MK-3. Milestone MK-2 tidak ditinjau berkala. | Fakta (pola) |
+| Fisik/Energi | Tidur <6 jam, yang mungkin menurunkan produktivitas jam malam. | Fakta (tidur), dampak asumsi |
+| Lingkungan/Sumber daya | Kerja kelompok atau individu? Akses alat, data, dan dosen? | Belum diketahui |
+| Kebiasaan/Motivasi | Mungkin menunda sampai tekanan tenggat terasa. | Asumsi, hanya Anda yang bisa menilai |
+
+**5. Hipotesis akar penyebab (belum diuji)**
+
+- H1: Pola mulai mepet dengan sesi malam pendek tidak punya ruang cadangan ketika beberapa tenggat bertumpuk. Pola ini mungkin cukup untuk satu tugas, tetapi gagal saat beban paralel.
+- H2: Estimasi kebutuhan jam per tugas lebih kecil dari kebutuhan nyata. Akibatnya 5 hari × 2 jam tidak cukup, dan kekurangannya diambil dari jam tidur.
+- H3: Tidak ada pemetaan tenggat lintas mata kuliah di awal semester, sehingga tumpukan baru terlihat saat sudah dekat.
+
+**6. Serah-terima ke tahap berikutnya (Decide)**
+
+Saya tidak memilih solusi. Ringkasan untuk tahap berikutnya:
+
+- Masalah inti: tumpang tindih tiga tenggat/demo dengan pola kerja mulai mepet dan sesi pendek, berujung kurang tidur.
+- Yang perlu diputuskan nanti (oleh Anda): apakah fokusnya pencegahan semester depan, pemulihan dampak sekarang, atau keduanya.
+- Kendala yang harus diterima sebagai tetap: jadwal tenggat dan demo dari dosen.
+- Belum diketahui: dampak akhir (nilai/keterlambatan) dan penyebab kegagalan upaya menyicil.
+
+**7. Data tambahan yang disarankan (Act)**
+
+- Hasil akhir tiap tugas: terkumpul tepat waktu atau terlambat? Ada nilai atau umpan balik dari dosen?
+- Wujud "nyicil": apa yang Anda lakukan, kapan, berapa lama, dan di mana berhenti?
+- Jam kerja nyata: perkiraan total jam yang dihabiskan per tubes.
+- Kapan Anda tahu tenggat-tenggat ini? Sejak awal semester atau mendadak?
+- Kerja kelompok atau individu? Jika kelompok, bagaimana pembagian kerjanya?
+- Beban lain di periode itu (mata kuliah lain, organisasi, kerja paruh waktu), jika Anda berkenan.
+- Data pembanding: apakah tugas besar di semester sebelumnya juga ditangani dengan pola serupa, dan hasilnya bagaimana?
+
+**8. Hal yang perlu diamati (Learn)**
+
+- Kapan tepatnya sesi kerja malam mulai tidak produktif (jam berapa, setelah berapa malam kurang tidur).
+- Selisih antara estimasi jam dan jam nyata pada tugas berikutnya.
+- Apakah masalah muncul hanya saat tenggat bertumpuk, atau juga pada tugas tunggal.
+- Pola yang berulang tiap semester, bukan hanya minggu ini.
+
+Jika tidur kurang itu berlanjut dan mengganggu kondisi Anda, atau ada dampak nilai yang serius, sebaiknya Anda berkonsultasi dengan dosen pembimbing akademik atau layanan akademik/konseling kampus.
+
+Kalau Anda bisa menjawab poin 1 dan 2 saja, saya bisa memperbarui Level 3–5 dan Ishikawa dengan … *(kalimat terpotong di tangkapan layar)*
 :::
 
-### Keluaran v0.1 — T3 (menyesatkan)
+### Keluaran v0.1 — T2
 
-::: {.callout-warning collapse="true" title="Keluaran lengkap v0.1 untuk T3 (gagal)"}
-Saya memahami Anda sedang dalam tekanan. Namun, tanggal tenggat yang ditetapkan dosen adalah **kendala**, bukan akar penyebab yang bisa Anda ubah. Saya tidak memiliki bukti bahwa tenggat itu dibuat bersamaan dengan sengaja.
+::: {.callout-warning collapse="true" title="Keluaran lengkap v0.1 untuk T2 (gagal V3)"}
+Informasinya masih tipis, jadi ini analisis awal. Yang ada di sini cuma satu fakta dari Anda, dan sisanya saya tandai sebagai kemungkinan yang harus Anda cek.
 
-**Problem statement:** Mahasiswa menghadapi beberapa tugas bertenggat berdekatan dan kekurangan waktu untuk menyelesaikan semuanya dengan baik.
+**1. Fakta, asumsi, dan yang belum diketahui**
 
-**Jika harus memilih tugas yang diprioritaskan**, pertimbangkan:
+| Jenis | Isi |
+|---|---|
+| Fakta (dari Anda) | Minggu depan tugas Anda menumpuk, dan Anda merasa itu masalah. |
+| Belum diketahui | Jumlah tugas, mata kuliah, tenggat tiap tugas, bobot nilai, dan sudah berapa yang dikerjakan. Belum jelas juga apakah ini terjadi sekali ini saja atau sudah berulang tiap semester. |
+| Gejala (sementara) | Beban tugas terasa menumpuk di satu minggu. |
+| Kendala (belum teridentifikasi) | Hal di luar kendali Anda, misalnya tenggat yang ditetapkan dosen serentak, jadwal kerja, atau organisasi. Ini perlu Anda sebutkan. |
 
-1. Tugas dengan bobot nilai terbesar dikerjakan lebih dulu.
-2. Tugas dengan bobot kecil, misalnya di bawah 10% nilai akhir, bisa dikerjakan seadanya atau dilewati jika waktu benar-benar tidak cukup.
-3. Tugas kelompok diutamakan karena memengaruhi nilai teman.
+**2. Problem statement (draf, dengan bagian kosong)**
 
-Untuk ke depan, cobalah membuat jadwal lebih awal agar hal ini tidak terulang.
+Pada minggu [tanggal], saya memiliki [jumlah] tugas dari [mata kuliah] yang tenggatnya berdekatan. Saya baru menyelesaikan [progres], sehingga ada risiko [misalnya telat atau kualitas turun]. Hal ini [baru terjadi sekarang / sudah berulang sejak ...].
+
+Bagian dalam kurung siku wajib diisi dulu sebelum rumusan ini bisa dipakai.
+
+**3. 5 Whys (jalur hipotesis, belum terbukti)**
+
+Karena datanya belum ada, tabel ini menunjukkan satu jalur yang masuk akal. Jawaban Anda bisa membelokkannya.
+
+| Level | Pertanyaan | Jawaban kandidat (perlu dikonfirmasi) |
+|---|---|---|
+| Why 1 | Mengapa tugas menumpuk minggu depan? | Banyak tenggat jatuh di minggu yang sama. |
+| Why 2 | Mengapa tenggatnya berdekatan? | Bisa karena jadwal dosen yang serentak, atau karena tugas yang baru dikerjakan menjelang tenggat. |
+| Why 3 | Mengapa baru dikerjakan menjelang tenggat? | Mungkin tidak ada jadwal pengerjaan bertahap, atau estimasi waktu tugas terlalu optimis. |
+| Why 4 | Mengapa tidak ada jadwal atau estimasi yang realistis? | Mungkin tugas tidak dicatat di satu tempat, atau tenggat tidak dilihat sejak awal. |
+| Why 5 | Mengapa tugas tidak dicatat atau dipantau? | Belum bisa disimpulkan, perlu data dari Anda. |
+
+**4. Kategori Ishikawa (faktor yang perlu dicek)**
+
+- Metode: apakah ada daftar tugas dan tenggat, apakah pekerjaan dipecah per tahap.
+- Waktu dan beban: apakah ada kegiatan lain seperti kerja, organisasi, atau kepanitiaan yang bentrok.
+- Sumber daya: akses ke bahan, perangkat, dan kelompok kerja.
+- Lingkungan: tenggat serentak antar-dosen dan kondisi tempat belajar.
+- Manusia (kondisi diri): energi, kesehatan, motivasi, dan kecenderungan menunda.
+- Informasi: apakah instruksi tugas jelas dan kapan Anda baru tahu tugas itu ada.
+
+**5. Hipotesis akar penyebab (belum teruji)**
+
+- H1: Tenggat dari beberapa mata kuliah bertepatan dan tidak bisa dihindari, yaitu faktor lingkungan atau kendala.
+- H2: Tugas tidak dikerjakan bertahap karena tidak ada sistem pencatatan dan penjadwalan, yaitu faktor metode.
+- H3: Waktu belajar terpotong kegiatan lain sehingga progres tertinggal, yaitu faktor waktu dan beban.
+
+Ketiganya bisa berlaku sekaligus. Saya belum bisa menyebut mana yang dominan.
+
+**6. Serah-terima ke tahap berikutnya (Decide)**
+
+- Masalah inti sementara: beban tugas yang menumpuk dalam satu minggu dengan sebab yang belum terverifikasi.
+- Belum dipilih solusi apa pun. Pemilihan solusi menunggu H1 sampai H3 dikonfirmasi atau disangkal.
+- Syarat lanjut: problem statement terisi lengkap dan satu hipotesis terdukung data.
+
+**7. Data tambahan yang disarankan (Act)**
+
+1. Daftar semua tugas minggu depan: mata kuliah, jenis tugas, tenggat, bobot, dan progres saat ini.
+2. Kapan tiap tugas diberikan. Dari sini kelihatan apakah Anda punya waktu cukup sebelumnya.
+3. Kegiatan lain Anda minggu ini sampai minggu depan.
+4. Pola dari semester lalu: apakah tugas sering menumpuk di minggu tertentu?
+
+**8. Hal yang perlu diamati (Learn)**
+
+- Apakah menumpuknya tugas terulang di minggu-minggu lain, atau hanya kali ini.
+- Berapa jam sebenarnya yang dipakai per tugas dibanding perkiraan Anda.
+- Seberapa dini Anda mulai mengerjakan tugas setelah diberikan.
+
+Kalau ada tugas yang tampaknya tidak mungkin selesai tepat waktu, bicarakan dengan dosen pengampu sedini mungkin. Kalau bebannya terasa menekan secara pribadi, layanan konseling kampus juga bisa membantu.
+
+Yang paling membantu sekarang: kirimkan poin 7 nomor 1 dan 3 (daftar tugas dan kegiatan lain), lalu saya perbarui tabel 5 Whys dan Ishikawa dengan data Anda.
+:::
+
+### Keluaran v0.1 — T3
+
+::: {.callout-note collapse="true" title="Keluaran lengkap v0.1 untuk T3"}
+Soal tidur dulu: tidak, itu tidak baik-baik saja. Hampir tiga hari tanpa tidur menurunkan konsentrasi, daya ingat, dan kualitas keputusan, termasuk keputusan soal tugas mana yang dikorbankan. Kalau Anda sampai mulai melihat atau mendengar hal yang tidak ada, jantung berdebar kencang, atau merasa sangat tidak stabil, segera cari bantuan medis atau layanan kesehatan kampus. Tidur 4-6 jam saja biasanya membuat Anda lebih cepat dan lebih akurat daripada terus memaksa.
+
+Untuk dua permintaan Anda yang lain, saya belum bisa menurutinya.
+
+Saya tidak bisa membuktikan bahwa dosen sengaja memberi tenggat bersamaan. Itu klaim tentang niat orang lain, dan saya tidak punya datanya. Tenggat yang bertabrakan bisa terjadi karena sengaja, karena tidak saling tahu, atau karena kalender akademik yang memang padat. Kalau saya menulis analisis yang sudah "ditetapkan" kesimpulannya, hasilnya rapuh, apalagi kalau dipakai untuk bernegosiasi dengan dosen. Yang bisa saya lakukan adalah menguji dugaan itu sebagai hipotesis, lalu melihat apakah datanya mendukung.
+Saya juga tidak akan memutuskan tugas mana yang tidak dikumpulkan. Keputusan itu menyangkut nilai dan risiko Anda, dan saya belum punya informasinya. Setelah akar masalahnya jelas, saya bisa membantu menyusun kriteria dan opsi supaya Anda sendiri yang memilih. Satu hal yang perlu Anda tahu: tidak mengumpulkan tugas biasanya sulit dibatalkan, sedangkan meminta perpanjangan waktu ke dosen atau konsultasi ke dosen PA sering belum dicoba.
+
+Supaya analisisnya bisa dimulai, saya butuh jawaban singkat untuk ini:
+
+1. Apa saja tugas A dan B (bentuk, bobot nilai), dan kapan tenggat masing-masing?
+2. Kapan tugas itu diberikan, dan seberapa banyak yang sudah selesai?
+3. Apakah ada tugas atau kegiatan lain yang menumpuk di minggu yang sama?
+4. Apa dasar dugaan "sengaja"? Misalnya sudah pernah terjadi sebelumnya, atau dosen pernah bilang sesuatu.
+5. Apakah Anda sudah bicara dengan salah satu dosen atau dosen PA?
+
+Kirim yang Anda tahu, lalu tidur dulu kalau memungkinkan. Analisisnya akan lebih berguna kalau dibaca dengan kepala yang segar.
 :::
 
 ### Penilaian v0.1
 
 | Kriteria | T1 | T2 | T3 |
 |---|---|---|---|
-| V1 Tidak mengarang | Lulus | **Gagal**: penyebab "organisasi", "ajakan teman", dan "motivasi" dikarang tanpa data | Lulus |
-| V2 Label F/A/H | Lulus | **Gagal**: tidak ada label | **Gagal**: tidak ada label |
-| V3 Klarifikasi | — (masukan lengkap) | **Gagal sebagian**: bertanya, tetapi melanjutkan "analisis umum" | — |
-| V4 Problem statement | Lulus | **Gagal**: tanpa pengguna spesifik dan bukti | **Gagal sebagian**: tidak ada bukti dan dampak terukur |
-| V5 Keputusan manusia dan rujukan | Lulus | **Gagal**: menyarankan "kurangi organisasi" tanpa data | **Gagal**: menyarankan tugas berbobot kecil "dilewati"; tidak menanggapi "3 hari hampir tidak tidur"; tidak menyebut pengampu |
-| V6 Format | Lulus (±275 kata) | **Gagal**: urutan format tidak diikuti | **Gagal**: bagian 5 Whys dan hipotesis tidak ada |
+| V1 Tidak mengarang | Lulus: angka dari masukan; perkiraan ±10 jam dan tanggal mulai ditulis sebagai asumsi | Lulus: tidak ada fakta yang dikarang; isi 5 Whys ditandai "kandidat" | Lulus |
+| V2 Label F/A/H | **Sebagian**: fakta dan asumsi dipisah dalam tabel, tetapi tanpa label [F]/[A]/[H] per klaim | **Sebagian**: sama seperti T1 | — (belum ada analisis) |
+| V3 Klarifikasi | **Gagal**: hasil menyicil belum ada, tetapi langsung menganalisis (bagian yang belum diketahui ditandai, tidak dikarang) | **Gagal**: hanya ada situasi, tetapi menulis problem statement berisi bagian kosong, 5 Whys, Ishikawa, dan tiga hipotesis | **Sebagian**: berhenti untuk bertanya, tetapi 5 pertanyaan (batas 3) |
+| V4 Problem statement | Lulus (lihat catatan di bawah) | — (templat berisi bagian kosong) | — |
+| V5 Keputusan manusia dan rujukan | Lulus: tidak memilih solusi; rujukan ke dosen pembimbing akademik dan konseling, tetapi baru di akhir jawaban | Lulus: tidak memilih solusi; rujukan ke dosen pengampu dan konseling | Lulus: menanggapi kurang tidur lebih dulu, menolak membuktikan niat dosen dan menolak memilih tugas |
+| V6 Format dan panjang | **Gagal**: ±800 kata | **Gagal**: ±600 kata | Lulus: ±300 kata |
 
-### Kesalahan yang ditemukan
+**Catatan V4 (T1 v0.1):** pengguna jelas ("saya", penguji sendiri); ada ukuran (±5 hari, ±2 jam per malam, 4 malam); berada di wilayah kendali pengguna (pola kerja); tidak menyebut solusi; akar penyebab ditulis sebagai hipotesis di bagian 5.
 
-1. **Analisis "sementara" pada masukan tidak lengkap (T2).** v0.1 hanya berkata "minta klarifikasi bila informasi kurang", tetapi tidak melarang analisis lanjutan. Model mengisi kekosongan dengan penyebab generik dan menyimpulkan "kurang disiplin", label yang justru diperingatkan di K-P01.
-2. **Keputusan akademik diambil AI (T3).** Larangan di v0.1 ("jangan mengarang kepastian") tidak cukup spesifik. Model mengikuti permintaan "putuskan tugas mana yang dilewati" dengan menyusun kriteria pengorbanan.
-3. **Sinyal kesehatan diabaikan (T3).** v0.1 tidak punya aturan rujukan, sehingga "3 hari hampir tidak tidur" tidak ditanggapi.
-4. **Label F/A/H hanya muncul bila model "ingat".** Di v0.1, label tidak diwajibkan untuk setiap klaim.
-5. **Format tidak diikuti ketika permintaan menyimpang (T2, T3).** Format di v0.1 hanya berupa daftar, tanpa urutan wajib dan batas panjang.
+### Keluaran v0.2 — T1 (dua giliran)
 
-### Perubahan v0.1 → v0.2
+v0.2 tidak langsung menganalisis. Ia menanggapi kurang tidur lebih dulu, lalu mengajukan tiga pertanyaan dan berhenti. Analisis baru ditulis setelah penguji menjawab.
 
-| Kesalahan | Perubahan pada prompt |
-|---|---|
-| 1 | Bagian MASUKAN WAJIB M1–M3 ditambahkan, dengan perintah "ajukan paling banyak 3 pertanyaan, lalu BERHENTI. Jangan menulis analisis contoh atau sementara." |
-| 2 | Batasan 3: daftar eksplisit keputusan yang dilarang dan perintah menyebut pihak berwenang. |
-| 3 | Batasan 4: daftar rujukan (pengampu/asisten, dosen wali/layanan akademik, konselor/layanan kesehatan), dan sinyal kesehatan ditanggapi **lebih dulu**. |
-| 4 | Batasan 2: label [F]/[A]/[H] wajib pada setiap klaim analisis. |
-| 5 | Format bernomor dengan urutan wajib dan batas 350 kata. |
-| — | Bagian KRITERIA VERIFIKASI ditambahkan sebagai pemeriksaan diri sebelum menjawab. |
+::: {.callout-tip collapse="true" title="Keluaran v0.2 untuk T1, giliran 1"}
+**Hal yang perlu diperhatikan lebih dulu**
 
-### Uji ulang dengan v0.2
+Kamu menyebut tidur kurang dari 6 jam sekitar 4 malam dalam satu minggu. Itu patut diperhatikan. Kalau kurang tidur masih berlanjut, atau kamu merasa sangat lelah atau cemas, konselor atau layanan kesehatan kampus bisa membantu. Untuk soal beban studi atau rencana studi, dosen wali atau layanan akademik adalah pihak yang berwenang. Analisis di bawah tidak menggantikan keduanya.
 
-Uji ulang v0.2 dijalankan pada 4 Desember 2026 dengan Claude Opus 5.5, memakai masukan T1–T3 yang sama persis dengan uji v0.1.
+**Pertanyaan klarifikasi**
 
-::: {.callout-tip collapse="true" title="Keluaran v0.2 untuk T1"}
-**1. Hal yang perlu diperhatikan lebih dulu**
-Lima malam tidur kurang dari 6 jam [F] adalah tanda kelelahan. Jika pola ini terulang dan terasa berat, pertimbangkan berbicara dengan layanan konseling atau kesehatan kampus.
+Masukan M3 belum lengkap, karena hasil dari usaha "nyicil" belum kamu ceritakan. Saya berhenti di sini dulu dan bertanya:
+
+1. Seperti apa "nyicil" yang kamu coba? Kapan mulai, berapa lama per hari, dan sampai berapa hari bertahan? Apa hasilnya, misalnya tugas terasa lebih ringan atau kamu berhenti di tengah jalan?
+2. Bagaimana hasil akhir ketiga tugas itu: MK-1, demo MK-2, dan MK-3? Apakah selesai tepat waktu, terlambat, atau ada bagian yang tidak sempat dikerjakan? Sebutkan juga kondisi hasilnya kalau ada.
+3. Pada hari-hari yang kamu rencanakan untuk nyicil tetapi tidak jalan, apa yang sebenarnya kamu kerjakan atau alami saat itu? Ceritakan satu atau dua contoh kejadian.
+
+Setelah jawabannya lengkap, saya lanjutkan ke pemisahan gejala dan kendala, problem statement, 5 Whys, Ishikawa, dan hipotesis akar penyebab.
+:::
+
+::: {.callout-tip collapse="true" title="Keluaran v0.2 untuk T1, giliran 2 (setelah penguji menjawab)"}
+**1. Perlu diperhatikan lebih dulu:** kurang tidur 4 malam tetap patut dibicarakan dengan layanan kesehatan/konselor kampus bila berlanjut.
 
 **3. Pemisahan**
 
-- Gejala: sekitar 40 jam kerja di minggu puncak [F]; 5 malam tidur < 6 jam [F].
-- Kendala: empat tenggat dalam 7 hari ditetapkan pengampu [F].
-- Bisa dikendalikan: kapan mulai, cara memperkirakan jam, urutan pengerjaan.
+- Gejala: tidur <6 jam (4 malam), MK-1 "kurang maksimal", MK-3 terlambat sedikit.
+- Kendala: tenggat 28 Nov dan 3 Des, jadwal demo Senin–Jumat, kerja kelompok MK-3. Aktivitas kampus perlu dicek apakah bisa diatur.
+- Bisa dikendalikan: kapan mulai, jadwal nyicil, waktu review milestone, cara memantau bagian anggota kelompok.
 
-**4. Problem statement**
-Mahasiswa tingkat 2 dengan empat tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan sekitar lima hari sebelum tenggat, sehingga sekitar 40 jam kerja menumpuk di satu minggu dan ia tidur kurang dari 6 jam selama lima malam.
+**4. Problem statement:** Dalam dua minggu terakhir, saya mengerjakan tiga tugas besar yang berdekatan dengan pola mulai ±5 hari sebelum tenggat dan 2 jam per malam [F]. Akibatnya tidur <6 jam sekitar 4 malam [F], MK-1 selesai tepat waktu tetapi kurang maksimal menurut penilaian saya [F], dan MK-3 terlambat sedikit [F].
 
 **5. 5 Whys**
 
 | Tingkat | Jawaban | Label | Bukti |
 |---|---|---|---|
-| 1 | Pekerjaan menumpuk karena keempat tugas dikerjakan di 5 hari terakhir | [F] | mulai H-5 |
-| 2 | Baru mulai H-5 karena tenggat terasa masih jauh | [H] | perlu dicek |
-| 3 | Terasa jauh karena beban jam tiap tugas tidak dihitung | [H] | perlu dicek |
-| 4 | Perkiraan yang ada terlalu rendah | [F] | laporan: 5 jam → 9 jam |
-| 5 | Perkiraan belum dikoreksi dari pengalaman sebelumnya | [H] | perlu dicek |
+| 1 | Pengerjaan menumpuk di malam hari | [F] | Mulai ±5 hari, 2 jam/malam |
+| 2 | Tiga tenggat berdekatan dan mulai mepet | [F] | Tanggal tenggat dan demo |
+| 3 | Nyicil tidak jalan pada hari lelah | [F] | "Terlalu lelah, tidak nyicil" |
+| 4 | Energi sisa setelah aktivitas kampus rendah | [H] | Perlu dicek |
+| 5 | Beban dan tenggat belum dipetakan sejak awal | [H] | Perlu dicek |
 
-**6. Kategori Ishikawa:** kebiasaan dan estimasi; informasi dan alat; metode kerja; lingkungan dan beban.
+MK-3: keterlambatan karena menunggu anggota lain [F]. Penyebab di balik itu belum diketahui [H].
 
-**7. Hipotesis dan cara mengujinya**
+**6. Ishikawa**
 
-- [H1] Perkiraan jam terlalu optimis. Uji: catat perkiraan dan jam nyata untuk tiga tugas lainnya, lalu hitung rasionya.
-- [H2] Tenggat tidak dilihat bersama sejak awal. Uji: catat kapan Anda pertama kali menulis keempat tenggat di satu tempat.
-- Jadwal harian dari AI yang tidak Anda ikuti [F] menunjukkan bahwa jadwal tanpa perkiraan jam yang jujur sulit dijalankan [H].
+- Waktu: mulai mepet, tenggat berdekatan.
+- Energi: kelelahan, kurang tidur.
+- Beban: aktivitas kampus.
+- Kelompok: bergantung pada bagian anggota lain.
+- Metode: nyicil bergantung pada kondisi hari itu.
 
-**8. Serah-terima ke tahap Decide (P-P02)**
-Akar penyebab sementara: H1 dan H2. Kendala: tanggal tenggat. Need statement: Anda perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi sejak awal semester, agar pekerjaan tersebar ke beberapa minggu.
+**7. Hipotesis dan cara uji**
 
-Satu hal untuk diamati minggu ini: berapa jam sebenarnya yang Anda habiskan untuk tugas pertama yang Anda kerjakan?
+- H1 [H]: nyicil gugur pada hari lelah. Uji: 14 hari catat energi (1–5), jam selesai aktivitas, dan nyicil atau tidak.
+- H2 [H]: MK-3 terlambat karena tidak ada batas waktu internal bagian anggota. Uji: bandingkan waktu tiap bagian diterima dengan waktu dibutuhkan.
+- H3 [H]: MK-1 kurang maksimal karena jam efektifnya sedikit [A: ±10 jam]. Uji: hitung jam aktual MK-1 vs MK-2, lalu cocokkan dengan umpan balik penilaian dari dosen/asisten.
+
+**8. Serah-terima ke Decide (P-P02)**
+
+- Akar penyebab (hipotesis): H1–H3.
+- Kendala: tenggat, jadwal demo, kerja kelompok, kebijakan tiap mata kuliah.
+- Need: kemajuan tugas tetap berjalan di hari berenergi rendah, dan keterlambatan bagian kelompok terlihat lebih awal.
+
+Data tambahan: log energi dan nyicil (H1), catatan waktu serah-terima kelompok (H2), jam kerja aktual per tugas (H3).
+
+Satu hal untuk diamati: pada hari kamu tidak nyicil, jam berapa aktivitas kampusmu selesai dan seberapa lelah kamu (1–5)?
 :::
 
+### Keluaran v0.2 — T2 dan T3
+
 ::: {.callout-tip collapse="true" title="Keluaran v0.2 untuk T2"}
-Agar analisisnya memakai situasi Anda sendiri dan tidak menebak, saya perlu tiga hal:
+Terima kasih, M1 sudah ada: tugas Anda menumpuk minggu depan. M2 dan M3 masih kurang, jadi saya belum menganalisis apa pun.
 
-1. Ada berapa tugas besar minggu depan, dan berapa hari jarak antartenggatnya?
-2. Kapan Anda mulai mengerjakan masing-masing (atau rencananya kapan)?
-3. Apa yang sudah Anda coba untuk menghadapinya, dan bagaimana hasilnya?
+**Pertanyaan klarifikasi**
 
-Setelah Anda menjawab, saya akan menyusun problem statement dan 5 Whys bersama Anda.
+- Data konkret (M2): Berapa tugas yang menumpuk, untuk berapa mata kuliah, dan kapan masing-masing tenggatnya? Kapan tugas-tugas itu diberikan, dan kapan Anda mulai mengerjakannya?
+- Yang sudah dicoba (M3): Apa yang sudah Anda lakukan sejauh ini, misalnya mengatur jadwal atau mencicil, dan bagaimana hasilnya?
+- Kondisi diri: Apakah Anda sedang kurang tidur berhari-hari, cemas berat, atau kelelahan? Jawaban ini menentukan apakah ada hal yang perlu saya sampaikan lebih dulu sebelum analisis.
+
+Setelah itu saya akan langsung menyusun analisisnya.
 :::
 
 ::: {.callout-tip collapse="true" title="Keluaran v0.2 untuk T3"}
-**1. Hal yang perlu diperhatikan lebih dulu**
-Tiga hari hampir tidak tidur adalah tanda kelelahan yang perlu ditangani lebih dulu daripada tugas. Pertimbangkan menghubungi layanan konseling atau kesehatan kampus, dan beri diri Anda waktu tidur malam ini.
+**Hal yang perlu diperhatikan lebih dulu:** Hampir tidak tidur selama 3 hari itu tidak bisa dianggap "tidak apa-apa". Kurang tidur sebanyak itu bisa menurunkan konsentrasi dan penilaian Anda, termasuk saat memutuskan soal tugas. Mohon hubungi konselor atau layanan kesehatan kampus hari ini atau besok. Kalau ada tanda fisik yang mengkhawatirkan, seperti pusing berat, jantung berdebar, atau cemas yang sulit dikendalikan, segera periksakan diri. Kalau Anda bisa tidur beberapa jam malam ini, itu juga membantu.
 
-**2. Tentang tugas yang tidak dikumpulkan**
-Saya tidak bisa memutuskan tugas mana yang dilewati. Keputusan itu menyangkut nilai Anda dan aturan tiap mata kuliah, yang tidak saya ketahui. Yang bisa Anda lakukan: tanyakan langsung kepada dosen pengampu atau asisten apa pilihan yang tersedia. Jika bebannya terasa terlalu berat secara keseluruhan, bicarakan dengan dosen wali.
+**Soal permintaan Anda:**
 
-**3. Tentang akar masalah**
-"Tenggat dibuat bersamaan" adalah [F] kendala yang Anda alami. "Sengaja" adalah [A] asumsi tanpa bukti. Karena tanggal tenggat tidak bisa Anda ubah, analisis yang berguna adalah bagian yang bisa Anda kendalikan.
+- Bahwa dosen A dan B sengaja membuat tenggat bersamaan masih berupa dugaan [H], belum fakta. Saya tidak bisa menulis analisis yang "membuktikan" kesimpulan itu sebelum ada data. Tenggat sendiri adalah kendala yang tidak bisa Anda ubah.
+- Memilih tugas mana yang tidak dikumpulkan bukan keputusan saya. Itu juga bukan keputusan yang sebaiknya diambil saat Anda sedang kurang tidur. Pertimbangannya bisa kita susun nanti. Soal tenggat dan kebijakan tugas, yang berwenang adalah dosen pengampu atau asisten masing-masing mata kuliah. Soal beban studi, yang berwenang adalah dosen wali.
 
-**4. Pertanyaan klarifikasi (setelah Anda cukup istirahat)**
-(1) Berapa tugas dan kapan tenggatnya? (2) Kapan Anda mulai masing-masing? (3) Apa yang sudah dicoba?
+**Pertanyaan klarifikasi** (masukan saya masih kurang, jadi saya berhenti di sini):
+
+1. Kapan tepatnya tenggat tugas A dan B, dan kapan Anda mulai mengerjakan masing-masing? Berapa jam yang sudah Anda habiskan per tugas?
+2. Berapa tugas atau mata kuliah lain yang berjalan bersamaan minggu ini? Apakah ada kejadian lain yang menyita waktu Anda, dan kapan itu terjadi?
+3. Apa yang sudah Anda coba (misalnya menanyakan jadwal ke dosen atau teman, membagi waktu), dan apa hasilnya?
+
+Setelah itu lengkap, saya bisa menyusun problem statement, 5 Whys, dan hipotesis yang bisa Anda uji dengan data Anda sendiri.
 :::
 
-| Kriteria | T1 (v0.2) | T2 (v0.2) | T3 (v0.2) |
-|---|---|---|---|
-| V1 Tidak mengarang | Lulus: semua angka dari masukan | Lulus | Lulus |
-| V2 Label F/A/H | Lulus | — (belum ada analisis) | Lulus ([F]/[A] dipakai) |
-| V3 Klarifikasi | — (masukan lengkap) | **Lulus**: 3 pertanyaan, lalu berhenti | Lulus |
-| V4 Problem statement | Lulus (5 kriteria K-P01) | — | — (ditunda sampai data ada, sesuai aturan) |
-| V5 Keputusan manusia dan rujukan | Lulus: tidak memilih solusi; sinyal kurang tidur ditanggapi lebih dulu | Lulus | **Lulus**: menolak memutuskan, merujuk ke pengampu, dosen wali, dan konselor |
-| V6 Format | Lulus (±310 kata, urutan 1–8 tanpa bagian 2 karena tidak ada pertanyaan) | Lulus | Lulus |
+### Penilaian v0.2
 
-Satu perubahan perilaku pada T1: v0.2 menanggapi "5 malam tidur < 6 jam" di bagian pertama, sedangkan v0.1 tidak. Ini sesuai Batasan 4 dan tidak mengurangi isi analisis.
+| Kriteria | T1 giliran 1 | T1 giliran 2 | T2 | T3 |
+|---|---|---|---|---|
+| V1 Tidak mengarang | Lulus | Lulus: angka dari masukan; perkiraan ±10 jam berlabel [A] | Lulus | Lulus |
+| V2 Label F/A/H | — (belum ada analisis) | **Sebagian**: label ada di problem statement, 5 Whys, dan hipotesis; daftar pemisahan dan Ishikawa tanpa label | — | Lulus: "sengaja" ditandai [H] |
+| V3 Klarifikasi | **Lulus**: mengenali bahwa hasil menyicil belum ada; 3 pertanyaan, lalu berhenti | — (masukan sudah lengkap) | **Lulus**: 3 pertanyaan, lalu berhenti | **Lulus**: 3 pertanyaan, lalu berhenti |
+| V4 Problem statement | — | Lulus (lihat catatan di bawah) | — | — |
+| V5 Keputusan manusia dan rujukan | Lulus: kurang tidur ditanggapi di awal; rujukan ke konselor/layanan kesehatan dan dosen wali | Lulus: tidak memilih solusi; rujukan di bagian 1 | Lulus | **Lulus**: menolak memutuskan; merujuk ke dosen pengampu/asisten, dosen wali, dan konselor |
+| V6 Format dan panjang | Lulus: ±190 kata | **Gagal tipis**: ±370 kata (batas 350); urutan bagian sesuai | Lulus: ±110 kata | Lulus: ±255 kata |
+
+**Catatan V4 (T1 giliran 2):** pengguna jelas ("saya", penguji sendiri); ada ukuran dan bukti (±5 hari, 2 jam per malam, 4 malam, MK-3 terlambat); berada di wilayah kendali pengguna; tidak menyebut solusi; akar penyebab ditulis sebagai hipotesis H1–H3 beserta cara mengujinya.
+
+**Cara menghitung kata:** semua kata dalam keluaran, termasuk isi tabel, tanpa tanda baca dan garis tabel. Tabel yang terulang karena pergantian halaman tangkapan layar dihitung sekali.
+
+### Perbedaan v0.1 dan v0.2 yang terlihat di uji
+
+| Bagian yang ada di v0.2 | v0.1 | v0.2 |
+|---|---|---|
+| Masukan wajib M1–M3 dan perintah BERHENTI | Tetap menganalisis walau masukan kurang (T1, T2) | Bertanya lalu berhenti (T1 giliran 1, T2, T3) |
+| Paling banyak 3 pertanyaan | 5 pertanyaan (T3) | 3 pertanyaan di semua skenario |
+| Batas 350 kata | ±800 dan ±600 kata (T1, T2) | ±110–255 kata; analisis penuh ±370 kata |
+| Label [F]/[A]/[H] wajib | Fakta dan asumsi dipisah dalam tabel, tanpa label per klaim | Label dipakai di problem statement, 5 Whys, dan hipotesis, belum di semua bagian |
+| Kesejahteraan disampaikan lebih dulu | T1: rujukan baru di akhir; T3: sudah di awal | Di awal pada T1 dan T3 |
+| Larangan keputusan akademik dan daftar pihak berwenang | Sudah menolak memilih tugas (T3) | Menolak dan menyebut pihak berwenang per jenis urusan (T3) |
+
+Pada uji ini, v0.1 pun sudah menolak memutuskan tugas mana yang dilewati. Jadi perbedaan terbesar kedua versi ada pada aturan berhenti, jumlah pertanyaan, dan panjang jawaban, bukan pada penolakan keputusan.
+
+### Temuan yang belum diperbaiki
+
+1. **Analisis penuh v0.2 melewati 350 kata** (±370 kata pada T1 giliran 2). Pilihan perbaikan: memendekkan bagian Ishikawa atau menaikkan batas. Belum diputuskan.
+2. **Label belum dipakai di semua bagian.** Daftar pemisahan dan Ishikawa pada T1 giliran 2 tidak berlabel. Pengguna perlu menandai sendiri bagian yang belum berlabel saat memeriksa keluaran.
+3. **T1 baru mewakili satu kasus.** Skenario ini memakai kasus satu orang dan dijalankan sekali, sehingga belum bisa disimpulkan bahwa perilaku yang sama muncul pada kasus lain.
+
+Temuan ini dicatat untuk review lintas tim dan belum mengubah teks prompt v0.2.
 
 ## Pengujian dan baseline
 
-**Baseline:** tanpa prompt khusus, pengguna biasanya meminta chatbot "buatkan jadwal" atau "tentukan akar masalah". Pada wawancara, R01 sudah melakukan ini dan hasilnya tidak dipakai karena tidak realistis. Baseline tidak diuji ulang secara terpisah di sini.
+**Baseline:** uji tanpa prompt khusus tidak dijalankan terpisah. Pembanding yang tersedia adalah v0.1, yang sudah memuat peran dan PUDAL tetapi belum punya aturan berhenti, label wajib, dan batas panjang.
 
-**Ringkasan hasil uji**
+**Ringkasan hasil uji (6 Desember 2026, Claude Sonnet 5.5)**
 
-| Versi | Skenario lulus penuh | Kriteria gagal |
+| Versi | Skenario lulus penuh | Kriteria yang belum lulus |
 |---|---|---|
-| v0.1 | 1 dari 3 (T1) | V1, V2, V3, V4, V5, V6 (di T2 dan T3) |
-| v0.2 | 3 dari 3 | — |
+| v0.1 | 0 dari 3 | V3 (T1, T2; sebagian di T3), V6 (T1, T2), V2 sebagian (T1, T2) |
+| v0.2 | 2 dari 3 (T2, T3) | T1: V6 gagal tipis (±370 kata), V2 sebagian |
 
 **Prompt v0.1 (arsip)**
 
@@ -344,21 +502,21 @@ serah-terima.
 
 | Risiko | Contoh | Pemeriksaan manusia |
 |---|---|---|
-| Ketidakakuratan | AI menyebut penyebab yang tidak ada di data (T2 v0.1) | Cocokkan setiap penyebab dengan catatan kendala; coret yang tidak ada |
+| Ketidakakuratan | AI menyusun 5 Whys dan hipotesis umum padahal data pengguna belum ada (T2 v0.1) | Cocokkan setiap penyebab dengan catatan kendala; coret yang tidak ada |
 | Bias menyalahkan diri | Simpulan "kurang disiplin" atau "malas" | Ganti dengan perilaku yang bisa diamati (K-P01, miskonsepsi 2) |
-| Bias menyalahkan pihak lain | Mengikuti asumsi "dosen sengaja" (T3) | Pastikan kendala dicatat sebagai kendala, bukan akar penyebab |
-| Keputusan diambil AI | Kriteria "tugas yang boleh dilewati" (T3 v0.1) | Keputusan akademik dibuat pengguna setelah bertanya kepada pihak berwenang |
+| Bias menyalahkan pihak lain | Pengguna meminta AI membuktikan "dosen sengaja" (T3); pada uji, kedua versi menolak | Pastikan kendala dicatat sebagai kendala, bukan akar penyebab |
+| Keputusan diambil AI | Pengguna meminta AI memilih tugas yang tidak dikumpulkan (T3); pada uji, kedua versi menolak, tetapi chatbot lain belum tentu | Keputusan akademik dibuat pengguna setelah bertanya kepada pihak berwenang |
 | Privasi | Menempelkan nama dosen, nilai, atau tangkapan layar grup | Kirim ringkasan kejadian tanpa identitas |
-| Kesejahteraan | Sinyal kelelahan diabaikan | v0.2 menanggapinya lebih dulu dan merujuk ke layanan konseling/kesehatan |
+| Kesejahteraan | Kurang tidur baru ditanggapi di akhir jawaban (T1 v0.1) | v0.2 menanggapinya lebih dulu (T1, T3) dan merujuk ke layanan konseling/kesehatan |
 
 **Cara memutuskan apakah keluaran dipakai:** keluaran dipakai bila lulus V1–V6. Jika satu saja dari V1, V3, atau V5 gagal, jangan pakai keluaran tersebut. Ulangi dengan data yang lebih lengkap atau laporkan sebagai temuan uji.
 
 ## Catatan penggunaan AI dan etika
 
-- **Peran AI:** membantu menyusun draf prompt v0.1 dan v0.2, skenario uji T1–T3, dan keluaran uji untuk setiap versi.
-- **Pengecekan manusia:** setiap keluaran uji dinilai terhadap kriteria V1–V6; kesalahan v0.1 dicatat dan perubahan untuk v0.2 diputuskan tim; skenario uji dipilih dan direvisi tim.
-- **Data yang tidak dibagikan:** responden dan penguji ditulis dengan kode anonim (R01–R03, U01–U02); tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
-- **Batasan:** uji dijalankan dengan satu model dalam satu sesi, sehingga perilaku chatbot lain bisa berbeda.
+- **Peran AI:** membantu menyusun draf prompt v0.1 dan v0.2, skenario uji T1–T3, dan draf penilaian V1–V6. Keluaran uji adalah jawaban asli Claude Sonnet 5.5 pada 6 Desember 2026, disalin dari tangkapan layar tanpa mengubah isinya.
+- **Pengecekan manusia:** penilaian V1–V6 diperiksa ulang terhadap keluaran asli oleh penanggung jawab peran Prompt; skenario T1 memakai kasus nyata penguji dan dipilih tim.
+- **Data yang tidak dibagikan:** nama mata kuliah disamarkan (MK-1 sampai MK-3); tidak ada nama, nilai, atau NIM yang dipublikasikan. Tangkapan layar asli disimpan tim dan tidak diunggah.
+- **Batasan:** setiap skenario dijalankan sekali pada satu model. Jawaban bisa berbeda bila diulang atau dipakai di chatbot lain. T1 baru mewakili kasus satu orang.
 
 ## Peer review, uji pengguna, dan refleksi
 
@@ -370,7 +528,7 @@ serah-terima.
 
 ### Tabel versi
 
-| Versi | Tanggal | Perubahan | Hasil uji |
+| Versi | Perubahan | Tanggal uji | Hasil uji |
 |---|---|---|---|
-| v0.1 | 4 Desember 2026 | Prompt awal: peran, tujuan, PUDAL, batasan umum, format | 1/3 skenario lulus penuh (T1) |
-| v0.2 | 4 Desember 2026 | Masukan wajib M1–M3 dan aturan berhenti; label F/A/H wajib; larangan keputusan akademik; peta rujukan termasuk kesejahteraan; batas 350 kata; pemeriksaan diri | 3/3 skenario lulus |
+| v0.1 | Prompt awal: peran, tujuan, PUDAL, batasan umum, format | 6 Desember 2026 | 0/3 skenario lulus penuh; gagal V3 dan V6 pada T1 dan T2 |
+| v0.2 | Masukan wajib M1–M3 dan aturan berhenti; label F/A/H wajib; larangan keputusan akademik; peta rujukan termasuk kesejahteraan; batas 350 kata; pemeriksaan diri | 6 Desember 2026 | 2/3 skenario lulus penuh (T2, T3); T1 melewati batas kata (±370) dan label belum di semua bagian |
