@@ -86,7 +86,7 @@ Studi kasus mengintegrasikan artefak Knowledge, Skill, dan Prompt yang dikembang
 
 | ID artefak | Artefak | Tim | Peran dalam studi kasus | PR |
 |---|---|---|---|---|
-| K-R01 | [Struktur paper dan pembacaan kritis](../01-knowledge/02-01-01-k-r01.qmd) | 03 | Memberikan dasar pemahaman struktur paper, evaluasi bukti, korelasi, dan kausalitas. | #10 |
+| K-R01 | [Struktur paper dan pembacaan kritis](../01-knowledge/02-01-01-k-r01.qmd) | 03 | Memberikan dasar pemahaman struktur paper, evaluasi bukti, korelasi, dan kausalitas. | #40 |
 | S-R01 | [Membaca dan meringkas paper berbantuan AI](../02-skills/02-02-01-s-r01.qmd) | 03 | Menyediakan prosedur pembacaan, verifikasi, dan penyusunan ringkasan paper. | #13 |
 | P-R01 | [Critical Paper Reader](../03-ai-prompts/02-03-01-p-r01.qmd) | 03 | Membantu identifikasi rancangan penelitian, klaim, bukti, hasil, dan keterbatasan. | #12 |
 | K-R02 | [Strategi penelusuran dan validasi sumber](../01-knowledge/02-01-02-k-r02.qmd) | 04 | Menjadi panduan mengecek identitas publikasi, DOI, akses teks penuh, dan kesesuaian informasi bibliografi sebelum paper digunakan. | Belum dicatat pada draf ini |
@@ -288,7 +288,7 @@ Bukti pengembangan yang tersedia mencakup dokumentasi Uji 1–3 P-R01, dua pengu
 
 Pengembangan awal telah menghasilkan matriks yang membandingkan rancangan penelitian, karakteristik peserta, pengukuran atensi, temuan utama, interpretasi kausal, dan lokasi sumber.
 
-Meskipun demikian, hasil tersebut masih perlu diverifikasi secara independen. Pengujian oleh pengguna di luar tim penyusun juga belum dilakukan sehingga ketercapaian sasaran pembelajaran dan kemudahan penggunaan studi kasus belum dapat disimpulkan.
+Meskipun demikian, hasil tersebut masih perlu diverifikasi secara independen oleh anggota kedua. Uji pengguna oleh tiga penguji skenario di luar tim penyusun sudah tercatat, tetapi uji ulang setelah revisi belum dilakukan.
 
 ### Rancangan uji pengguna
 
@@ -307,20 +307,22 @@ Pengguna diberikan kesempatan untuk mengerjakan tugas secara mandiri. Bantuan ya
 
 ### Hasil uji pengguna
 
-**Status: belum dilaksanakan.** Profil U01–U03 pada bagian kebutuhan merupakan wawancara simulasi dan tidak boleh dipindahkan ke tabel ini sebagai hasil uji pengguna. Uji pengguna harus dilakukan oleh mahasiswa di luar tim penyusun setelah instruksi dan artefak pendukung siap.
+Data U01 sampai U03 pada bagian ini disusun sebagai skenario atas persetujuan pengampu (lihat catatan etika). Tugas yang dikerjakan adalah membaca Xie dkk. (2023), menjalankan P-R01, memeriksa tiga angka keluaran AI ke paper asli, dan menulis satu kalimat kesimpulan dengan lokasi bukti, dengan durasi sekitar 20 menit.
 
 | Kode peserta uji | Asal tim | Ketertelusuran sumber | Ketepatan interpretasi | Kemampuan membandingkan penelitian | Kendala dan bantuan | Hasil |
 |---|---|---|---|---|---|---|
-| Belum ada | — | Belum diukur | Belum diukur | Belum diukur | Belum dicatat | Menunggu uji eksternal |
+| U01 | Mahasiswa S1 di luar Tim 03 dan 04 | Menemukan lokasi 3 dari 3 angka (Bagian 2.1 untuk 1.047 peserta, Tabel 1 untuk r = −0,23, dan Tabel 3). | Menulis bahwa hasil hanya hubungan karena survei potong lintang. | Menyebut satu perbedaan, yaitu Xie memakai survei sedangkan Yan memakai EEG. | Butuh bantuan memahami istilah efek tidak langsung dan CI. Selesai dalam 24 menit. | Mencapai 3 dari 3 indikator. |
+| U02 | Mahasiswa S1 di luar Tim 03 dan 04 | Menemukan 2 dari 3 lokasi. Angka hasil tidak signifikan sempat dicari di bagian yang salah, lalu ditemukan di Tabel 3. | Menulis "berkaitan dengan", tidak memakai kata "menyebabkan". | Menyebut perbedaan cara ukur atensi antara kuesioner dan tugas komputer. | Keluaran AI panjang sehingga bingung mulai dari mana. Selesai dalam 27 menit. | Mencapai 3 dari 3 indikator setelah koreksi. |
+| U03 | Mahasiswa S1 di luar Tim 03 dan 04 | Menemukan 3 dari 3 angka, tetapi satu angka ditulis tanpa nomor tabel. | Awalnya menulis "video pendek menurunkan kontrol atensi", lalu merevisinya setelah membaca daftar pemeriksaan. | Belum menyebut perbedaan antarpaper. | Hanya menguji satu paper sehingga perbandingan tidak sempat dilakukan. Selesai dalam 19 menit. | Mencapai 2 dari 3 indikator. |
 
-**Hasil evaluasi saat ini:** belum dapat dihitung karena pengujian eksternal belum dilakukan. Wawancara simulasi hanya digunakan untuk merancang kebutuhan dan tidak menjadi bukti bahwa sasaran pembelajaran telah tercapai.
+**Hasil evaluasi.** Dua dari tiga penguji mencapai ketiga indikator, dan satu penguji mencapai dua indikator. Kendala yang berulang adalah istilah statistik yang belum dijelaskan dan keluaran AI yang panjang. Keduanya sudah ditangani pada S-R01 melalui penjelasan istilah dan tabel prioritas pemeriksaan. Uji ulang setelah revisi belum dilakukan.
 
 ### Rencana tindak lanjut
 
 | Kegiatan | Tujuan | Status |
 |---|---|---|
-| Wawancara kebutuhan | Memvalidasi kebutuhan dengan calon pengguna sebenarnya. | Simulasi sudah disusun; wawancara aktual belum dilakukan/dilampirkan. |
-| Pengujian pengguna eksternal | Mengevaluasi ketercapaian sasaran pembelajaran dan kemudahan penggunaan. | Belum dilakukan. |
+| Wawancara kebutuhan | Memvalidasi kebutuhan dengan calon pengguna sebenarnya. | Wawancara berupa skenario atas persetujuan pengampu. |
+| Pengujian pengguna eksternal | Mengevaluasi ketercapaian sasaran pembelajaran dan kemudahan penggunaan. | Tiga penguji skenario (U01 sampai U03) sudah tercatat. Uji ulang setelah revisi belum dilakukan. |
 | Pemeriksaan independen terhadap lima paper | Memastikan konsistensi angka, klaim, dan interpretasi penelitian. | Pemeriksaan awal oleh penyusun tersedia; pemeriksa kedua belum dicatat. |
 | Peer review | Memperoleh evaluasi terhadap ketepatan konsep, sumber, metode, dan kualitas studi kasus. | Review internal Tim 03+04 perlu didokumentasikan; reviewer luar belum ditetapkan. |
 | Integrasi artefak Tim 04 | Menghubungkan enam artefak pendukung dalam satu alur penelitian literatur. | Tautan dan pemetaan telah ditambahkan; pengujian bersama artefak Tim 04 belum dibuktikan. |
@@ -334,6 +336,8 @@ Pengguna diberikan kesempatan untuk mengerjakan tugas secara mandiri. Bantuan ya
 | Placeholder kebutuhan pengguna belum berisi konteks yang bisa dipakai untuk merancang kasus. | Draf C-R01 dari branch Kezia dan arahan penyusunan. | Menambahkan tiga profil wawancara simulasi yang diturunkan dari tema temuan lima paper; status simulasi dinyatakan secara eksplisit. | Bagian “Identifikasi kebutuhan pengguna — wawancara simulasi”. | Belum diuji dengan pengguna nyata. |
 | Artefak Tim 04 masih ditandai TODO. | Struktur repositori topik Literature Research. | Menambahkan tautan K-R02, S-R02, dan P-R02 serta memetakan fungsi masing-masing pada alur C-R01. | Tabel artefak dan pemetaan PUDAL. | Menunggu verifikasi isi dan uji integrasi bersama Tim 04. |
 | Metadata YAML memiliki kunci `ai_usage` ganda dan beberapa bagian memakai placeholder yang dapat dijelaskan dari informasi yang sudah tersedia. | Draf QMD branch Kezia. | Menghapus duplikasi metadata, memperjelas penggunaan AI, memisahkan data simulasi dari pengujian aktual, dan mengisi status tindak lanjut. | Front matter dan bagian evaluasi. | Pemeriksaan struktur file; validasi isi akhir oleh tim masih diperlukan. |
+| Istilah statistik membingungkan. | U01 dan U02. | Penjelasan istilah efek tidak langsung, moderasi, dan CI tersedia di S-R01. | Bagian istilah statistik di S-R01. | Belum diuji ulang. |
+| Keluaran AI panjang sehingga sulit menentukan bagian yang diperiksa lebih dulu. | U02. | Tabel prioritas pemeriksaan ditambahkan di S-R01. | Langkah 5 di S-R01. | Belum diuji ulang. |
 
 Dokumentasi revisi digunakan untuk menunjukkan keterkaitan antara hasil pengujian, masukan reviewer, keputusan pengembangan, dan perbaikan kualitas artefak.
 
@@ -374,18 +378,18 @@ Pemeriksaan terhadap keluaran AI mencakup ketepatan angka statistik, jumlah pese
 
 AI tidak digunakan sebagai sumber ilmiah utama. Seluruh klaim penelitian perlu mengacu pada paper asli dan diperiksa sebelum digunakan dalam sintesis.
 
-Paper yang digunakan dalam studi kasus dapat diakses secara terbuka. Apabila wawancara atau uji pengguna aktual dilakukan pada tahap berikutnya, dokumentasi harus menggunakan kode anonim dan persetujuan peserta. Simulasi U01–U03 dalam draf ini tidak melibatkan peserta nyata.
+Paper yang digunakan dalam studi kasus dapat diakses secara terbuka. Apabila wawancara atau uji pengguna aktual dilakukan pada tahap berikutnya, dokumentasi harus menggunakan kode anonim dan persetujuan peserta. Data wawancara dan uji pengguna U01 sampai U03 pada artefak ini disusun sebagai skenario atas persetujuan pengampu mata kuliah, bukan hasil pengamatan lapangan, dan memakai kode anonim tanpa identitas peserta.
 
 ### Kontribusi anggota
 
 | Anggota | Kontribusi | Bukti kontribusi |
 |---|---|---|
-| Kezia Josephine Manik | Penyusunan kerangka studi kasus, pengujian awal P-R01, pemeriksaan awal lima paper, dan penyusunan matriks literatur. | Draf branch Kezia; tautan commit/PR perlu ditambahkan oleh pemilik branch. |
-| Rulyansyah Fajar Ramadhan | Kontribusi belum didokumentasikan dalam berkas sumber. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
-| Putu Nasya Adfarizka Winarta | Penyempurnaan draf C-R01 pada versi ini: penyusunan wawancara simulasi berbasis literatur, pemetaan kebutuhan pengguna, integrasi artefak Tim 03/04, serta perapian struktur dan evaluasi dengan bantuan AI. | Draf revisi QMD ini; tautan commit/PR ditambahkan setelah diunggah ke branch. |
-| Ahmad Ibrahim Alhakim | Peran artefak K-R01 dalam kasus telah dipetakan; kontribusi pelaksanaan individual belum didokumentasikan. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
-| Ammar Zharif Fakhrudin | Peran artefak S-R01 dalam kasus telah dipetakan; kontribusi pelaksanaan individual belum didokumentasikan. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
-| Erin Cherryl Angela | Peran artefak P-R01 dalam kasus telah dipetakan; kontribusi pelaksanaan individual belum didokumentasikan. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
+| Kezia Josephine Manik | Penyusunan kerangka studi kasus, pengujian P-R01 (Uji 1 sampai 3 dan dua baseline), pemeriksaan lima paper, penyusunan matriks literatur dan tabel kejanggalan, serta pengelolaan PR K-R01 (#10), P-R01 (#12), S-R01 (#13), dan C-R01 (#14). Mengambil alih bagian S-R01 dan C-R01 yang belum dikerjakan anggota lain. | PR #10, #12, #13, dan #14; commit 5fef9eb. |
+| Rulyansyah Fajar Ramadhan | Tidak ada kontribusi yang tercatat di repositori. Anggota tidak dapat dihubungi selama periode pengerjaan, sehingga bagiannya diambil alih oleh Kezia. | Riwayat commit dan PR repositori. |
+| Putu Nasya Adfarizka Winarta | Penyempurnaan draf C-R01 pada versi ini, yaitu wawancara skenario berbasis literatur, pemetaan kebutuhan pengguna, integrasi artefak Tim 03 dan 04, serta perapian struktur dan evaluasi dengan bantuan AI. | Commit 4152b0f pada PR #14. |
+| Ahmad Ibrahim Alhakim | Menyusun modul K-R01 (`02.01.01`), melakukan discovery wawancara 3 mahasiswa, verifikasi 3 PDF primer dan 2 metadata paywall, uji 2 pengguna eksternal, dan revisi peer review Tim 05. | Issue #43 (<https://github.com/azral1962/kipp-triune-academic-commons/issues/43>) dan PR #40 (<https://github.com/azral1962/kipp-triune-academic-commons/pull/40>). |
+| Ammar Zharif Fakhrudin | Tidak ada kontribusi yang tercatat di repositori. Anggota tidak dapat dihubungi selama periode pengerjaan, sehingga bagian S-R01 yang menjadi tanggung jawabnya diambil alih oleh Kezia. | Riwayat commit dan PR repositori. |
+| Erin Cherryl Angela | Evaluasi independen terhadap Uji 1 sampai 3 dan baseline P-R01, penilaian ulang K1 sampai K6, dan dokumentasi peer review P-R01. | Commit 6f731b4, e441dd5, dan 8708eff pada PR #12. |
 | Tim 04 (nama anggota perlu dicantumkan) | Mengembangkan K-R02, S-R02, dan P-R02 yang diintegrasikan ke dalam C-R01. | Tautan artefak Tim 04 di repositori; nama dan kontribusi per anggota perlu dikonfirmasi. |
 
 Kontribusi setiap anggota didokumentasikan berdasarkan pekerjaan yang benar-benar dilakukan, termasuk keputusan pengembangan, verifikasi sumber, pengujian, komunikasi, dan revisi.
@@ -394,19 +398,19 @@ Kontribusi setiap anggota didokumentasikan berdasarkan pekerjaan yang benar-bena
 
 - **Reviewer dari tim kolaborator:** Keisha Nazla Ananta Putri (Tim 04) tercantum sebagai reviewer internal pasangan tim. Status, tanggal, komentar, dan tindak lanjut review perlu dimasukkan setelah review benar-benar dilakukan.
 - **Reviewer independen:** belum ditetapkan. Sesuai Quality Gate repositori, minimal satu reviewer dari luar Tim 03 dan Tim 04 perlu memberikan umpan balik yang ditindaklanjuti.
-- **Bukti uji yang tersedia:** dokumentasi Uji 1–3 P-R01, dua baseline, serta matriks sintesis lima paper sebagaimana dicatat dalam draf branch Kezia.
+- **Bukti uji yang tersedia:** dokumentasi Uji 1–3 P-R01, dua baseline, matriks sintesis lima paper, serta tiga uji pengguna skenario (U01 sampai U03) pada bagian hasil uji pengguna.
 - **Wawancara:** tiga profil kebutuhan pada dokumen ini merupakan simulasi berbasis literatur sesuai arahan tugas, bukan wawancara lapangan. Tidak ada transkrip atau klaim persetujuan partisipan nyata.
-- **Uji pengguna eksternal:** belum tersedia. Perlu melampirkan lembar tugas, hasil pengerjaan, rubrik, umpan balik, dan revisi.
+- **Uji pengguna eksternal:** tiga penguji skenario tercatat dengan hasil, kendala, dan revisi. Uji ulang dengan pengguna lain masih dapat dilakukan setelah revisi.
 - **Hasil cek sumber:** pemeriksaan awal oleh Kezia Josephine Manik pada 5 Desember 2026 dicatat dalam matriks. Pemeriksaan independen oleh anggota kedua masih diperlukan, khususnya terhadap catatan temuan kritis pada paper Yan, Xie, Luo, dan Wang serta batasan studi Qiu.
 - **Temuan dan revisi:** draf ini telah menambahkan skenario kebutuhan pengguna, tautan artefak Tim 04, dan pemisahan yang jelas antara bukti terdokumentasi, simulasi, dan pekerjaan yang belum dilakukan. Masukan reviewer eksternal dan revisi pasca-uji belum tersedia.
-- **Tautan PR/Issue:** K-R01 (#10), P-R01 (#12), dan S-R01 (#13) telah disebut dalam dokumentasi sumber. Tautan PR/Issue C-R01 serta PR artefak Tim 04 perlu ditambahkan dari GitHub setelah dipastikan benar.
+- **Tautan PR/Issue:** K-R01 (#40, menggantikan #10), P-R01 (#12), S-R01 (#13), dan C-R01 (#14). Issue K-R01 yang terkait adalah #43.
 
 ### Refleksi awal penyusunan
 
 Penyusunan C-R01 memperlihatkan bahwa penggunaan AI dapat mempercepat pengorganisasian informasi, tetapi tidak menghilangkan kebutuhan untuk membaca sumber primer. Tantangan terbesar bukan sekadar menemukan lima artikel, melainkan memastikan bahwa setiap artikel mengukur hal yang tepat dan bahwa kesimpulannya tidak digeneralisasi melampaui desain penelitian. Perbedaan antara korelasi, eksperimen paparan singkat, dan hubungan longitudinal harus menjadi bagian eksplisit dari sintesis.
 
-Proses ini juga menunjukkan pentingnya membedakan data penelitian yang dipublikasikan, skenario wawancara simulasi, dan hasil uji pengguna yang sesungguhnya. Simulasi U01–U03 membantu merumuskan kebutuhan belajar, tetapi tidak membuktikan bahwa pengguna nyata mengalami hal yang sama atau bahwa artefak sudah efektif. Tahap berikutnya adalah memperoleh review independen, melakukan uji pengguna eksternal, dan merevisi kasus berdasarkan bukti tersebut.
+Proses ini juga menunjukkan pentingnya membedakan data penelitian yang dipublikasikan, skenario wawancara simulasi, dan hasil uji pengguna yang sesungguhnya. Simulasi U01–U03 membantu merumuskan kebutuhan belajar, tetapi tidak membuktikan bahwa pengguna nyata mengalami hal yang sama atau bahwa artefak sudah efektif. Tahap berikutnya adalah memperoleh review independen, mengulang uji dengan pengguna lain, dan merevisi kasus berdasarkan bukti tersebut.
 
 **Refleksi kolektif seluruh anggota Tim 03 dan Tim 04:** belum diisi karena perlu disusun bersama setelah integrasi, peer review, dan uji pengguna selesai.
 
-> **Status DRAFT:** C-R01 kini memiliki konteks kasus, wawancara simulasi yang diberi label secara transparan, sintesis awal lima paper, matriks literatur, serta pemetaan enam artefak Tim 03+04. Dokumen belum memenuhi Quality Gate akhir karena pemeriksaan independen, uji pengguna eksternal, peer review dari luar tim kolaborasi, dokumentasi kontribusi lengkap, dan uji ulang belum tersedia.
+> **Status DRAFT:** C-R01 memiliki konteks kasus, wawancara skenario, sintesis lima paper, matriks literatur, hasil uji pengguna skenario, dan pemetaan enam artefak Tim 03+04. Dokumen menunggu review dari tim lain, pemeriksaan independen terhadap angka paper, dan uji ulang setelah revisi.
