@@ -38,7 +38,7 @@ Praktikum ini disusun untuk Sesi 2 tahap Decide pada [Alur Belajar Tema 03](../.
 **Aturan data aman:**
 
 - Gunakan topik, pertanyaan penelitian, dan catatan milik sendiri.
-- Jangan memasukkan draf riset rahasia, data pribadi responden wawancara, atau dokumen berhak cipta penuh ke layanan AI saat menguji outline.
+- Jangan memasukkan draft riset rahasia, data pribadi responden wawancara, atau dokumen berhak cipta penuh ke layanan AI saat menguji outline.
 
 ## Prosedur praktikum
 
@@ -58,7 +58,7 @@ Ikuti aturan utama Tema 03, yaitu **kerjakan Langkah 1 sampai 5 tanpa bantuan AI
 
 4. **Petakan rencana bukti dan cek ketersediaan sumber (7 menit)**
    Buat tabel sederhana yang memasangkan setiap klaim dengan jenis bukti yang dibutuhkan, misalnya artikel jurnal, data survei, atau pedoman resmi. Lakukan pencarian singkat di Google Scholar atau portal kampus untuk memastikan sumbernya benar-benar ada dan bisa diakses. Jangan menuliskan nama referensi dari ingatan atau tebakan.
-   *Tanda berhasil:* setiap klaim faktual atau empiris memiliki minimal satu rencana sumber nyata yang siap dibaca lebih lanjut saat menyusun draf.
+   *Tanda berhasil:* setiap klaim faktual atau empiris memiliki minimal satu rencana sumber nyata yang siap dibaca lebih lanjut saat menyusun draft.
 
 5. **Susun Outline v1 lengkap dengan kalimat inti tiap bagian (10 menit)**
    Rangkai hasil langkah 1 sampai 4 menjadi kerangka berurutan yang terdiri dari Pendahuluan, Tesis, Argumen 1, Argumen 2, Argumen 3, Argumen Tandingan, serta Sintesis dan Kesimpulan. Pada setiap bagian, tuliskan 1 kalimat inti (*topic sentence*) dan poin bukti yang akan dipakai. Simpan hasil akhir tahap ini sebagai **`Outline v1`**.
@@ -88,7 +88,7 @@ Contoh berikut mempraktikkan Langkah 1 sampai 6 pada satu topik esai pendek seki
 | --- | --- | --- | --- |
 | Pendahuluan | Generative AI makin sering dipakai mahasiswa, tetapi batas pemakaiannya di kelas masih belum seragam. | Tanpa kriteria berbasis tujuan belajar, aturan mudah menjadi terlalu longgar atau terlalu kaku. | Pedoman kebijakan pendidikan AI (Miao dan Holmes, UNESCO 2023) |
 | Argumen 1 | Jawaban instan dari AI berisiko mengurangi latihan mengingat dan bernalar pada tugas pembelajaran. | Penguasaan konsep butuh upaya aktif mahasiswa untuk mengambil kembali dan menyusun gagasannya sendiri. | Riset *retrieval practice* (Roediger dan Karpicke, 2006) |
-| Argumen 2 | Efisiensi produksi draf dengan AI tidak otomatis menunjukkan peningkatan kemampuan menulis mandiri. | Draf yang terlihat rapi bisa menyembunyikan kekeliruan sumber atau analisis jika mahasiswa berhenti di keluaran pertama. | Temuan jejak revisi dan survei pada studi kasus `C-W01` |
+| Argumen 2 | Efisiensi produksi draft dengan AI tidak otomatis menunjukkan peningkatan kemampuan menulis mandiri. | Draft yang terlihat rapi bisa menyembunyikan kekeliruan sumber atau analisis jika mahasiswa berhenti di keluaran pertama. | Temuan jejak revisi dan survei pada studi kasus `C-W01` |
 | Argumen 3 | Pembagian peran AI yang proporsional membantu pekerjaan teknis tanpa mengambil alih tanggung jawab intelektual. | Jika AI dipakai sebagai pengkritik struktur dan pemeriksa format, kendali argumen tetap berada di tangan mahasiswa. | Kerangka batas tugas dan atribusi AI (`K-W02` dan panduan UNESCO 2023) |
 | Argumen Tandingan | Sebagian pihak menilai pembatasan AI menyulitkan mahasiswa yang kesulitan memulai tulisan atau terkendala bahasa. | Keberatan ini masuk akal, sehingga solusinya bukan larangan total, melainkan bantuan bertahap (*scaffolding*) dengan uji pemahaman mandiri. | Pembahasan pendekatan berpusat pada manusia (Miao dan Holmes, 2023) |
 | Sintesis | Aturan penggunaan AI di perkuliahan sebaiknya mengikat jenis bantuan pada tujuan belajar dan mewajibkan verifikasi manusia. | Kembali menjawab pertanyaan penelitian secara proporsional berdasarkan seluruh bukti yang dibahas. | Ringkasan integrasi Argumen 1 sampai 3 dan tanggapan argumen tandingan |
@@ -103,12 +103,12 @@ Contoh berikut mempraktikkan Langkah 1 sampai 6 pada satu topik esai pendek seki
 > - Pertanyaan penelitian dan kalimat tesis sementara.
 >
 > **2. Argumen 1: Tugas latihan penalaran tetap membutuhkan usaha kognitif mahasiswa**
-> - Kalimat inti: Meminta AI langsung menghasilkan draf penuh memotong proses latihan berpikir yang menjadi tujuan utama tugas.
+> - Kalimat inti: Meminta AI langsung menghasilkan draft penuh memotong proses latihan berpikir yang menjadi tujuan utama tugas.
 > - Rencana bukti: prinsip *retrieval practice* (Roediger dan Karpicke, 2006).
 >
-> **3. Argumen 2: Kualitas draf instan berbeda dengan kemampuan menulis mandiri**
-> - Kalimat inti: Draf buatan AI sering tampak meyakinkan di permukaan, padahal masih dapat menyimpan kesalahan sumber dan analisis data.
-> - Rencana bukti: contoh 9 kesalahan yang ditemukan lewat verifikasi draf pada kasus `C-W01`.
+> **3. Argumen 2: Kualitas draft instan berbeda dengan kemampuan menulis mandiri**
+> - Kalimat inti: Draft buatan AI sering tampak meyakinkan di permukaan, padahal masih dapat menyimpan kesalahan sumber dan analisis data.
+> - Rencana bukti: contoh 9 kesalahan yang ditemukan lewat verifikasi draft pada kasus `C-W01`.
 >
 > **4. Argumen 3: Bantuan AI perlu disesuaikan dengan jenis pekerjaan akademik**
 > - Kalimat inti: AI lebih aman dipakai sebagai pelatih yang bertanya balik pada tahap outline dan revisi, sementara pemeriksaan sumber tetap dikerjakan mahasiswa.
@@ -128,12 +128,12 @@ Setelah `Outline v1` diuji ulang dengan pendekatan pelatih outline, berikut cont
 
 | Masukan yang muncul saat uji outline | Keputusan | Alasan manusia |
 | --- | --- | --- |
-| Bagian Argumen 1 dan Argumen 2 berisiko terasa mirip jika keduanya sama-sama menyoroti dampak ketergantungan AI. | **Diterima** | Pada `Outline v2`, fokus keduanya dipisahkan tegas. Argumen 1 khusus membahas proses belajar (latihan mengingat dan bernalar), sedangkan Argumen 2 khusus membahas mutu hasil tulisan (kesalahan tersembunyi pada draf AI). |
+| Bagian Argumen 1 dan Argumen 2 berisiko terasa mirip jika keduanya sama-sama menyoroti dampak ketergantungan AI. | **Diterima** | Pada `Outline v2`, fokus keduanya dipisahkan tegas. Argumen 1 khusus membahas proses belajar (latihan mengingat dan bernalar), sedangkan Argumen 2 khusus membahas mutu hasil tulisan (kesalahan tersembunyi pada draft AI). |
 | Usulan menambahkan subbab "Sejarah perkembangan AI sejak tahun 1950 sampai model bahasa modern" di bagian Pendahuluan. | **Ditolak** | Subbab sejarah tidak menjawab pertanyaan penelitian dan hanya memakan jatah kata untuk esai pendek 1.000 kata. |
 
 ## Troubleshooting dan verifikasi
 
-**Checklist kondisi berhasil sebelum lanjut menulis draf:**
+**Checklist kondisi berhasil sebelum lanjut menulis draft:**
 
 - [ ] Pertanyaan penelitian sudah spesifik dan dapat diperdebatkan.
 - [ ] Terdapat 1 kalimat tesis yang tegas dan langsung menjawab pertanyaan penelitian.
@@ -216,9 +216,9 @@ Referensi yang dipakai sebagai acuan kerangka argumentasi dan contoh dalam prakt
     4. *Skor rubrik mandiri:* total 15 dari 16 (Fokus pertanyaan dan tesis 4, Struktur klaim dan penalaran 4, Kelayakan rencana bukti 3 karena satu sumber masih perlu dicek teks lengkapnya, Argumen tandingan dan kemandirian 4).
   - **Bagian yang sempat membingungkan:** pada awal Langkah 3, penguji sempat bingung membedakan kolom "penalaran penghubung" dengan kolom "rencana bukti" di Langkah 4 sehingga hampir memasukkan nama jurnal di kedua bagian sekaligus.
 - **Temuan dan revisi:**
-  - Dari uji internal, fokus Argumen 1 (proses belajar) dan Argumen 2 (mutu draf) dipisahkan agar tidak tumpang tindih.
+  - Dari uji internal, fokus Argumen 1 (proses belajar) dan Argumen 2 (mutu draft) dipisahkan agar tidak tumpang tindih.
   - Dari uji pengguna bersama Ruly, ditambahkan penegasan pada Langkah 3 agar pengguna menuliskan alasan logis terlebih dahulu tanpa mencantumkan judul jurnal sebelum masuk ke pencarian sumber pada Langkah 4.
   - Revisi lanjutan akan dikerjakan pada branch yang sama setelah komentar review dari Lando masuk di Pull Request.
 - **Tautan PR/Issue:** diajukan melalui branch `tim-05/S-W01-outline-penelitian` ke repositori `azral1962/kipp-triune-academic-commons` (nomor Pull Request akan diperbarui segera setelah PR dibuka).
 
-> **Status DRAFT:** draf praktikum `S-W01` telah dilengkapi bukti uji pengguna lintas tema dan selaras dengan Alur Belajar Tema 03, menunggu review dari Tim 06 pada Pull Request sebelum status diubah menjadi `reviewed`.
+> **Status DRAFT:** draft praktikum `S-W01` telah dilengkapi bukti uji pengguna lintas tema dan selaras dengan Alur Belajar Tema 03, menunggu review dari Tim 06 pada Pull Request sebelum status diubah menjadi `reviewed`.
