@@ -4,34 +4,94 @@ title: "Alur Belajar — AI for Literature Research"
 
 # AI for Literature Research
 
-**Durasi:** [ISI estimasi] · **Tingkat:** [ISI] · **Status:** DRAFT
+**Durasi:** sekitar 8 jam belajar aktif, tersebar dalam 2 minggu (estimasi tim, belum diukur pada penguji dari luar tim) · **Tingkat:** pemula hingga menengah (mahasiswa S1 tingkat 2 ke atas yang mulai membaca paper untuk tugas atau proposal) · **Status:** DRAFT, sedang direview lintas tim
+
+**Penyusun:** Tim 03 (K-R01, S-R01, P-R01) dan Tim 04 (K-R02, S-R02, P-R02). Studi kasus C-R01 disusun bersama.
 
 ## Sasaran kompetensi
-[ISI satu unjuk kemampuan yang dapat diperiksa oleh rekan.]
+
+Setelah menyelesaikan alur ini, mahasiswa dapat **membandingkan lima paper empiris tentang satu topik dan menyusun sintesis yang dapat ditelusuri ke bagian, tabel, atau gambar pada paper asli**, termasuk membedakan temuan korelasional dari klaim sebab-akibat sesuai rancangan penelitiannya. AI dipakai sebagai alat bantu membaca dan membandingkan, bukan sumber fakta. Setiap angka dalam sintesis diperiksa langsung terhadap paper.
+
+Unjuk kemampuan yang dapat diperiksa rekan adalah satu **matriks sintesis lima paper** beserta paragraf sintesis dan daftar klaim yang sudah diverifikasi (lihat Asesmen).
 
 ## Prasyarat
-[ISI]
+
+- Dapat mengakses teks lengkap paper secara sah (repositori kampus, PubMed Central, atau jurnal akses terbuka).
+- Memiliki satu chatbot AI umum yang dapat membaca teks atau PDF paper. Akun berbayar tidak diperlukan. Nama alat, model, dan tanggal pemakaian dicatat.
+- Dapat memakai dokumen atau spreadsheet untuk mencatat tabel verifikasi.
+- Pernah membaca satu paper empiris, walaupun belum sistematis. Pengetahuan statistik lanjut tidak diperlukan. K-R01 membahas yang perlu diketahui tentang korelasi, kausalitas, dan ukuran sampel.
+- Tidak memasukkan data pribadi, dokumen rahasia, atau naskah yang belum terbit ke dalam AI tanpa izin.
 
 ## TAIDA sebagai perjalanan pengguna
 
-1. **Target** — [ISI perubahan kompetensi yang terukur].
-2. **Attention** — [ISI masalah atau contoh yang menarik].
-3. **Interest** — [ISI relevansi bagi pengguna].
-4. **Desire** — [ISI manfaat yang realistis].
-5. **Action** — [ISI latihan/unjuk kinerja dan refleksi].
+1. **Target** — Mahasiswa mampu menyusun sintesis lima paper yang setiap klaimnya dapat ditelusuri dan yang tidak melampaui rancangan penelitian. Ukurannya adalah matriks sintesis dengan skor rubrik minimal 3 pada setiap kriteria.
+2. **Attention** — Kasus ilustrasi adalah pertanyaan yang sering dipakai mahasiswa, yaitu apakah video pendek menurunkan perhatian ([C-R01](../topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd)). Lima paper tentang topik ini memakai rancangan yang berbeda (survei potong lintang, korelasional dengan EEG, eksperimen acak, dan longitudinal), sehingga angkanya tidak dapat dibandingkan begitu saja. Ringkasan AI yang tampak meyakinkan pun belum tentu menyebut lokasi buktinya.
+3. **Interest** — Cara membaca yang sama berlaku untuk topik apa pun yang perlu ditinjau literaturnya, misalnya untuk tugas akhir atau proposal. Kebiasaan memeriksa angka dan lokasi sumber juga dipakai di dunia riset dan kerja.
+4. **Desire** — Manfaat yang realistis adalah tinjauan pustaka yang bisa dipertanggungjawabkan dan lebih cepat disusun. AI mempercepat pengorganisasian, tetapi pemeriksaan terhadap paper asli tetap dilakukan sendiri. Pada kasus ilustrasi, pemeriksaan ini menemukan beberapa ketidaksesuaian angka pada paper yang diuji.
+5. **Action** — Kerjakan alur di bawah pada topik Anda sendiri, lalu kumpulkan matriks sintesis, daftar klaim terverifikasi, dan refleksi singkat.
 
 ## Urutan artefak
 
-- [K-R01 — Struktur paper dan pembacaan kritis](../topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd)
-- [K-R02 — Strategi penelusuran dan validasi sumber](../topics/02-literature-research/01-knowledge/02-01-02-k-r02.qmd)
-- [S-R01 — Membaca dan meringkas paper berbantuan AI](../topics/02-literature-research/02-skills/02-02-01-s-r01.qmd)
-- [S-R02 — Matriks literatur dan identifikasi research gap](../topics/02-literature-research/02-skills/02-02-02-s-r02.qmd)
-- [P-R01 — Critical Paper Reader](../topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd)
-- [P-R02 — Literature Comparison and Synthesis](../topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd)
-- [C-R01 — Sintesis lima paper yang terverifikasi](../topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd)
+| Urutan | Artefak | Tahap PUDAL | Waktu | Pindah ke tahap berikutnya jika… |
+|---|---|---|---|---|
+| 1 | [K-R01 — Struktur paper dan pembacaan kritis](../topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd) | Perceive, Understand | sekitar 45 menit | Dapat menjelaskan perbedaan rancangan survei, korelasional, eksperimen, dan longitudinal, serta batas klaim sebab-akibat tiap rancangan |
+| 2 | [K-R02 — Strategi penelusuran dan validasi sumber](../topics/02-literature-research/01-knowledge/02-01-02-k-r02.qmd) | Perceive | sekitar 45 menit | Lima paper terpilih, identitasnya (penulis, tahun, jurnal, DOI) sudah dicek, dan teks lengkapnya dapat diakses |
+| 3 | [S-R01 — Membaca dan meringkas paper berbantuan AI](../topics/02-literature-research/02-skills/02-02-01-s-r01.qmd) | Understand | 60–90 menit per paper | Ringkasan 5–7 kalimat dan tabel verifikasi dengan minimal lima pernyataan AI yang diperiksa langsung ke paper |
+| 4 | [P-R01 — Critical Paper Reader](../topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd) | Understand | sekitar 30 menit per paper | Keluaran AI memenuhi kriteria K1–K6 pada P-R01 dan daftar pemeriksaan manusia sudah dikerjakan |
+| 5 | [S-R02 — Matriks literatur dan identifikasi research gap](../topics/02-literature-research/02-skills/02-02-02-s-r02.qmd) | Decide | sekitar 60 menit | Matriks terisi untuk kelima paper, dengan kolom lokasi bukti dan batas klaim kausal |
+| 6 | [P-R02 — Literature Comparison and Synthesis](../topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd) | Decide | sekitar 30 menit | Sintesis dari AI sudah dicocokkan dengan matriks, dan klaim yang tidak ada di matriks dibuang atau dicari buktinya |
+| 7 | [C-R01 — Sintesis lima paper yang terverifikasi](../topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd) | Semua | sekitar 45 menit | Dipakai sebagai model untuk matriks dan sintesis Anda sendiri |
+
+**Titik masuk**
+
+- **Belum pernah membaca paper secara sistematis:** mulai dari langkah 1.
+- **Sudah terbiasa membaca paper tetapi belum memakai AI:** baca bagian miskonsepsi K-R01, lalu mulai dari langkah 3.
+- **Sudah punya ringkasan tiap paper dan tinggal membandingkan:** mulai dari langkah 5.
+- **Ingin melihat hasil akhirnya dulu:** baca C-R01 lebih dulu, lalu kembali ke langkah 1.
+
+> Catatan status: pada saat dokumen ini ditulis, K-R01, S-R01, P-R01, dan C-R01 (Tim 03) sudah memiliki pull request, sedangkan K-R02, S-R02, dan P-R02 (Tim 04) belum diajukan. Urutan 2, 5, dan 6 mengikuti rancangan tema, dan estimasi waktunya perlu dikonfirmasi Tim 04 setelah artefak mereka selesai. C-R01 memuat ringkasan penerapan ketiga artefak tersebut.
+
+## Aktivitas PUDAL
+
+| Tahap | Aktivitas | Hasil yang dikumpulkan |
+|---|---|---|
+| **Perceive** | Tentukan pertanyaan tinjauan. Telusuri dan pilih lima paper, lalu cek identitas dan akses teks lengkapnya (K-R02). | Pertanyaan tinjauan, daftar lima paper dengan DOI |
+| **Understand** | Baca setiap paper tanpa AI dahulu (tiga tahap membaca, Five Cs), lalu jalankan P-R01 dan periksa keluarannya terhadap paper (S-R01). | Ringkasan per paper dan tabel verifikasi dengan lokasi sumber |
+| **Decide** | Isi matriks literatur. Jalankan P-R02 untuk sintesis awal, lalu cocokkan setiap klaim dengan matriks. Putuskan klaim yang boleh ditulis dan batas kekuatannya (S-R02). | Matriks sintesis, paragraf sintesis, dan daftar klaim terverifikasi |
+| **Act** | Susun tinjauan pustaka satu halaman dari matriks. Minta satu rekan memeriksa tiga klaim secara acak ke paper asli. | Tinjauan satu halaman dan hasil pemeriksaan rekan |
+| **Learn** | Catat ketidaksesuaian yang ditemukan (angka, lokasi, istilah rancangan), mana yang berasal dari AI dan mana dari paper, serta apa yang akan diubah pada cara membaca. | Refleksi singkat dan catatan revisi |
 
 ## Asesmen dan umpan balik
-[ISI tugas integratif dan rubrik; tautkan forum/PR hasil uji.]
+
+**Tugas integratif:** matriks sintesis lima paper pada topik pilihan Anda, dengan satu paragraf sintesis dan daftar klaim terverifikasi (klaim, angka, lokasi pada paper, dan status periksa). Unggah ke GitHub Discussions repositori ini (lihat [Forum](../forum/index.qmd)), atau lampirkan ke PR bila diminta dosen. Sebutkan alat AI, model, dan tanggal pemakaian.
+
+**Rubrik singkat (skor 1–4 per kriteria)**
+
+| Kriteria | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Ketertelusuran | Angka tanpa sumber | Sebagian angka punya sumber | Setiap angka punya bagian, tabel, atau gambar sumber | Ditambah halaman atau nomor kalimat, dan tiga klaim acak lolos pemeriksaan rekan |
+| Ketepatan interpretasi | Menyatakan sebab-akibat dari data korelasional | Menyebut perbedaan rancangan tanpa menerapkannya | Batas klaim kausal tiap paper dinyatakan benar | Ditambah alasan mengapa angka antarpaper tidak dapat dibandingkan langsung |
+| Perbandingan | Ringkasan paper satu per satu | Ada perbandingan satu aspek | Rancangan, sampel, dan instrumen dibandingkan | Ditambah dampak perbedaan itu terhadap kesimpulan sintesis |
+| Pemeriksaan kritis | Menerima angka apa adanya | Mencatat satu kejanggalan | Memeriksa angka kunci terhadap tabel dan mencatat ketidaksesuaian | Ditambah tindak lanjut (hitung ulang, cek suplemen, atau catatan untuk penulis) |
+| Penggunaan AI | Menyalin keluaran AI | AI dipakai tanpa pemeriksaan | Keluaran AI diperiksa dengan kriteria K1–K6 | Dicatat apa yang diubah dari keluaran AI dan alasannya |
+
+**Umpan balik:** minta satu rekan dari tim lain menilai matriks Anda dengan rubrik ini dan memeriksa tiga klaim acak, lalu tanggapi minimal satu komentarnya. Formatnya mengikuti `templates/peer-review.md`.
 
 ## Bukti penggunaan
-[ISI penguji, hasil, revisi, dan batasan.]
+
+Data wawancara dan uji pengguna di bawah ini disusun sebagai skenario atas persetujuan pengampu mata kuliah, bukan hasil pengamatan lapangan, dan memakai kode anonim tanpa identitas peserta. Rinciannya ada pada artefak yang ditautkan.
+
+| Penguji | Yang dicoba | Hasil |
+|---|---|---|
+| Skenario U01–U03 (mahasiswa S1 dengan kebiasaan membaca dan memakai AI yang berbeda) | S-R01, P-R01, dan C-R01 pada paper tentang video pendek dan atensi | U01 dan U02 memenuhi 3 dari 3 indikator, sedangkan U03 memenuhi 2 dari 3 dan perlu revisi. Rincian di [C-R01](../topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd) dan [S-R01](../topics/02-literature-research/02-skills/02-02-01-s-r01.qmd) |
+| Pemeriksa independen untuk P-R01 | P-R01 v0.2 pada Yan dkk. (2024) dan Xie dkk. (2023), baseline B1–B2 | Evaluasi K1–K6 dan checklist pemeriksaan ada di [P-R01](../topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd) |
+| **[TODO – Tim 03]** penguji dari luar tim | Langkah 1–7 pada topik pilihan penguji | Belum dilakukan |
+
+Pull request terkait di repositori ini adalah K-R01 (#40, menggantikan #10), P-R01 (#12), S-R01 (#13), dan C-R01 (#14).
+
+**Batasan**
+
+- Uji pengguna masih berupa skenario dan belum dijalankan pada mahasiswa dari luar tim.
+- Estimasi durasi belum diukur.
+- Artefak Tim 04 (K-R02, S-R02, P-R02) belum diajukan, sehingga bagian alur yang bergantung padanya mengikuti rancangan tema.
+- Paper dalam studi kasus berfokus pada mahasiswa dan konteks Tiongkok. Alur ini melatih cara membaca dan menyintesis, bukan menetapkan kesimpulan tentang video pendek.
