@@ -129,6 +129,6 @@ Codex membantu menyusun prompt, contoh sintetis, kriteria uji, dan penilaian awa
 
 - Review lintas tim dan uji pengguna belum dilakukan. Saat uji pengguna, minta seorang mahasiswa menjalankan tutor pada soal latihan dan menjelaskan penyebut dengan kata-katanya sendiri. Catat petunjuk yang membantu dan bagian yang membingungkan.
 - Bawa uji 2 ke review. Minta reviewer memeriksa kelompok yang muncul setelah kata *jika* dalam peluang yang diminta, lalu bandingkan respons tutor dengan hitungan acuan sebelum memakai petunjuknya.
-- Tautan PR: [#24](https://github.com/justbanu/kipp-triune-academic-commons/pull/24). Temuan reviewer, revisi, dan hasil uji ulang dicatat setelah review.
+- Tautan PR: [#24](https://github.com/azral1962/kipp-triune-academic-commons/pull/24). Temuan reviewer, revisi, dan hasil uji ulang dicatat setelah review.
 
 **Status draf.** Tutor v0.4 lulus empat uji lokal serta uji 2 dan 4 di Gemini web berdasarkan kriteria tiap skenario. Review lintas tim dan uji pengguna masih menunggu pelaksanaan.
