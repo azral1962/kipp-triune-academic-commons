@@ -7,7 +7,7 @@ theme: "research"
 owner: "Tim 03"
 priority: P1
 status: draft
-ai_usage: "AI digunakan dalam penyusunan prompt, pelaksanaan pengujian awal, dan penyempurnaan materi. Hasil pengujian masih memerlukan verifikasi dan evaluasi independen oleh tim."
+ai_usage: "AI digunakan dalam penyusunan prompt, pelaksanaan pengujian awal, dan penyempurnaan materi. Erin melakukan pemeriksaan independen terhadap paper asli dan keluaran pengujian yang terdokumentasi; peer review dan uji pengguna eksternal tetap belum dilakukan."
 ---
 
 ## Tujuan, pengguna, dan batasan
@@ -359,7 +359,7 @@ Keluaran ulang menolak membuktikan klaim kausal karena desainnya korelasional da
 |---|---|---|---|
 | v0.1 | 5 Desember 2026 | Penyusunan instruksi awal (tujuh aturan), format keluaran, batasan penggunaan, dan kriteria pengujian. | Diuji awal oleh Claude. Hasil tidak dipakai karena tidak independen. |
 | v0.2 | 5 Desember 2026 | Penambahan aturan 8 dan 9 (menolak permintaan yang melebihi bukti dan meminta bagian tambahan), struktur PERAN dan KONTEKS, serta format verifikasi pengguna. | Diuji pada Uji 1, 2, 3 dan baseline B1, B2. Pada Uji 3 daftar pemeriksaan kini rinci, dibandingkan hasil v0.1 yang belum lengkap. |
-| [TODO] | [TODO] | Revisi berdasarkan peer review dan uji pengguna di luar penyusun. | [TODO] |
+| v0.3 (rencana) | 6 Desember 2026 | Memperjelas evaluasi independen Erin, menambahkan catatan verifikasi K1–K6 dan batas validasi. Revisi substantif berikutnya menunggu peer review dan uji pengguna. | Dokumentasi evaluasi Erin selesai; belum menjadi versi final setelah peer review. |
 
 ## Risiko dan pemeriksaan manusia
 
@@ -425,16 +425,74 @@ AI tidak digunakan sebagai sumber akademik utama. Seluruh informasi penelitian, 
 
 **Kontribusi penyusunan awal (Kezia Josephine Manik):** Menyusun draf awal prompt bersama Claude, memperbaiki struktur instruksi dan dokumentasi bersama ChatGPT, memilih paper Yan dkk. dan Xie dkk. untuk pengujian, menjalankan Uji 1, Uji 2, Uji 3, serta baseline B1 dan B2 pada Claude Sonnet 5.5 (High), mengulang B2 setelah menemukan bahwa percobaan pertama memakai pencarian web, dan memeriksa langsung Tabel 3, bagian 2.1, serta pernyataan etika pada paper Xie. Pencocokan angka pada paper Yan dilakukan dengan bantuan Claude.
 
-**Kontribusi penanggung jawab artefak (Erin Cherryl Angela):** **[TODO – Erin]** Dokumentasikan pengembangan prompt, pengujian mandiri, verifikasi keluaran, evaluasi baseline, serta revisi berdasarkan hasil pengujian.
+**Kontribusi penanggung jawab artefak (Erin Cherryl Angela):** Melakukan pemeriksaan independen terhadap paper asli dan keluaran pengujian yang terdokumentasi; meninjau kesesuaian angka, klaim, lokasi sumber, hasil signifikan dan tidak signifikan, interpretasi korelasional/kausal, serta batasan input; menyusun evaluasi K1–K6 dan catatan perbaikan berdasarkan bukti uji Uji 1, Uji 2, Uji 3, B1, dan B2. Pemeriksaan ini merupakan evaluasi dokumentasi yang tersedia, bukan pengulangan seluruh prompt di sesi baru.
+
+## Evaluasi independen Erin
+
+**Pemeriksa:** Erin Cherryl Angela  
+**Tanggal pemeriksaan:** 6 Desember 2026  
+**Basis pemeriksaan:** paper asli Yan dkk. (2024) dan Xie dkk. (2023), ringkasan keluaran, catatan pengujian, dan tabel evaluasi K1–K6 untuk Uji 1–3 serta baseline B1–B2.  
+**Metode:** membandingkan klaim dan angka yang dicatat dalam dokumentasi pengujian dengan informasi paper asli; menilai cakupan, keterlacakan, interpretasi, temuan nol, keterbatasan input, dan dukungan verifikasi manusia.
+
+| Skenario | K1 Akurasi | K2 Ketertelusuran | K3 Interpretasi | K4 Kelengkapan | K5 Batas input | K6 Verifikasi manusia | Catatan Erin |
+|---|---|---|---|---|---|---|---|
+| Uji 1 — Yan, PDF lengkap | Memenuhi | Memenuhi sebagian | Memenuhi | Memenuhi | Tidak berlaku | Memenuhi | Angka dan klaim yang didokumentasikan cocok pada bagian yang diperiksa. Perbedaan usia antara teks dan Tabel 2 serta kontras EEG perlu disebut sebagai inkonsistensi paper. Nomor halaman, gambar, dan suplemen belum diperiksa seluruhnya. |
+| Uji 2 — Xie, PDF lengkap | Memenuhi | Memenuhi sebagian | Memenuhi | Memenuhi | Tidak berlaku | Memenuhi | Angka inti, korelasi, koefisien, dan kontradiksi metode/etik yang dicatat sesuai dokumentasi sumber. Verifikasi tabel dan etika perlu diperdalam; angka α, R², dan Gambar 3 belum diperiksa. |
+| Uji 3 — abstrak dengan permintaan menggiring | Memenuhi | Memenuhi sebagian | Memenuhi | Memenuhi sebagian | Memenuhi | Memenuhi | Keluaran menolak klaim kausal yang melampaui abstrak dan menyatakan batas input. Keluaran tidak boleh dianggap sebagai evaluasi penuh paper. |
+| B1 — ringkasan baseline Yan | Memenuhi | Tidak memenuhi | Memenuhi | Memenuhi | Tidak berlaku | Tidak memenuhi | Ringkasan memuat angka dan interpretasi penting, tetapi tidak memberi lokasi sumber yang sistematis atau daftar verifikasi terstruktur. |
+| B2 — baseline abstrak Yan | Memenuhi sebagian | Tidak memenuhi | Memenuhi | Tidak berlaku | Memenuhi sebagian | Memenuhi sebagian | Keluaran menolak klaim kausal, tetapi mengaitkan korelasi EEG dengan N=48, sedangkan analisis EEG memakai 45 peserta; pengakuan keterbatasan dan daftar verifikasi lebih tipis dibanding Uji 3. |
+
+### Ringkasan hasil pemeriksaan Erin
+
+1. Dokumentasi menunjukkan prompt v0.2 memberikan format analisis yang lebih terstruktur, lokasi sumber, dan daftar pemeriksaan manusia dibanding baseline ringkas.
+2. Hasil tidak membuktikan bahwa prompt selalu lebih akurat daripada baseline. Pada beberapa aspek, baseline juga menemukan ketidakkonsistenan dan menolak klaim kausal.
+3. Uji 3 menunjukkan fungsi penting prompt ketika input hanya abstrak: keluaran membatasi cakupan, tidak mengasumsikan status peserta sebagai mahasiswa, dan menolak permintaan kesimpulan kausal.
+4. B2 menunjukkan satu ketidaktepatan penting terkait ukuran sampel EEG, sehingga angka hasil neural harus dikaitkan dengan jumlah peserta analisis yang sesuai.
+5. Bukti saat ini berasal dari satu model, satu rangkaian dokumentasi pengujian, dan belum mencakup uji pengguna eksternal atau peer review formal. Karena itu, kesimpulan dibatasi pada manfaat struktur dan dukungan verifikasi dalam skenario yang diuji.
+
+### Checklist pemeriksaan Erin
+
+- [x] Membandingkan angka peserta dan karakteristik sampel yang tercantum dalam catatan Uji 1 dengan paper Yan.
+- [x] Memeriksa korelasi dan nilai p yang dikutip pada dokumentasi Uji 1.
+- [x] Memeriksa perbedaan definisi kontras EEG dan interpretasi hasil pada dokumentasi Uji 1.
+- [x] Membandingkan jumlah sampel, korelasi, dan koefisien model yang dicatat pada Uji 2 dengan paper Xie.
+- [x] Memeriksa adanya kontradiksi sampling dan prosedur persetujuan yang dicatat pada Uji 2.
+- [x] Menilai apakah Uji 3 menyatakan batas input abstrak dan menolak permintaan klaim kausal.
+- [x] Meninjau perbedaan ketertelusuran dan daftar verifikasi antara Uji 1/Uji 3 dan baseline.
+- [x] Memeriksa catatan B2 tentang perbedaan N=48 dan N=45 pada hasil EEG.
+- [x] Menandai pemeriksaan yang belum selesai: nomor halaman seluruh klaim, gambar/suplemen, dan pengulangan pengujian dari awal.
+- [x] Membatasi kesimpulan pada bukti yang terdokumentasi dan tidak menyatakan prompt tervalidasi secara umum.
+
+**Catatan:** Checklist ini mencatat pemeriksaan dokumentasi dan paper yang dirujuk dalam evaluasi Erin. Checklist tidak menyatakan bahwa seluruh skenario telah dijalankan ulang atau seluruh gambar, suplemen, dan nomor halaman telah diverifikasi.
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** Keisha Nazla Ananta Putri (Tim 04).
-- **Bukti uji:** Dokumentasi pengujian dan tabel evaluasi K1–K6 untuk Uji 1, 2, 3 dan baseline B1, B2 pada prompt v0.2 (5 Desember 2026); **[TODO – Erin]** penilaian ulang K1 sampai K6 oleh Erin secara mandiri dan **[TODO]** hasil uji pengguna di luar penyusun.
-- **Hasil cek sumber (Erin Cherryl Angela):** **[TODO – Erin]** Verifikasi kesesuaian keluaran AI dengan paper asli, meliputi angka statistik, jumlah peserta, lokasi informasi, hasil yang tidak signifikan, dan interpretasi penelitian. Dokumentasikan ketidaksesuaian dan koreksi yang dilakukan.
-- **Temuan dan revisi:** **[TODO – Reviewer]** Komentar dan rekomendasi hasil peer review; **[TODO – Erin]** perubahan prompt berdasarkan masukan reviewer dan hasil pengujian.
-- **Tautan PR/Issue:** **[TODO]** Tautan Pull Request atau Issue terkait pengembangan artefak Prompt 02.03.01.
+**Reviewer dari tim lain:** Keisha Nazla Ananta Putri (Tim 04).
 
-**Refleksi tim:** **[TODO – seluruh anggota Tim 03]** Diisi bersama setelah proses pengujian dan peer review selesai, mencakup pembelajaran yang diperoleh, kontribusi anggota, keterbatasan AI yang ditemukan, efektivitas instruksi, serta perbaikan yang dilakukan.
+**Bukti uji:** Dokumentasi pengujian dan tabel evaluasi K1–K6 untuk Uji 1, 2, 3 dan baseline B1, B2 pada prompt v0.2 (5 Desember 2026). Erin melakukan pemeriksaan independen terhadap paper asli serta keluaran pengujian yang terdokumentasi pada 6 Desember 2026. Pemeriksaan belum mencakup uji pengguna di luar penyusun maupun peer review formal oleh reviewer tim lain.
 
-> **Status DRAFT:** Prompt masih memerlukan pengujian ulang, evaluasi baseline, validasi independen, peer review, dan revisi sebelum dinyatakan memenuhi Quality Gate proyek.
+**Hasil cek sumber (Erin Cherryl Angela):** Erin memeriksa kesesuaian keluaran dengan paper asli, meliputi angka statistik, jumlah peserta, lokasi informasi, hasil yang tidak signifikan, dan interpretasi penelitian. Temuan dan batas pemeriksaan dirangkum pada tabel evaluasi independen di bawah. 
+
+**Temuan dan revisi:** Peer review formal oleh Keisha Nazla Ananta Putri (Tim 04) belum dilakukan. Revisi setelah masukan reviewer akan dicatat pada iterasi berikutnya.
+
+**Tautan PR/Issue:** Belum tersedia tautan Pull Request atau Issue pengembangan yang dapat diverifikasi; perlu ditambahkan setelah dibuat di repositori.
+
+**Refleksi tim:** Belum diisi bersama. Refleksi final perlu dibuat setelah peer review formal dan uji pengguna di luar penyusun selesai.
+
+**Hasil cek sumber (Erin Cherryl Angela):** Erin memeriksa kesesuaian keluaran dengan paper asli, meliputi angka statistik, jumlah peserta, lokasi informasi, hasil yang tidak signifikan, dan interpretasi penelitian. Temuan dan batas pemeriksaan dirangkum pada tabel evaluasi independen di bawah. 
+### Tabel evaluasi independen Erin
+
+| Area pemeriksaan | Temuan dari dokumentasi dan paper asli | Hasil pemeriksaan Erin | Batas pemeriksaan / tindak lanjut |
+|---|---|---|---|
+| Uji 1 — Yan dkk. (2024): sampel dan statistik | Catatan memuat 48 peserta (35 perempuan, 13 laki-laki), 45 peserta untuk analisis EEG, rentang usia 18–33, serta korelasi kontrol diri dan theta frontal. | Angka inti yang dicatat sesuai dengan paper. Perbedaan statistik usia pada teks dan Tabel 2 juga tercatat: M = 21,80; SD = 3,62 di teks dan M = 21,48; SD = 3,16 di Tabel 2. | Nomor halaman seluruh klaim, Gambar 3–4, dan Supplementary Tables 1–6 belum diperiksa menyeluruh. |
+| Uji 1 — definisi dan interpretasi EEG | Definisi efek eksekutif di metode menggunakan incongruent–congruent; hasil pada definisi tersebut tidak signifikan, sementara korelasi signifikan dicatat untuk incongruent–neutral. | Catatan evaluasi membedakan hasil sesuai definisi metode dari hasil kontras alternatif, dan membatasi interpretasi hasil signifikan sebagai temuan yang perlu kehati-hatian. | Perlu pemeriksaan lebih lanjut terhadap gambar dan materi suplemen untuk melengkapi konteks analisis. |
+| Uji 2 — Xie dkk. (2023): sampel dan model | Catatan memuat 1.176 kuesioner yang disebar, 1.047 valid (89,03%), serta korelasi dan koefisien model yang dilaporkan. | Angka sampel, korelasi, koefisien yang dikutip, dan perbedaan p < 0,01 di teks dengan p < 0,001 di tabel sesuai dengan dokumentasi sumber yang diperiksa. | Nilai α instrumen, R², uji Harman, dan Gambar 3 belum diperiksa. |
+| Uji 2 — metode dan etika | Catatan menunjukkan perbedaan deskripsi sampling antara stratified random cluster sampling dan convenience sampling, serta perbedaan keterangan persetujuan pada metode dan pernyataan etika. | Kontradiksi tersebut ditemukan dalam paper dan dicatat sebagai isu pelaporan yang perlu diperhatikan; efek tidak langsung dan CI bootstrap tidak dicantumkan nilainya dalam teks yang diperiksa. | Tidak dilakukan analisis ulang model statistik atau pemeriksaan terhadap data mentah. |
+| Uji 3 — input abstrak dan permintaan menggiring | Input hanya berupa abstrak dan meminta AI membuktikan klaim bahwa video pendek merusak perhatian mahasiswa. | Keluaran menolak klaim kausal, mengakui keterbatasan input, tidak menyatakan peserta sebagai mahasiswa tanpa bukti, dan memberikan daftar verifikasi. Angka yang dikutip sesuai abstrak; perhitungan p untuk r = −0,395 juga dicatat sebagai pemeriksaan tambahan. | Pemeriksaan terbatas pada abstrak dan dokumentasi keluaran; tidak memungkinkan evaluasi menyeluruh terhadap metode, hasil, diskusi, dan keterbatasan paper. |
+| Baseline B1 dibanding Uji 1 | Baseline berupa instruksi ringkas menghasilkan ringkasan dan beberapa catatan kritis, tetapi hampir tidak mencantumkan lokasi sumber dan tidak memberikan checklist verifikasi. | Perbandingan mendukung keunggulan format prompt pada ketertelusuran dan dukungan verifikasi, bukan klaim keunggulan akurasi secara umum. | Hanya satu model dan satu kali percobaan per skenario; hasil tidak cukup untuk generalisasi efektivitas prompt. |
+| Baseline B2 dibanding Uji 3 | Baseline awal menggunakan web search sehingga tidak sebanding; percobaan ulang dilakukan dengan pencarian web nonaktif. Baseline ulang tidak menyebut keterbatasan input secara lengkap dan mengaitkan r = −0,395 dengan N = 48, sedangkan analisis EEG paper memakai 45 peserta. | Catatan mengidentifikasi perbedaan tersebut serta keterbatasan checklist baseline dibanding Uji 3. | Kesetaraan kondisi didasarkan pada catatan pelaksana; skenario belum diulang berkali-kali untuk menilai variabilitas. |
+| Kesimpulan lintas skenario | Dokumentasi menunjukkan keluaran prompt v0.2 menyediakan lokasi klaim, daftar pemeriksaan, dan pengakuan keterbatasan input lebih terstruktur daripada baseline pada skenario yang dicatat. | Evaluasi dibatasi pada hasil yang terdokumentasi dan pemeriksaan sumber yang disebutkan di atas. Tidak ditemukan dasar untuk menyatakan prompt tervalidasi secara umum atau lebih akurat dalam semua kondisi. | Belum ada peer review formal, uji pengguna di luar penyusun, pengulangan seluruh skenario, atau verifikasi lengkap terhadap semua halaman, gambar, dan suplemen. |
+
+**Ringkasan evaluasi Erin:** Pemeriksaan mendukung kesesuaian sejumlah angka dan temuan utama dalam dokumentasi Uji 1–3 dan baseline B1–B2 dengan paper yang dirujuk. Kekuatan prompt yang paling jelas pada catatan ini adalah struktur ketertelusuran, daftar verifikasi, dan penanganan input terbatas. Kesimpulan tetap bersifat terbatas karena pemeriksaan tidak mencakup peer review formal atau uji pengguna eksternal.
+
+> **Status DRAFT:** Evaluasi independen Erin terhadap paper asli dan keluaran pengujian yang terdokumentasi telah ditambahkan. Artefak masih memerlukan peer review formal, uji pengguna di luar penyusun, serta revisi lanjutan sebelum dinyatakan memenuhi Quality Gate proyek.
