@@ -75,7 +75,7 @@ Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beber
 
 | Tingkat | Pertanyaan | Jawaban | Bukti |
 |---|---|---|---|
-| 1 | Mengapa 38 jam kerja menumpuk di satu minggu? | Karena keempat tugas besar dikerjakan di tujuh hari terakhir sebelum tenggat. | Rata-rata mulai H-6 (wawancara R01–R03) |
+| 1 | Mengapa 38 jam kerja menumpuk di satu minggu? | Karena 3–4 tugas besar dikerjakan | Rata-rata mulai H-6 (wawancara R01–R03) |
 | 2 | Mengapa baru dikerjakan di tujuh hari terakhir? | Karena tenggatnya baru terasa dekat sekitar seminggu sebelumnya. | R01: "baru sadar tenggatnya berdekatan sekitar seminggu sebelumnya" |
 | 3 | Mengapa baru terasa dekat seminggu sebelumnya? | Karena tenggat tidak pernah dilihat bersama-sama; masing-masing ada di kanal berbeda. | 9 dari 40 catatan: tenggat tersebar di banyak kanal |
 | 4 | Mengapa tidak dilihat bersama dan direncanakan lebih awal? | Karena yang dicatat hanya tanggal, tanpa perkiraan jam kerja, sehingga beban tiap minggu tidak terlihat. | R02 mencatat tanggal saja; tidak ada responden yang mencatat jam |
@@ -120,6 +120,8 @@ flowchart LR
 *Alt text:* Lima kategori penyebab (kebiasaan dan estimasi, informasi dan alat, koordinasi kelompok, lingkungan dan beban, metode kerja), masing-masing dengan dua penyebab, mengarah ke kotak masalah. Tujuh penyebab ditandai didukung data, tiga ditandai belum diuji.
 
 Mermaid belum punya bentuk tulang ikan bawaan, jadi diagram digambar sebagai alur kategori menuju masalah. Isinya sama dengan diagram tulang ikan Ishikawa (1986).
+
+Tanda "?" pada "Pembagian kerja tidak tertulis" dipakai karena penyebab ini tidak muncul sebagai kode di 40 catatan kendala; penyebab ini perlu diuji dengan data lanjutan.
 
 ### Langkah 5–6 — Tabel Pareto dan rasio estimasi
 
@@ -235,7 +237,7 @@ Simpulan ini menjadi masukan tahap Decide di [C-P01](../04-case-studies/06-04-01
 
 - **Peran AI:** membantu menyusun draf prosedur, mencari literatur, menyusun tabel perhitungan Pareto dan rasio, serta tabel troubleshooting.
 - **Pengecekan manusia:** setiap angka di tabel Pareto dan tabel rasio dihitung ulang (jumlah, persen, kumulatif, rasio); jumlah catatan (40) dicocokkan dengan C-P01; referensi dibuka dan dicocokkan; usulan penyebab yang tidak didukung data diberi tanda "?" oleh tim.
-- **Data yang tidak dibagikan:** responden dan penguji ditulis dengan kode anonim (R01–R03, U01–U02); tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
+- **Data yang tidak dibagikan:** responden ditulis dengan kode anonim (R01–R03); tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
 - **Batasan:** pengodean catatan kendala ke penyebab dilakukan satu kali tanpa pembanding; pada data lapangan sebaiknya dua orang mengodekan secara terpisah lalu membandingkan hasilnya.
 
 ## Peer review, uji pengguna, dan refleksi
