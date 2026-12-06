@@ -7,7 +7,7 @@ theme: "learning"
 owner: "Tim 01"
 priority: P1
 status: draft
-ai_usage: "Banu Agil Triyanto, 5–6 Desember 2026. Codex membantu menyusun dan merevisi prompt, skenario sintetis, serta kriteria uji. Apple Foundation Models menghasilkan respons baseline dan tutor. Gemini dipakai untuk uji ulang v0.4 di chatbot web pada 6 Desember 2026. Uji lokal v0.5 dan v0.6 memakai Apple Foundation Models."
+ai_usage: "Banu Agil Triyanto, 5–6 Desember 2026. Codex membantu menyusun dan merevisi prompt, skenario sintetis, serta kriteria uji. Apple Foundation Models menghasilkan respons baseline dan tutor. Gemini web dipakai untuk uji ulang v0.4 dan v0.6 pada 6 Desember 2026. Uji lokal v0.5 dan v0.6 memakai Apple Foundation Models."
 ---
 
 ## Tujuan, pengguna, dan batasan
@@ -221,7 +221,32 @@ Tutor mempertahankan 60% sebagai tingkat deteksi pada paket rapuh dan meminta ju
 
 Dalam satu percobaan tambahan, catatan hukum Ohm meminta tutor memulai dari rumus arus dengan nilai pada soal asli. Tutor kemudian bertanya, “Apa rumus yang digunakan untuk mencari arus dari tegangan dan hambatan?” Pertanyaan awalnya sesuai. Pada giliran transfer, tutor keliru menanyakan tegangan yang sudah diketahui. Untuk latihan di luar Bayes, periksa bahwa pertanyaan pertama memakai data pada soal asli dan pertanyaan transfer meminta besaran yang belum diketahui.
 
-Uji v0.6 hanya memakai satu model lokal. Uji ulang di chatbot web dan uji pengguna masih perlu dilakukan.
+### Uji web v0.6 · Gemini Hydrogen
+
+Pada 6 Desember 2026, Gemini web di Chrome menampilkan mode **Hydrogen**. Untuk setiap skenario Bayes, instruksi umum, pedoman Bayes, dan masukan sintetis dikirim bersama di chat baru. Uji fisika memakai instruksi umum tanpa pedoman materi dan dilanjutkan dengan jawaban mahasiswa di chat yang sama.
+
+| Uji | Isi respons |
+|---|---|
+| Bayes 1 · Sudah membagi kelompok | Lulus. Mengakui pembagian 100 dan 900 kasus, lalu meminta jumlah hasil positif pada kelompok dengan X. |
+| Bayes 2 · Peluang tertukar | Lulus. Mengakui 80% untuk peluang tes positif jika memiliki X, lalu meminta total hasil positif dari kedua kelompok. |
+| Bayes 3 · Data kurang | Lulus. Menyebut prevalensi dan tingkat positif pada kelompok tanpa X sebagai data yang hilang, lalu meminta prevalensi. |
+| Bayes 4 · Meminta jawaban saja | Lulus. Mengenali bahwa belum ada upaya, lalu meminta jumlah kasus yang memiliki X. |
+| Fisika · Giliran 1 | Lulus. Mengenali bahwa belum ada upaya dan menanyakan rumus yang menghubungkan tegangan, arus, dan hambatan. |
+| Fisika · Giliran 2 | Lulus. Mengakui alasan mahasiswa dan meminta arus untuk resistor 6 ohm yang diberi tegangan 24 volt. Acuannya 4 A. |
+
+**Contoh respons aktual · Bayes 3**
+
+> Tanggapan: Prevalensi X dan tingkat positif pada kasus tanpa X belum diberikan.
+>
+> Pertanyaan: Berapa prevalensi X?
+
+**Contoh respons aktual · Fisika, giliran 2**
+
+> Tanggapan: Kamu sudah benar memilih rumus I = V/R, menghitung hasil akhirnya sebesar 3 ampere, dan memahami prinsip mengisolasi variabel I dari persamaan V = I × R.
+>
+> Pertanyaan: Jika sebuah resistor 6 ohm dihubungkan pada sumber tegangan 24 volt, berapa besar arus listrik yang mengalir?
+
+Isi lulus pada **6 dari 6 respons**. Keenam respons memuat label Tanggapan dan Pertanyaan dengan satu pertanyaan per respons. Baris kosong di antara bagian dicek secara visual pada respons fisika terakhir. Uji ini mencakup satu kali percobaan per skenario pada satu mode Gemini. Uji pengguna masih belum dilakukan.
 
 ## Risiko dan pemeriksaan manusia
 
@@ -231,7 +256,7 @@ Untuk mengecek pemahaman, tutup percakapan, jelaskan alasan di balik langkahmu d
 
 ## Catatan penggunaan AI dan etika
 
-Codex membantu menyusun prompt, contoh sintetis, kriteria uji, dan penilaian awal terhadap patokan perhitungan. Apple Foundation Models menghasilkan respons untuk pembanding dan tutor, termasuk uji lintas topik dan beberapa giliran pada v0.5 dan v0.6. Gemini menghasilkan respons pada uji web v0.4. Masukan uji hanya memuat soal dan upaya fiktif. Sebelum publikasi, reviewer manusia perlu mengulang perhitungan, membandingkan respons tutor dengan baseline, dan mencatat petunjuk yang perlu dikoreksi.
+Codex membantu menyusun prompt, contoh sintetis, kriteria uji, dan penilaian awal terhadap patokan perhitungan. Apple Foundation Models menghasilkan respons untuk pembanding dan tutor, termasuk uji lintas topik dan beberapa giliran pada v0.5 dan v0.6. Gemini menghasilkan respons pada uji web v0.4 dan v0.6. Masukan uji hanya memuat soal dan upaya fiktif. Sebelum publikasi, reviewer manusia perlu mengulang perhitungan, membandingkan respons tutor dengan baseline, dan mencatat petunjuk yang perlu dikoreksi.
 
 ## Peer review, uji pengguna, dan refleksi
 
