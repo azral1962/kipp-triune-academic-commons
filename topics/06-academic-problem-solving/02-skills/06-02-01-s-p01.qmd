@@ -45,14 +45,14 @@ Bukti kompetensi: satu problem statement, satu rantai 5 Whys dengan bukti di set
 
 ## Prosedur praktikum
 
-Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama**. Datanya adalah data R01–R03 dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd).
+Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama**. Datanya adalah data ilustratif dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd) untuk mendemonstrasikan siklus PUDAL; kode R01–R03 di sini adalah tokoh skenario ilustrasi, bukan narasumber wawancara 3 Desember 2026.
 
 1. **Kumpulkan data kendala.** Selama dua minggu, catat setiap kejadian yang membuat pekerjaan tertunda atau menumpuk, satu baris per kejadian.
    *Hasil yang diharapkan:* tabel minimal 20 baris. Pada contoh: 40 catatan (R01 = 13, R02 = 15, R03 = 12).
 
 2. **Tulis problem statement** dengan pola K-P01 (siapa, apa, kapan, dampak, bukti) tanpa menyebut solusi.
    *Hasil yang diharapkan:* satu kalimat yang lolos lima kriteria K-P01.
-   *Contoh:* "Mahasiswa tingkat 1–2 dengan 3–4 tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan rata-rata enam hari sebelum tenggat, sehingga sekitar 38 jam kerja menumpuk di satu minggu dan mereka tidur kurang dari 6 jam selama rata-rata lima malam (data R01–R03)."
+   *Contoh:* "Mahasiswa tingkat 1–2 dengan 3–4 tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan rata-rata enam hari sebelum tenggat, sehingga sekitar 38 jam kerja menumpuk di satu minggu dan mereka tidur kurang dari 6 jam selama rata-rata lima malam (data ilustratif C-P01)."
 
 3. **Jalankan 5 Whys dengan AI sebagai penanya.** Tempel problem statement ke chatbot bersama prompt [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd). Jawab pertanyaan "mengapa" satu per satu dengan data **Anda**, bukan dengan tebakan AI. Tulis buktinya di setiap tingkat.
    *Hasil yang diharapkan:* rantai sampai tingkat yang bisa ditindaklanjuti, biasanya 4–5 tingkat. Setiap "karena" punya bukti atau ditandai "belum ada bukti".
@@ -75,8 +75,8 @@ Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beber
 
 | Tingkat | Pertanyaan | Jawaban | Bukti |
 |---|---|---|---|
-| 1 | Mengapa 38 jam kerja menumpuk di satu minggu? | Karena 3–4 tugas besar dikerjakan | Rata-rata mulai H-6 (wawancara R01–R03) |
-| 2 | Mengapa baru dikerjakan di tujuh hari terakhir? | Karena tenggatnya baru terasa dekat sekitar seminggu sebelumnya. | R01: "baru sadar tenggatnya berdekatan sekitar seminggu sebelumnya" |
+| 1 | Mengapa 38 jam kerja menumpuk di satu minggu? | Karena 3–4 tugas besar dikerjakan di tujuh hari terakhir sebelum tenggat. | Rata-rata mulai H-6 (data ilustratif R01–R03 di C-P01) |
+| 2 | Mengapa baru dikerjakan di tujuh hari terakhir? | Karena tenggatnya baru terasa dekat sekitar seminggu sebelumnya. | Catatan ilustratif R01: baru sadar tenggatnya berdekatan sekitar seminggu sebelumnya |
 | 3 | Mengapa baru terasa dekat seminggu sebelumnya? | Karena tenggat tidak pernah dilihat bersama-sama; masing-masing ada di kanal berbeda. | 9 dari 40 catatan: tenggat tersebar di banyak kanal |
 | 4 | Mengapa tidak dilihat bersama dan direncanakan lebih awal? | Karena yang dicatat hanya tanggal, tanpa perkiraan jam kerja, sehingga beban tiap minggu tidak terlihat. | R02 mencatat tanggal saja; tidak ada responden yang mencatat jam |
 | 5 | Mengapa beban tidak terlihat walaupun ada catatan? | Karena perkiraan jam, kalau dibuat, terlalu optimis sehingga tugas terasa "masih cukup waktu". | 11 dari 40 catatan; rasio jam nyata ÷ perkiraan 1,64 |
@@ -125,7 +125,7 @@ Tanda "?" pada "Pembagian kerja tidak tertulis" dipakai karena penyebab ini tida
 
 ### Langkah 5–6 — Tabel Pareto dan rasio estimasi
 
-Perhitungan berikut dibuat di spreadsheet dari 40 catatan kendala R01–R03 di [C-P01](../04-case-studies/06-04-01-c-p01.qmd). Cara menghitungnya:
+Perhitungan berikut dibuat di spreadsheet dari 40 catatan kendala ilustratif R01–R03 di [C-P01](../04-case-studies/06-04-01-c-p01.qmd) (bukan hasil wawancara). Cara menghitungnya:
 
 1. Satu baris per catatan, dengan kolom `responden` dan `penyebab` (satu kode utama per catatan).
 2. Hitung frekuensi tiap penyebab dengan `COUNTIF`, lalu urutkan dari yang terbesar.
@@ -231,13 +231,13 @@ Simpulan ini menjadi masukan tahap Decide di [C-P01](../04-case-studies/06-04-01
 4. Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366 — dasar hipotesis perkiraan waktu yang optimis (langkah 6).
 5. Kasneci, E., et al. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. *Learning and Individual Differences, 103*, 102274. https://doi.org/10.1016/j.lindif.2023.102274 — peluang dan risiko model bahasa besar dalam pendidikan, termasuk keluaran yang meyakinkan tetapi keliru.
 
-**Izin:** tabel dan diagram dibuat Tim 11 dari data kasus C-P01, tanpa materi berhak cipta pihak lain. Metadata DOI dicek lewat Crossref. Edisi dan ISBN buku Ishikawa dicek di katalog CiNii, dan buku Ohno di Open Library, pada 4 Desember 2026.
+**Izin:** tabel dan diagram dibuat Tim 11 dari data ilustratif kasus C-P01, tanpa materi berhak cipta pihak lain. Metadata DOI dicek lewat Crossref. Edisi dan ISBN buku Ishikawa dicek di katalog CiNii, dan buku Ohno di Open Library, pada 4 Desember 2026.
 
 ## Catatan penggunaan AI dan etika
 
 - **Peran AI:** membantu menyusun draf prosedur, mencari literatur, menyusun tabel perhitungan Pareto dan rasio, serta tabel troubleshooting.
 - **Pengecekan manusia:** setiap angka di tabel Pareto dan tabel rasio dihitung ulang (jumlah, persen, kumulatif, rasio); jumlah catatan (40) dicocokkan dengan C-P01; referensi dibuka dan dicocokkan; usulan penyebab yang tidak didukung data diberi tanda "?" oleh tim.
-- **Data yang tidak dibagikan:** responden ditulis dengan kode anonim (R01–R03); tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
+- **Data yang tidak dibagikan:** contoh memakai data ilustratif dengan kode R01–R03 (bukan narasumber wawancara); tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
 - **Batasan:** pengodean catatan kendala ke penyebab dilakukan satu kali tanpa pembanding; pada data lapangan sebaiknya dua orang mengodekan secara terpisah lalu membandingkan hasilnya.
 
 ## Peer review, uji pengguna, dan refleksi
