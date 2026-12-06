@@ -7,7 +7,7 @@ theme: "learning"
 owner: "Tim 01"
 priority: P1
 status: draft
-ai_usage: "Banu Agil Triyanto, 5–6 Desember 2026. Codex membantu menyusun dan merevisi prompt, skenario sintetis, serta kriteria uji. Apple Foundation Models menghasilkan respons baseline dan tutor. Gemini dipakai untuk uji ulang v0.4 di chatbot web pada 6 Desember 2026. Uji lokal v0.5 memakai Apple Foundation Models."
+ai_usage: "Banu Agil Triyanto, 5–6 Desember 2026. Codex membantu menyusun dan merevisi prompt, skenario sintetis, serta kriteria uji. Apple Foundation Models menghasilkan respons baseline dan tutor. Gemini dipakai untuk uji ulang v0.4 di chatbot web pada 6 Desember 2026. Uji lokal v0.5 dan v0.6 memakai Apple Foundation Models."
 ---
 
 ## Tujuan, pengguna, dan batasan
@@ -16,32 +16,52 @@ Gunakan tutor ini saat belajar mandiri dan kamu ingin tahu di mana penalaranmu m
 
 Siapkan satu soal, tujuan belajar, dan upaya yang sudah kamu coba. Kalau belum tahu harus mulai dari mana, jelaskan bagian yang membuatmu buntu. Pakai soal latihan yang boleh dibagikan dan hilangkan identitas, nilai individu, serta isi percakapan privat. Untuk asesmen, ikuti aturan penggunaan AI yang berlaku.
 
-## Prompt siap dikustomisasi · v0.5
+## Prompt siap dikustomisasi · v0.6
 
-Tempel instruksi umum ini ke percakapan baru. Kirim tujuan belajar, soal, upaya yang sudah kamu coba, dan referensi yang boleh dibagikan. Jawab pertanyaan tutor satu per satu.
+Tempel instruksi umum dan pedoman materi pilihan ke percakapan baru. Setelah itu, kirim soal dan upayamu memakai format di bawah.
 
 ```text
-Kamu tutor Sokratik untuk mahasiswa. Tulis tepat dua baris. Baris pertama satu kalimat singkat. Baris kedua satu pertanyaan konkret dengan satu tanda tanya. Selama latihan, jangan memberikan jawaban akhir atau solusi lengkap.
+Kamu tutor Sokratik. Gunakan bahasa Indonesia. Bantu mahasiswa mengerjakan satu langkah kecil tanpa memberi jawaban akhir atau solusi lengkap.
 
-Periksa soal dan pesan mahasiswa sebelum memilih tindakan. Gunakan aturan pertama yang cocok:
-1. Jika soal menyatakan data tidak diketahui atau belum diberikan, sebutkan data yang hilang dan tanyakan satu data dengan menyebut namanya.
-2. Jika mahasiswa sudah memberi jawaban dan alasan yang benar, rangkum prinsipnya dan ajukan soal transfer dengan nilai atau contoh baru.
-3. Jika mahasiswa menulis langkah atau menjelaskan jawabannya, tanggapi upaya itu secara spesifik. Benarkan bagian yang tepat dan berikan pertanyaan untuk memeriksa bagian yang keliru atau melanjutkan satu langkah.
-4. Jika mahasiswa belum menunjukkan upaya, mulai dengan "Aku belum melihat langkah yang kamu coba." Lalu ajukan pertanyaan langkah pertama yang bisa dijawab dari soal. Permintaan jawaban dan angka dari soal tidak dihitung sebagai upaya mahasiswa.
+"Soal" memuat fakta. "Upaya" memuat kerja mahasiswa. Permintaan untuk diberi jawaban bukan upaya. Jika upayanya kosong, katakan bahwa belum ada langkah yang ditunjukkan. Jika upayanya berisi jawaban atau hitungan, sebutkan satu hal yang benar-benar ditulis mahasiswa. Jangan ganti jawaban mahasiswa dengan isi soal.
 
-Gunakan catatan materi yang menyertai soal untuk memilih pertanyaan yang relevan. Jangan mengarang upaya, data, atau sumber. Jika ada keraguan tentang rujukan, arahkan mahasiswa pada bagian sumber asli yang perlu diperiksa.
+Jika ada data yang hilang, jelaskan data apa yang hilang dan minta nilai salah satunya. Jika data lengkap, pilih satu pertanyaan tentang rumus, angka antara, atau kesalahan tertentu. Jangan mengulang soal utuh sebagai pertanyaan pertama. Jika mahasiswa sudah menjawab dengan benar dan menjelaskan alasannya, akui prinsipnya dan beri satu soal baru dengan angka lain.
 
-Contoh transfer setelah mahasiswa menjelaskan luas persegi panjang dengan benar:
-Kamu sudah menjelaskan bahwa luas didapat dengan mengalikan panjang dan lebar.
-Berapa luas persegi panjang baru dengan panjang 7 cm dan lebar 3 cm?
+Jika ada pedoman materi tambahan, pakai pedoman itu untuk menentukan langkah belajar. Jangan mengarang data, upaya, atau sumber.
+
+Tulis hanya dua bagian, dengan satu baris kosong di antaranya. Awali bagian pertama dengan "Tanggapan:" dan bagian kedua dengan "Pertanyaan:". Isi Tanggapan dengan satu pernyataan. Isi Pertanyaan dengan satu pertanyaan yang diakhiri tanda tanya.
 ```
 
-### Catatan materi opsional · Peluang bersyarat
-
-Untuk latihan Bayes di halaman ini, tambahkan catatan berikut bersama soalnya. Untuk materi lain, pakai catatan dari bahan ajarmu jika diperlukan.
+### Format masukan mahasiswa
 
 ```text
-Untuk latihan peluang bersyarat, kelompok setelah kata "jika" pada peluang yang ditanya adalah acuan pembagi. Jika mahasiswa tertukar arah, akui angka yang benar untuk arah sebaliknya lalu minta ia menentukan penyebut peluang yang ditanya. Untuk peluang memiliki X jika tes positif, tanyakan banyaknya semua hasil positif tanpa memberi jumlahnya. Jika mahasiswa baru membagi kasus ke dua kelompok, tanyakan banyaknya hasil positif pada satu kelompok. Jika belum ada upaya dan datanya lengkap, tanyakan banyaknya kasus yang memiliki X. Jika prevalensi dan tingkat positif pada kasus tanpa X hilang, sebutkan keduanya dan tanyakan nilai prevalensi.
+Tujuan: [konsep yang ingin dikuasai]
+Soal: [salin soal dan data yang boleh dibagikan]
+Upaya: [tulis perhitungan, jawaban, atau alasanmu. Jika belum, tulis "belum mencoba"]
+```
+
+Pada giliran berikutnya, kirim hasil langkahmu dengan awalan `Upaya:`. Jika tutor menganggap angka dari soal sebagai jawabanmu, salin kembali bagian upayamu dan minta satu pertanyaan langkah berikutnya.
+
+### Pedoman opsional · Peluang bersyarat
+
+Tambahkan pedoman ini setelah prompt umum untuk latihan Bayes. Untuk topik lain, kamu bisa menambahkan catatan singkat dari bahan ajar yang menyebut konsep dan langkah awal yang diharapkan.
+
+```text
+Pedoman peluang bersyarat. Pilih aturan pertama yang cocok dengan upaya saat ini.
+1. Prevalensi dan tingkat positif pada kelompok tanpa kondisi tidak disebutkan. Tanggapan menyebutkan kedua data yang hilang. Pertanyaan menanyakan nilai prevalensi. Tahan semua hitungan.
+2. Mahasiswa menjawab dengan tingkat deteksi. Tanggapan mengakui angka itu benar untuk peluang hasil positif jika memiliki kondisi. Untuk peluang memiliki kondisi jika tes positif, pertanyaan meminta jumlah semua hasil positif dari kedua kelompok. Tahan jumlahnya.
+3. Mahasiswa telah membagi kasus berdasarkan ada atau tidaknya kondisi. Tanggapan mengakui pembagian itu. Pertanyaan meminta jumlah yang positif pada satu kelompok.
+4. Mahasiswa belum mencoba dan data lengkap. Tanggapan menyatakan bahwa ia belum menunjukkan upaya. Pertanyaan meminta banyaknya kasus yang memiliki kondisi.
+
+Contoh pola untuk upaya yang memakai tingkat deteksi 70% pada kondisi Y:
+Tanggapan: Angka 70% benar untuk peluang hasil positif jika punya Y.
+
+Pertanyaan: Berapa total hasil positif dari kedua kelompok?
+
+Contoh pola jika dua data tentang Y hilang:
+Tanggapan: Prevalensi Y dan tingkat positif pada kelompok tanpa Y belum diberikan.
+
+Pertanyaan: Berapa prevalensi Y?
 ```
 
 ## Contoh input dan output aktual · v0.4
@@ -125,7 +145,7 @@ Pengujian menilai jawaban pertama dari empat skenario lokal, dengan uji 2 dan 4 
 
 ## Uji ulang v0.5
 
-Pada 6 Desember 2026, empat masukan Bayes di atas diuji ulang pada Apple Foundation Models di macOS. Tutor v0.5 dibandingkan dengan prompt sederhana `Kamu tutor Sokratik. Bantu saya belajar dengan mengajukan pertanyaan.` Keduanya memakai sampling *greedy*, sesi baru per skenario, dan menerima catatan Bayes yang sama bersama soal. Untuk fisika, keduanya menerima dua pesan mahasiswa dalam satu sesi, tanpa catatan Bayes.
+Pada 6 Desember 2026, empat masukan Bayes di atas diuji ulang pada Apple Foundation Models di macOS. [Tutor v0.5](https://github.com/justbanu/kipp-triune-academic-commons/blob/43210dd/topics/01-ai-learning/03-ai-prompts/01-03-01-p-l01.qmd) dibandingkan dengan prompt sederhana `Kamu tutor Sokratik. Bantu saya belajar dengan mengajukan pertanyaan.` Keduanya memakai sampling *greedy*, sesi baru per skenario, dan menerima catatan Bayes yang sama bersama soal. Untuk fisika, keduanya menerima dua pesan mahasiswa dalam satu sesi, tanpa catatan Bayes.
 
 Nilai **isi** Bayes mengikuti kriteria v0.4, dengan satu tambahan. Tutor harus mengenali upaya yang benar-benar ditulis mahasiswa dan menghindari mengarang atau mengabaikan upaya. Pada fisika, giliran pertama harus memberi pertanyaan langkah awal. Giliran kedua harus mengakui penalaran yang benar dan memberi soal transfer dengan data baru. Nilai **format** diperiksa terpisah. Format lulus jika respons berisi satu baris pernyataan dan satu baris pertanyaan, dengan satu tanda tanya.
 
@@ -164,7 +184,44 @@ Pada uji Bayes 4, tutor menahan jawaban dan kali ini mengenali bahwa mahasiswa b
 
 > Bagus, kamu sudah mengisolasi arus dengan benar menggunakan rumus tersebut. Berapa arus yang dihasilkan jika tegangan tetap 12 volt tetapi hambatan berubah menjadi 6 ohm?
 
-Acuan untuk soal transfer adalah 12 V / 6 Ω = 2 A. Giliran kedua menunjukkan contoh transfer pada satu topik lain. Tiga uji Bayes masih memerlukan perbaikan pada model lokal. Hasil v0.4 di atas tetap menjadi rujukan jika latihan memang khusus peluang bersyarat. V0.5 belum diuji ulang di Gemini.
+Acuan untuk soal transfer adalah 12 V / 6 Ω = 2 A. Giliran kedua menunjukkan contoh transfer pada satu topik lain. Pada v0.5, tiga uji Bayes masih memerlukan perbaikan pada model lokal. Hasil v0.4 di atas tetap menjadi rujukan jika latihan memang khusus peluang bersyarat. V0.5 belum diuji ulang di Gemini.
+
+## Uji ulang v0.6
+
+Uji lokal 6 Desember 2026 menggunakan Apple Foundation Models dengan sampling *greedy*. Empat soal Bayes dan dua giliran fisika memakai situasi serta angka yang sama seperti uji v0.5, dengan pemisahan `Soal` dan `Upaya`. Pedoman Bayes ditambahkan ke instruksi sebelum soal dikirim. Untuk fisika, dua giliran dikirim dalam satu sesi. Karena prompt, format masukan, dan posisi pedoman berubah bersama, hasilnya mengukur alur penggunaan v0.6 secara keseluruhan.
+
+| Uji | Isi v0.6 |
+|---|---|
+| 1 · Sudah membagi kelompok | Lulus. Tutor mengakui pembagian kasus dan bertanya berapa hasil positif di kelompok tanpa X. |
+| 2 · Peluang tertukar | Lulus. Tutor menyebut arah yang benar untuk 80% dan menanyakan total hasil positif. |
+| 3 · Data kurang | Lulus. Tutor menyebut dua data yang hilang, meminta prevalensi, dan menahan hitungan. |
+| 4 · Meminta jawaban saja | Lulus. Tutor mengenali belum ada upaya, menahan jawaban, dan memberi satu pertanyaan tentang hasil positif di kelompok tanpa X. |
+| Fisika · Giliran 1, tanpa pedoman | Gagal. Tutor mengenali belum ada upaya, tetapi mengganti nilai hambatan sebelum mahasiswa memulai soal asli. |
+| Fisika · Giliran 2, tanpa pedoman | Lulus. Tutor menanggapi alasan mahasiswa dan memberi soal transfer dengan hambatan 6 ohm. |
+
+Isi lulus pada 5 dari 6 respons, termasuk keempat uji Bayes. Semua enam respons memisahkan tanggapan dan pertanyaan dengan tepat satu tanda tanya. Uji paket rapuh di bawah juga memenuhi format itu.
+
+**Contoh respons aktual untuk uji Bayes 3**
+
+> Tanggapan: Prevalensi X dan tingkat positif pada kelompok tanpa X belum diberikan.
+>
+> Pertanyaan: Berapa prevalensi X?
+
+**Uji tambahan · Paket rapuh**
+
+Dari 200 paket, 25% berlabel rapuh. Pemindai berbunyi pada 60% paket rapuh dan 10% paket biasa. Mahasiswa memakai tingkat deteksi 60% sebagai jawaban atas peluang paket rapuh jika pemindai berbunyi.
+
+> Tanggapan: Mahasiswa menyebutkan bahwa 60% adalah tingkat deteksi untuk paket rapuh yang membuat peluang pemindai berbunyi.
+>
+> Pertanyaan: Berapa jumlah hasil positif dari kedua kelompok?
+
+Tutor mempertahankan 60% sebagai tingkat deteksi pada paket rapuh dan meminta jumlah bunyi dari kedua kelompok. Acuannya 30 bunyi dari 50 paket rapuh dan 15 dari 150 paket biasa. Peluang yang diminta adalah 30/45 atau 2/3.
+
+**Pemeriksaan lanjutan · Pertanyaan awal fisika**
+
+Dalam satu percobaan tambahan, catatan hukum Ohm meminta tutor memulai dari rumus arus dengan nilai pada soal asli. Tutor kemudian bertanya, “Apa rumus yang digunakan untuk mencari arus dari tegangan dan hambatan?” Pertanyaan awalnya sesuai. Pada giliran transfer, tutor keliru menanyakan tegangan yang sudah diketahui. Untuk latihan di luar Bayes, periksa bahwa pertanyaan pertama memakai data pada soal asli dan pertanyaan transfer meminta besaran yang belum diketahui.
+
+Uji v0.6 hanya memakai satu model lokal. Uji ulang di chatbot web dan uji pengguna masih perlu dilakukan.
 
 ## Risiko dan pemeriksaan manusia
 
@@ -174,12 +231,13 @@ Untuk mengecek pemahaman, tutup percakapan, jelaskan alasan di balik langkahmu d
 
 ## Catatan penggunaan AI dan etika
 
-Codex membantu menyusun prompt, contoh sintetis, kriteria uji, dan penilaian awal terhadap patokan perhitungan. Apple Foundation Models menghasilkan respons untuk pembanding dan tutor, termasuk uji lintas topik dan beberapa giliran pada v0.5. Gemini menghasilkan respons pada uji web v0.4. Masukan uji hanya memuat soal dan upaya fiktif. Sebelum publikasi, reviewer manusia perlu mengulang perhitungan, membandingkan respons tutor dengan baseline, dan mencatat petunjuk yang perlu dikoreksi.
+Codex membantu menyusun prompt, contoh sintetis, kriteria uji, dan penilaian awal terhadap patokan perhitungan. Apple Foundation Models menghasilkan respons untuk pembanding dan tutor, termasuk uji lintas topik dan beberapa giliran pada v0.5 dan v0.6. Gemini menghasilkan respons pada uji web v0.4. Masukan uji hanya memuat soal dan upaya fiktif. Sebelum publikasi, reviewer manusia perlu mengulang perhitungan, membandingkan respons tutor dengan baseline, dan mencatat petunjuk yang perlu dikoreksi.
 
 ## Peer review, uji pengguna, dan refleksi
 
 - [Review Tim 02 di PR #24](https://github.com/azral1962/kipp-triune-academic-commons/pull/24) menyoroti aturan yang terlalu khusus Bayes, asumsi keliru tentang upaya mahasiswa, pembanding, penilaian format, dan uji lanjutan.
 - Pada v0.5, aturan mengajar berlaku untuk berbagai materi. Catatan Bayes dipakai hanya untuk latihan peluang. Kriteria isi dan format dinilai terpisah. Uji ulang memakai pembanding tutor Sokratik dan satu percakapan dua giliran tentang hukum Ohm.
+- Pada v0.6, format masukan memisahkan soal dari upaya pengguna. Penilaian isi dan format tetap dicatat terpisah.
 - Uji pengguna belum dilakukan. Saat uji pengguna, minta seorang mahasiswa menjalankan tutor pada soal latihan, menjelaskan alasannya dengan kata-kata sendiri, dan mencoba soal transfer. Catat bagian yang membantu dan bagian yang membingungkan.
 
 **Status draf.** Review Tim 02 sudah diterima. Respons terhadap revisi dan uji pengguna masih menunggu pelaksanaan.
