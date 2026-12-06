@@ -12,7 +12,7 @@ ai_usage: "AI generatif dipakai untuk menyusun draf awal prompt, mencari literat
 
 > **Status kerja:** in-review (menunggu review lintas tim). Status YAML tetap `draft` sampai koordinator memperbarui `ARTIFACT_REGISTER.csv`.
 >
-> **Penanggung jawab peran Prompt Tim 11:** Pelangi Putri Sanyoto.
+> **Penanggung jawab peran Prompt Tim 11:** Pelangi Putri Sanyoto
 
 ## Tujuan, pengguna, dan batasan
 
@@ -373,7 +373,7 @@ serah-terima.
 | 3 | U01: bingung ketika AI hanya bertanya. | Perilaku ini disengaja (V3), tetapi perlu dijelaskan. | Kalimat penutup v0.2 untuk T2 menjelaskan langkah berikutnya; bagian "Batas penggunaan" menjelaskan bahwa kualitas keluaran bergantung pada data. |
 
 - **Refleksi:** kegagalan T2 dan T3 di v0.1 terjadi karena larangan ditulis umum ("jangan mengarang", "minta klarifikasi"). Larangan yang berbentuk **perilaku konkret** ("ajukan ≤ 3 pertanyaan lalu berhenti") lebih mudah diikuti model dan lebih mudah diuji.
-- **Tautan PR/Issue:** [PR #7](https://github.com/azral1962/kipp-triune-academic-commons/pull/7).
+- **Tautan PR/Issue:** [PR #30](https://github.com/azral1962/kipp-triune-academic-commons/pull/30).
 
 ### Tabel versi
 
