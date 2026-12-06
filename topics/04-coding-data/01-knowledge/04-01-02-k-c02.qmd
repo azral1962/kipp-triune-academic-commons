@@ -7,7 +7,7 @@ theme: "coding-data"
 owner: "Tim 08"
 author: "Ariya Nanda Harimawan (18225089) - Knowledge (K), Tim 08; koordinasi: Eka Suci Ramadhani (18225063)"
 priority: P0
-status: draft
+status: reviewed
 ai_usage: "AI (asisten Antigravity) membantu menyusun kerangka, merapikan bahasa, dan membangun notebook pendukung. Seluruh angka pada tabel dihitung dari dataset sintetis bersama dan dicocokkan lewat implementasi ulang independen, lalu harus dijalankan ulang oleh manusia lewat notebook S-C02. Referensi dipilih dan dicek manusia; pembaca wajib membuka DOI sebelum mengutip."
 ---
 
@@ -40,6 +40,10 @@ Dataset Tim 07 (`datasets/04_akademik_survei_kotor.csv`, `150` baris) sudah dibe
 | **Residu regresi** | Selisih nilai aktual dan prediksi garis regresi | Apakah residu acak di sekitar nol, tanpa pola, dan tanpa pencilan dominan? |
 | **Korelasi ≠ kausalitas** | Asosiasi tidak menunjukkan arah atau penyebab | Adakah variabel ketiga (*confounder*) yang menggerakkan keduanya? |
 
+#### Kestabilan varians residu (*homoskedastisitas*)
+
+Pada regresi linear, *homoskedastisitas* berarti sebaran residu relatif konstan pada seluruh rentang nilai prediksi. Periksa grafik residu terhadap nilai prediksi: sebaran yang kurang lebih sama lebarnya mendukung asumsi ini secara visual, sedangkan pola corong atau pelebaran/penyempitan sebaran mengindikasikan kemungkinan *heteroskedastisitas*. Grafik merupakan pemeriksaan diagnostik, bukan bukti formal. Jika pola tersebut muncul, jangan menafsirkan galat baku regresi biasa tanpa catatan; pertimbangkan galat baku robust atau nyatakan batasan inferensinya. Artefak ini tidak mengklaim asumsi tersebut lulus sebelum grafik residu notebook S-C02 benar-benar dijalankan dan diperiksa.
+
 ### 2. Reproduksibilitas komputasional
 
 Analisis reproduksibel jika orang lain dapat menjalankan ulang dan memperoleh hasil yang sama. Syarat minimum pada artefak ini:
@@ -49,7 +53,18 @@ Analisis reproduksibel jika orang lain dapat menjalankan ulang dan memperoleh ha
 - **Checksum dan jumlah baris input** (`150` baris; SHA-256 dihitung setelah menghapus `\r` agar sama di Windows dan Linux/Colab).
 - ***Restart & Run All*** sebelum melaporkan hasil, agar tidak ada sel yang bergantung pada status memori lama.
 - **Jalur relatif** dari akar repositori, tanpa `C:\Users\...`.
-- **`assert` sebagai pengaman**: notebook berhenti bila checksum atau jumlah mahasiswa berbeda.
+- **`assert` sebagai pengaman**: notebook berhenti bila checksum atau jumlah mahasiswa berbeda. Sertakan pesan yang menyebut kondisi yang diharapkan dan ditemukan agar penulis tahu apa yang harus diperiksa, misalnya:
+
+  ```python
+  assert len(df_raw) == 150, (
+      f"Jumlah baris input berubah: diharapkan 150, ditemukan {len(df_raw)}. "
+      "Periksa berkas dataset dan checksum sebelum melanjutkan."
+  )
+  assert df_clean["NIM"].is_unique, (
+      "Validasi gagal: NIM masih duplikat setelah deduplikasi. "
+      "Periksa kolom kunci dan aturan deduplikasi."
+  )
+  ```
 
 ## Tabel hasil uji sensitivitas (dataset `04_akademik_survei_kotor.csv`)
 
@@ -114,15 +129,18 @@ Semua sumber di bawah adalah publikasi nyata; buka tautan DOI untuk memeriksa ba
 
 ## Catatan penggunaan AI dan etika
 
-- **Peran AI:** membantu menyusun kerangka, merapikan bahasa, dan menulis notebook pendukung. AI tidak dipakai sebagai sumber fakta atau referensi.
-- **Pengecekan manusia:** angka pada tabel (`n`, `r`, ρ, kemiringan, `R²`, koefisien regresi berganda) diverifikasi dengan implementasi ulang independen atas CSV yang sama dan cocok dengan angka Tim 07 (`142`, `r = 0.727`, regresi `IPK = 0.055 × Jam + 2.34`). Anggota Tim 08 wajib menjalankan ulang notebook [`S-C02`](../../../notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb) dan memastikan angka sama.
+- **Peran AI:** AI membantu membuat kerangka awal, merapikan bahasa, dan menyarankan draf sel notebook analisis/visualisasi. AI tidak dipakai sebagai sumber fakta atau referensi.
+- **Bagian yang ditinjau atau diubah manusia:** penulis menghitung ulang secara independen angka pada skenario A/B/C dan regresi berganda (`n`, `r`, ρ, kemiringan, `R²`, dan koefisien), mencocokkannya dengan CSV sintetis, memeriksa tautan DOI dan kecocokan referensi dengan klaim, serta merevisi kalimat kausal menjadi interpretasi asosiasi. Contoh kode validasi di bagian reproduksibilitas diberi pesan kegagalan yang menjelaskan nilai yang diharapkan dan langkah pemeriksaan.
+- **Batas bukti untuk kode notebook:** notebook S-C02 berada pada PR terpisah (#29), bukan pada perubahan PR K-C02 ini. Karena itu, catatan ini tidak mengklaim bahwa sel notebook telah dijalankan ulang oleh anggota lain; catat nomor sel dan perubahan manual pada notebook setelah pemeriksaan tersebut benar-benar dilakukan.
+- **Pengecekan manusia:** angka pada tabel (`n`, `r`, ρ, kemiringan, `R²`, koefisien regresi berganda) diverifikasi dengan implementasi ulang independen atas CSV yang sama dan cocok dengan angka Tim 07 (`142`, `r = 0.727`, regresi `IPK = 0.055 × Jam + 2.34`). Anggota Tim 08 perlu menjalankan ulang notebook [`S-C02`](../../../notebooks/04_02_02_pandas_matplotlib_reproduksibilitas.ipynb) dan memastikan angka sama.
 - **Data:** hanya dataset sintetis (NIM fiktif). Tidak ada data pribadi, kredensial, atau API key.
 
 ## Peer review, uji pengguna, dan refleksi
 
-- Reviewer dari tim lain: Tim 09 (mitra review Tim 08 pada `governance/team-roster.csv`); review belum dilakukan.
-- Bukti uji: verifikasi silang angka oleh penulis (implementasi ulang independen) sudah dilakukan; eksekusi notebook di Jupyter/Colab oleh anggota Tim 08 dan uji pengguna di luar Tim 07–08 belum dicatat.
-- Temuan dan revisi: belum ada umpan balik reviewer; catatan akan ditambahkan setelah review Tim 09.
-- Tautan PR/Issue: akan dicantumkan setelah Pull Request dibuka secara manual oleh koordinator Tim 08.
+- **Peer review:** Natasha Aurellia (Tim 09) meninjau K-C02 pada 6 Desember 2026 dan meminta perubahan. Catatannya meminta penjelasan homoskedastisitas, pesan `assert` yang informatif, rincian bagian yang ditinjau manusia dari keluaran AI, eksekusi ulang notebook oleh anggota lain, dan uji pengguna di luar Tim 07–08.
+- **Tindak lanjut review:** penjelasan homoskedastisitas, contoh pesan `assert`, serta rincian pemeriksaan dan batas bukti penggunaan AI ditambahkan pada revisi ini. Eksekusi notebook oleh anggota lain dan uji pengguna eksternal masih menunggu bukti nyata; keduanya tidak dianggap lulus hanya berdasarkan klaim penulis.
+- **Bukti reproduksibilitas:** angka tabel telah dicocokkan lewat implementasi ulang independen. Eksekusi ulang penuh notebook S-C02 dan hasil uji pengguna belum dicatat.
+- **Uji pengguna (rencana dan status):** peserta yang diminta adalah satu mahasiswa di luar Tim 07–08. Minta peserta menemukan perubahan nilai `r` antara skenario A dan B, menilai apakah contoh laporan menyatakan kausalitas, lalu menjelaskan langkah untuk menjalankan ulang analisis. Catat tanggal, peran peserta tanpa data pribadi, tugas yang selesai/tidak selesai, bagian yang membingungkan, dan saran peserta. **Status: menunggu pelaksanaan; hasil belum tersedia.**
+- **Tautan PR/Issue:** PR artefak ini: [#32](https://github.com/azral1962/kipp-triune-academic-commons/pull/32). PR integrasi studi kasus terkait: [#16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16). Notebook praktik S-C02 diajukan terpisah pada [PR #29](https://github.com/azral1962/kipp-triune-academic-commons/pull/29).
 
-> **Status DRAFT:** isi sudah lengkap, tetapi status tetap `draft` hingga peer review lintas tim (Tim 09) dan uji pengguna selesai.
+> **Status REVIEWED:** peer review Tim 09 telah diterima dan tindak lanjut tekstualnya dicatat. Eksekusi ulang notebook oleh anggota lain serta uji pengguna eksternal masih tertunda; bagian tersebut akan diperbarui setelah bukti tersedia.
