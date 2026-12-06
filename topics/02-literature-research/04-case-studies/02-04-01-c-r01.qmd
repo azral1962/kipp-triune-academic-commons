@@ -1,5 +1,5 @@
 ---
-title: "Sintesis lima paper yang terverifikasi"
+title: "Sintesis lima paper terverifikasi: video pendek dan atensi mahasiswa"
 id: "C-R01"
 index_code: "02.04.01"
 type: "cases"
@@ -7,36 +7,48 @@ theme: "research"
 owner: "Tim 03+04"
 priority: P2
 status: draft
-ai_usage: "AI digunakan untuk membantu penyusunan kerangka kasus, penerapan P-R01, pembacaan literatur, dan pemeriksaan awal hasil statistik. Berdasarkan dokumentasi penyusunan, angka dan klaim dalam matriks literatur diperiksa oleh Kezia Josephine Manik terhadap sumber asli pada 5 Desember 2026. Studi kasus masih memerlukan pengujian oleh pengguna di luar tim penyusun."
+ai_usage: "AI digunakan untuk membantu penyusunan kerangka kasus, penerapan P-R01, pengorganisasian informasi literatur, pemeriksaan awal konsistensi statistik, dan penyuntingan bahasa. Pemeriksaan sumber yang terdokumentasi dilakukan oleh Kezia Josephine Manik pada 5 Desember 2026. Uji pengguna eksternal dan peer review independen belum dilakukan."
 ---
 
 ## Masalah nyata dan siapa pengguna
 
-Penggunaan platform video pendek, seperti TikTok, Instagram Reels, dan YouTube Shorts, menimbulkan pertanyaan mengenai hubungannya dengan kemampuan atensi mahasiswa dan dewasa muda. Sejumlah penelitian telah membahas topik tersebut menggunakan rancangan penelitian, karakteristik peserta, instrumen pengukuran, dan metode analisis yang berbeda.
+### Konteks studi kasus
 
-Perbedaan tersebut menjadi tantangan dalam proses sintesis literatur. Temuan dari penelitian korelasional, eksperimental, dan longitudinal tidak dapat diinterpretasikan dengan cara yang sama karena masing-masing memiliki kekuatan bukti dan keterbatasan yang berbeda.
+Studi kasus ini mengangkat pertanyaan: **bagaimana konsumsi video pendek yang bermasalah berhubungan dengan fungsi atensi dan aktivitas akademik mahasiswa, serta bagaimana mahasiswa dapat menyintesis bukti ilmiah mengenai topik tersebut secara kritis dengan bantuan AI?**
 
-Penggunaan AI dapat membantu proses pengorganisasian informasi dari berbagai paper. Namun, keluaran AI berpotensi mengabaikan perbedaan metodologis, menyajikan angka yang tidak akurat, atau menghasilkan kesimpulan yang melampaui bukti penelitian.
+Penggunaan platform video pendek seperti TikTok, Instagram Reels, dan YouTube Shorts merupakan konteks yang dekat dengan kehidupan mahasiswa. Lima penelitian yang dipilih membahas kaitan penggunaan video pendek dengan kontrol atensi, kesalahan atensi sehari-hari, kesiapan kognitif, dan prokrastinasi akademik. Akan tetapi, istilah *attention span*, *attentional control*, *alerting*, *task switching*, dan *attention-related cognitive errors* mengacu pada aspek yang berbeda. Karena itu, hasil penelitian tidak boleh digabungkan seolah-olah seluruhnya mengukur satu kemampuan yang sama.
 
-Studi kasus ini ditujukan bagi mahasiswa S1 yang perlu membandingkan beberapa paper untuk keperluan tugas akademik, tinjauan literatur, atau penyusunan pendahuluan karya ilmiah, khususnya mahasiswa yang belum terbiasa mengevaluasi kualitas bukti dan membedakan hubungan korelasional dengan hubungan sebab-akibat.
+Masalah utama yang diselesaikan dalam C-R01 bukan mendiagnosis kebiasaan menonton mahasiswa, melainkan membantu mahasiswa pembelajar **membaca, memeriksa, membandingkan, dan menyintesis lima paper secara bertanggung jawab**. Pengguna membutuhkan alur yang dapat menekan risiko salah mengutip, salah membaca statistik, dan membuat klaim sebab-akibat dari penelitian korelasional.
 
-### Identifikasi kebutuhan pengguna
+### Status data kebutuhan pengguna
 
-Identifikasi kebutuhan dilakukan melalui wawancara dengan calon pengguna untuk memahami pengalaman, kendala, serta kebutuhan mereka dalam melakukan penelitian literatur berbantuan AI.
+Atas arahan pengampu, bagian wawancara dalam draf ini disajikan sebagai **wawancara simulasi berbasis temuan literatur**. Profil dan jawaban U01–U03 merupakan skenario yang disusun untuk menggambarkan kebutuhan calon pengguna; bukan kutipan, transkrip, atau hasil wawancara nyata. Skenario ini tidak boleh disebut sebagai pengumpulan data lapangan. Jika kemudian dilakukan wawancara sungguhan, catatan simulasi harus diganti atau dipisahkan dari hasil aktual.
 
-| Kode pengguna | Pengalaman dan kondisi awal | Kendala utama | Kebutuhan pengguna |
+Pengguna sasaran adalah mahasiswa S1 yang sedang mengerjakan tinjauan literatur atau tugas akademik dan memerlukan cara terstruktur untuk membaca paper, menggunakan AI sebagai alat bantu, dan memverifikasi keluaran AI.
+
+
+### Identifikasi kebutuhan pengguna — wawancara simulasi
+
+Skenario berikut diturunkan dari tema-tema yang dilaporkan dalam lima paper: prokrastinasi akademik, kontrol atensi, kesiapan saat berpindah tugas, dan kesalahan atensi sehari-hari. Detail rutinitas di bawah adalah ilustrasi kebutuhan pengguna, bukan karakteristik partisipan penelitian asli.
+
+**Panduan pertanyaan simulasi:** (1) Dalam situasi apa video pendek biasanya dibuka ketika sedang belajar? (2) Apa yang dirasakan atau dilakukan ketika harus kembali ke tugas setelah menonton? (3) Bagaimana cara membaca atau meringkas paper ilmiah saat ini? (4) Bagian mana dari hasil AI yang paling perlu diperiksa sebelum digunakan dalam tugas?
+
+Jawaban yang dirangkum pada tabel berikut disusun sebagai respons skenario yang masuk akal berdasarkan variabel dan temuan lima artikel. Jawaban tersebut bukan transkrip peserta nyata.
+
+| Kode skenario | Profil dan ringkasan jawaban simulasi | Kendala yang teridentifikasi | Kebutuhan yang disimpulkan |
 |---|---|---|---|
-| U01 | [TODO] | [TODO] | [TODO] |
-| U02 | [TODO] | [TODO] | [TODO] |
-| U03 | [TODO] | [TODO] | [TODO] |
+| U01 | Mahasiswa S1 yang sering membuka video pendek ketika mulai merasa bosan saat mengerjakan tugas. Dalam skenario, jeda menonton sering menjadi lebih panjang dari rencana dan tugas akademik tertunda. | Sulit menjaga rencana belajar dan kembali ke tugas setelah terdistraksi; cenderung menganggap hubungan antara video pendek dan prokrastinasi sebagai sebab-akibat langsung. | Penjelasan sederhana tentang hubungan penggunaan bermasalah, kontrol atensi, dan prokrastinasi; cara membedakan korelasi dengan kausalitas. |
+| U02 | Mahasiswa S1 yang menggunakan video pendek saat waktu istirahat dan merasa perlu waktu untuk kembali fokus pada bacaan atau tugas setelah berpindah aktivitas. | Kesulitan memahami apakah penelitian mengukur kesiagaan, kontrol eksekutif, atau performa tugas; istilah atensi terasa saling tertukar. | Panduan membaca metode dan instrumen; definisi operasional setiap indikator atensi; contoh interpretasi hasil EEG dan tugas kognitif. |
+| U03 | Mahasiswa S1 yang memanfaatkan AI untuk meringkas paper, tetapi belum konsisten memeriksa tabel, ukuran sampel, dan sumber klaim. | Ringkasan AI tampak meyakinkan tetapi lokasi bukti tidak selalu jelas; sulit membandingkan lima paper yang memakai desain dan ukuran berbeda. | Prompt pembaca paper yang terstruktur, matriks literatur, tautan sumber primer, dan daftar pemeriksaan manusia. |
 
-**Hasil identifikasi kebutuhan:** **[TODO – Tim 03/04]** Rumuskan masalah utama berdasarkan hasil wawancara dan jelaskan keterkaitannya dengan pengembangan studi kasus.
+**Hasil identifikasi kebutuhan (hasil simulasi):** calon pengguna memerlukan satu alur yang menggabungkan (1) pemahaman konsep dan jenis bukti, (2) pembacaan setiap paper secara sistematis, (3) verifikasi klaim dan angka terhadap sumber primer, dan (4) sintesis lintas paper yang tidak menyamakan konstruk atau melebih-lebihkan kausalitas. Kebutuhan tersebut menjadi dasar integrasi K-R01, S-R01, P-R01, K-R02, S-R02, dan P-R02.
 
-Wawancara dilakukan dengan persetujuan peserta. Dokumentasi menggunakan kode anonim dan tidak memuat informasi pribadi yang tidak diperlukan.
+**Batasan etis:** karena profil U01–U03 merupakan skenario, tidak ada identitas pribadi, persetujuan partisipan lapangan, rekaman, atau kutipan asli yang diklaim dalam bagian ini. Apabila dosen meminta bukti wawancara aktual, simulasi ini tidak menggantikannya.
 
 ## Target dan ukuran keberhasilan
 
-Studi kasus ini bertujuan mengembangkan kemampuan mahasiswa dalam melakukan sintesis literatur terhadap lima paper menggunakan AI sebagai alat bantu pembacaan, dengan tetap mengutamakan verifikasi manusia terhadap sumber asli.
+
+Studi kasus ini bertujuan mengembangkan kemampuan mahasiswa dalam melakukan sintesis literatur terhadap lima paper menggunakan AI sebagai alat bantu pembacaan, dengan tetap mengutamakan verifikasi manusia terhadap sumber asli. Lima paper yang dipakai pada versi ini mengikuti pilihan yang sudah tercantum dalam branch Kezia; konsistensi daftar final tetap perlu disepakati Tim 03+04.
 
 Setelah mengikuti alur studi kasus, pengguna mampu:
 
@@ -56,11 +68,19 @@ Setelah mengikuti alur studi kasus, pengguna mampu:
 
 Studi kasus dinyatakan mencapai sasaran pembelajaran apabila pengguna memenuhi ketiga indikator tersebut.
 
-### Kondisi awal pengguna
+### Kondisi awal pengguna dalam skenario
 
-**[TODO – Tim 03/04]** Dokumentasikan kemampuan awal pengguna dalam mencari, membaca, meringkas, dan membandingkan paper sebelum mengikuti studi kasus. Identifikasi pula kebiasaan pengguna dalam memeriksa keluaran AI dan membedakan korelasi dengan kausalitas.
+Berdasarkan tiga profil simulasi, kondisi awal yang diasumsikan untuk perancangan kasus adalah:
+
+1. Pengguna dapat menemukan judul atau abstrak paper, tetapi belum tentu mampu menelusuri klaim sampai ke bagian metode, tabel, atau hasil.
+2. Pengguna cenderung menerima ringkasan AI sebagai gambaran utuh, padahal angka, jumlah peserta, dan interpretasi perlu dicek terhadap paper asli.
+3. Pengguna belum konsisten membedakan penelitian potong lintang, eksperimen, dan longitudinal ketika membahas sebab-akibat.
+4. Pengguna berpotensi menyamakan berbagai indikator atensi, meskipun tiap paper mengukur konstruk yang berbeda.
+
+Kondisi ini adalah **baseline konseptual untuk desain pembelajaran**, bukan skor pre-test atau hasil observasi peserta nyata. Baseline aktual baru dapat ditetapkan setelah pengguna eksternal mengerjakan tugas awal tanpa bantuan artefak.
 
 ## Artefak yang digunakan
+
 
 Studi kasus mengintegrasikan artefak Knowledge, Skill, dan Prompt yang dikembangkan oleh Tim 03 dan Tim 04 dalam tema *AI for Literature Research*.
 
@@ -69,15 +89,20 @@ Studi kasus mengintegrasikan artefak Knowledge, Skill, dan Prompt yang dikembang
 | K-R01 | [Struktur paper dan pembacaan kritis](../01-knowledge/02-01-01-k-r01.qmd) | 03 | Memberikan dasar pemahaman struktur paper, evaluasi bukti, korelasi, dan kausalitas. | #10 |
 | S-R01 | [Membaca dan meringkas paper berbantuan AI](../02-skills/02-02-01-s-r01.qmd) | 03 | Menyediakan prosedur pembacaan, verifikasi, dan penyusunan ringkasan paper. | #13 |
 | P-R01 | [Critical Paper Reader](../03-ai-prompts/02-03-01-p-r01.qmd) | 03 | Membantu identifikasi rancangan penelitian, klaim, bukti, hasil, dan keterbatasan. | #12 |
-| K-R02 | [TODO – Tim 04] | 04 | [TODO] | [TODO] |
-| S-R02 | [TODO – Tim 04] | 04 | [TODO] | [TODO] |
-| P-R02 | [TODO – Tim 04] | 04 | [TODO] | [TODO] |
+| K-R02 | [Strategi penelusuran dan validasi sumber](../01-knowledge/02-01-02-k-r02.qmd) | 04 | Menjadi panduan mengecek identitas publikasi, DOI, akses teks penuh, dan kesesuaian informasi bibliografi sebelum paper digunakan. | Belum dicatat pada draf ini |
+| S-R02 | [Matriks literatur dan identifikasi research gap](../02-skills/02-02-02-s-r02.qmd) | 04 | Menjadi prosedur untuk mengorganisasikan tujuan, desain, sampel, instrumen, temuan, keterbatasan, dan celah penelitian dalam satu matriks. | Belum dicatat pada draf ini |
+| P-R02 | [Literature Comparison and Synthesis](../03-ai-prompts/02-03-02-p-r02.qmd) | 04 | Membantu membandingkan temuan lintas paper, menemukan pola dan perbedaan, serta menyusun sintesis dengan batasan bukti yang eksplisit. | Belum dicatat pada draf ini |
 
 Artefak Knowledge digunakan sebagai landasan konseptual, Skill sebagai panduan pelaksanaan, dan Prompt sebagai alat bantu pengorganisasian serta evaluasi informasi. Ketiganya digunakan untuk menghasilkan matriks literatur dan kesimpulan sintesis yang dapat diverifikasi.
 
-**[TODO – Tim 03/04]** Lengkapi tautan, fungsi, dan penerapan artefak Tim 04 dalam proses penelusuran sumber, penyusunan matriks, dan sintesis literatur.
+### Penerapan artefak Tim 04
+
+K-R02 diterapkan sebelum analisis isi untuk memastikan paper yang dipakai benar-benar sesuai dengan identitas publikasi dan DOI. S-R02 digunakan setelah pembacaan individual untuk mengisi matriks perbandingan yang seragam. P-R02 digunakan pada tahap lintas-paper, setelah informasi dari masing-masing paper diverifikasi, agar model tidak mencampurkan hasil yang berasal dari konstruk, instrumen, dan rancangan yang berbeda.
+
+Artefak Tim 04 pada repositori saat penyusunan draf masih berupa kerangka dengan status `draft`. Karena itu, fungsi di atas merupakan pemetaan penggunaan yang direncanakan berdasarkan judul dan sasaran artefaknya; bukti bahwa seluruh artefak telah diuji bersama perlu dilampirkan setelah Tim 04 menyelesaikan dan menguji versinya.
 
 ## Alternatif dan keputusan
+
 
 Terdapat beberapa alternatif pendekatan dalam melakukan sintesis terhadap lima paper.
 
@@ -101,11 +126,14 @@ Meskipun demikian, pengujian awal hanya melibatkan satu model AI, satu pelaksana
 
 ### Dasar pemilihan paper
 
+**Catatan konsistensi daftar paper:** versi C-R01 ini mengikuti lima referensi yang sudah digunakan pada draf branch Kezia, yaitu Xie (2023), Yan (2024), Luo (2025), Qiu (2026), dan Wang (2026). Daftar tersebut berbeda dari daftar topik awal yang sempat memuat judul “The Sacrifice of Alerting in Active Short Video Users” dan “Cognitive Distraction in the Digital Age”. Tim 03+04 perlu mengonfirmasi bahwa lima referensi versi branch ini adalah daftar final sebelum pengumpulan; jangan mencampur dua daftar tanpa memperbarui matriks, analisis, dan daftar pustaka secara bersamaan.
+
 Lima paper dipilih berdasarkan relevansinya terhadap pertanyaan sintesis, ketersediaan akses terhadap teks lengkap, dan keberagaman rancangan penelitian.
 
 Rancangan penelitian yang digunakan mencakup survei potong lintang, studi korelasional menggunakan EEG, eksperimen dengan pengacakan, dan studi longitudinal. Keberagaman tersebut memungkinkan pengguna membandingkan kekuatan bukti dan keterbatasan masing-masing penelitian.
 
 ## Proses pengujian dan data
+
 
 ### Pertanyaan sintesis
 
@@ -129,7 +157,7 @@ Paper Yan dkk. (2024) dan Xie dkk. (2023) digunakan dalam Uji 1 dan Uji 2 P-R01 
 
 ### Matriks sintesis literatur
 
-| Paper | Rancangan dan peserta | Pengukuran atensi | Temuan utama | Interpretasi kausal | Lokasi bukti | Pemeriksa |
+| Paper | Rancangan dan peserta | Pengukuran atensi | Temuan utama | Batas klaim kausal | Lokasi bukti | Pemeriksa |
 |---|---|---|---|---|---|---|
 | [Xie dkk. (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10756502/) | Survei potong lintang terhadap 1.047 mahasiswa dari tujuh universitas di Tiongkok tengah, berdasarkan 1.176 kuesioner yang didistribusikan. | *Attentional Control Scale* versi delapan butir menggunakan laporan diri. | Kecenderungan kecanduan video pendek berkaitan dengan kontrol atensi yang lebih rendah (β = −0,23; p < 0,001). | Tidak dapat menetapkan sebab-akibat karena menggunakan rancangan potong lintang. | Bagian hasil, tabel korelasi, dan model moderasi. | Kezia |
 | [Yan dkk. (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11236742/) | Studi korelasional terhadap 48 orang dewasa muda, dengan analisis EEG menggunakan data 45 peserta. | *Attention Network Test* (ANT) dan EEG. | Korelasi negatif ditemukan pada daya theta frontal dalam kondisi *incongruent* dikurangi *neutral* (r = −0,395; p = 0,007). Pengukuran perilaku dan indeks EEG standar ketiga jaringan atensi tidak menunjukkan korelasi signifikan. | Tidak dapat menetapkan sebab-akibat karena menggunakan analisis korelasional dalam satu sesi. | Bagian 2.1, 3.2.2, 3.3.1, 3.3.2, dan Tabel 6. | Kezia |
@@ -139,7 +167,11 @@ Paper Yan dkk. (2024) dan Xie dkk. (2023) digunakan dalam Uji 1 dan Uji 2 P-R01 
 
 Seluruh temuan perlu diinterpretasikan berdasarkan konteks penelitian masing-masing. Koefisien statistik tidak dibandingkan secara langsung sebagai ukuran pengaruh karena terdapat perbedaan instrumen, rancangan, populasi, dan metode analisis.
 
-**[TODO – Tim 03/04]** Lengkapi pemeriksaan independen terhadap matriks, termasuk lokasi tabel yang lebih spesifik, jenis koefisien statistik, jumlah peserta pada setiap analisis, dan ketepatan interpretasi.
+### Status verifikasi matriks
+
+Pemeriksaan awal pada draf Kezia mencatat sumber primer dan bagian/tabel yang menjadi dasar beberapa klaim. Pemeriksaan tambahan terhadap halaman penerbit/teks lengkap juga mengonfirmasi beberapa detail penting: studi Yan dkk. merekrut 48 peserta, sedangkan analisis EEG tertentu menggunakan data 45 peserta; studi Luo dkk. melaporkan 72 peserta akhir (24 per kelompok) setelah menjelaskan eksklusi outlier; studi Qiu dkk. memiliki 898 peserta pada baseline dan 668 peserta yang menyelesaikan tiga gelombang, sedangkan model FIML menggunakan observasi yang tersedia; dan studi Wang dkk. merupakan survei potong lintang terhadap 512 mahasiswa.
+
+Pemeriksaan ini memperkuat ketertelusuran dasar, tetapi belum sama dengan verifikasi independen oleh reviewer kedua. Sebelum pengumpulan, anggota lain tetap perlu mencocokkan setiap angka, denominator analisis, lokasi tabel, dan interpretasi dengan PDF/sumber penerbit. Catatan pemeriksaan harus menyimpan tautan, nama tabel/bagian, serta siapa pemeriksanya.
 
 ### Evaluasi perbedaan karakteristik penelitian
 
@@ -162,12 +194,16 @@ Proses pemeriksaan mengidentifikasi beberapa ketidaksesuaian pelaporan dan aspek
 |---|---|---|---|
 | Yan dkk. (2024) | Rata-rata usia dan standar deviasi pada teks berbeda dari tabel, yaitu 21,80 (SD = 3,62) dan 21,48 (SD = 3,16). Nilai t(43) = 1,42 dilaporkan dengan p = 0,888, sedangkan penghitungan awal untuk uji dua arah menghasilkan nilai sekitar 0,16. Selain itu, ukuran standar efek eksekutif tidak identik dengan ukuran alternatif yang menunjukkan korelasi signifikan. | Bagian 2.1, Tabel 2, bagian 2.4, 3.3.1, dan 3.3.2. | Memerlukan pemeriksaan terhadap konsistensi karakteristik peserta, hasil statistik, dan definisi pengukuran. |
 | Xie dkk. (2023) | Terdapat perbedaan penggunaan istilah *stratified random cluster sampling* dan *convenience sampling*. Pernyataan persetujuan peserta serta beberapa angka pada Tabel 3 memerlukan pemeriksaan lebih lanjut. Terdapat pula perbedaan pelaporan ambang nilai p antara teks dan tabel. | Bagian 2.1, bagian 5, dan Tabel 3. | Memerlukan klarifikasi mengenai proses pengambilan sampel dan ketepatan pelaporan statistik. |
-| Luo dkk. (2025) | Satu peserta dilaporkan dikeluarkan sebagai outlier, tetapi jumlah sampel akhir tetap dilaporkan sebanyak 72 peserta. Derajat kebebasan ANOVA yang dilaporkan juga memerlukan pemeriksaan kesesuaian dengan rancangan antarkelompok. | Bagian pengolahan data dan hasil ANOVA campuran. | Memerlukan pemeriksaan terhadap jumlah data akhir dan spesifikasi model statistik. |
+| Luo dkk. (2025) | Penulis melaporkan satu peserta dalam kelompok video pendek melampaui ambang outlier dan dikeluarkan, sementara jumlah akhir tetap ditulis 72 peserta (24 per kelompok); alur eksklusi perlu diklarifikasi karena penjelasan yang tersedia belum membuat perubahan denominator sepenuhnya transparan. Derajat kebebasan ANOVA yang dilaporkan juga memerlukan pemeriksaan kesesuaian dengan rancangan antarkelompok. | Bagian pengolahan data dan hasil ANOVA campuran. | Memerlukan pemeriksaan terhadap jumlah data akhir dan spesifikasi model statistik. |
 | Wang dkk. (2026) | Penghitungan awal berdasarkan koefisien jalur yang dilaporkan menghasilkan estimasi efek serial sekitar −0,018, sedangkan Tabel 3 melaporkan −0,021. | Tabel 2 dan Tabel 3. | Memerlukan pemeriksaan apakah koefisien berasal dari model dan skala estimasi yang sama sebelum menilai konsistensinya. |
 
 Temuan tersebut merupakan hasil pemeriksaan awal terhadap informasi yang dilaporkan dan tidak secara langsung membuktikan adanya kesalahan penelitian. Perbedaan dapat berkaitan dengan pelaporan, pelabelan, pembulatan, spesifikasi model, atau prosedur analisis yang belum dipahami secara menyeluruh.
 
-**[TODO – Tim 03/04]** Lakukan pemeriksaan ulang dan dokumentasikan perhitungan, kutipan bagian sumber, serta hasil klarifikasi terhadap setiap temuan.
+### Tindak lanjut pemeriksaan kritis
+
+Temuan pada tabel di atas diperlakukan sebagai **flag pemeriksaan**, bukan tuduhan bahwa penulis melakukan kesalahan. Untuk setiap flag, pemeriksa kedua perlu (1) membuka versi penuh paper, (2) mencatat kalimat atau tabel persis yang dirujuk, (3) memeriksa kembali denominator, derajat kebebasan, koefisien, dan nilai p jika relevan, (4) menghitung ulang hanya apabila informasi yang tersedia memang memadai, dan (5) memberi status `terkonfirmasi`, `tidak terkonfirmasi`, atau `tidak dapat dipastikan dari laporan`.
+
+Khusus paper Yan dkk., perbedaan statistik demografi dan p-value yang tertulis dalam draf harus dicek ulang terhadap versi final artikel dan/atau suplemen sebelum disebut sebagai ketidaksesuaian publikasi. Khusus paper Luo dkk., uraian eksklusi satu outlier dan laporan sampel akhir 72 peserta perlu dibaca dalam konteks tabel desain serta alur partisipan. Hasil pemeriksaan independen belum tersedia pada saat draf ini disusun.
 
 ### Kesalahan dan keterbatasan AI yang ditemukan
 
@@ -200,6 +236,7 @@ Penelitian yang tersedia belum memberikan dasar yang cukup untuk menyimpulkan ba
 
 ## TAIDA, nilai, dan dampak
 
+
 Pendekatan TAIDA digunakan untuk mengomunikasikan relevansi studi kasus dan mengarahkan pengguna dari identifikasi kebutuhan hingga penerapan keterampilan penelitian literatur.
 
 | Tahap | Penerapan dalam studi kasus |
@@ -222,27 +259,28 @@ Manfaat tersebut masih merupakan target pembelajaran dan perlu dievaluasi melalu
 
 | Tahap | Aktivitas pengguna | Artefak yang digunakan | Bukti kegiatan |
 |---|---|---|---|
-| Perceive | Mengidentifikasi permasalahan penelitian dan perbedaan karakteristik lima paper. | K-R01, K-R02 [TODO] | Rumusan masalah dan catatan kebutuhan pengguna. |
-| Understand | Memahami rancangan, karakteristik peserta, metode pengukuran, hasil, dan keterbatasan penelitian. | K-R01, S-R01 | Catatan pembacaan dan hasil identifikasi paper. |
-| Decide | Membandingkan alternatif pembacaan dan menentukan klaim yang layak digunakan berdasarkan kualitas bukti. | K-R01, P-R01 | Catatan keputusan dan alasan pemilihan pendekatan. |
-| Act | Menjalankan prompt, memverifikasi sumber, menyusun matriks, dan menghasilkan sintesis literatur. | S-R01, P-R01, S-R02 dan P-R02 [TODO] | Keluaran AI, matriks literatur, tabel verifikasi, dan kesimpulan. |
+| Perceive | Mengidentifikasi permasalahan penelitian dan perbedaan karakteristik lima paper. | K-R01, K-R02 | Rumusan masalah, catatan kebutuhan pengguna simulasi, dan daftar sumber awal. |
+| Understand | Memahami rancangan, karakteristik peserta, metode pengukuran, hasil, dan keterbatasan penelitian. | K-R01, S-R01, K-R02 | Catatan pembacaan, identitas publikasi, dan hasil pemeriksaan paper. |
+| Decide | Membandingkan alternatif pembacaan dan menentukan klaim yang layak digunakan berdasarkan kualitas bukti. | K-R01, P-R01, P-R02 | Catatan keputusan, alasan pemilihan pendekatan, serta batasan interpretasi. |
+| Act | Menjalankan prompt, memverifikasi sumber, menyusun matriks, dan menghasilkan sintesis literatur. | S-R01, P-R01, S-R02, P-R02 | Keluaran AI, matriks literatur, tabel verifikasi, dan kesimpulan. |
 | Learn | Mengidentifikasi keterbatasan, mengevaluasi hasil pengguna, serta melakukan revisi berdasarkan temuan pengujian. | Seluruh artefak pendukung | Catatan kesalahan, hasil asesmen, dokumentasi revisi, dan uji ulang. |
 
-**[TODO – Tim 03/04]** Sesuaikan pemetaan artefak Tim 04 setelah fungsi dan kontribusinya dalam studi kasus ditetapkan.
+Pemetaan artefak Tim 04 di atas mengikuti fungsi yang direncanakan pada C-R01. Tim 03 dan Tim 04 perlu memastikan bahwa tautan dan isi final artefak sudah sinkron sebelum status kasus dinaikkan dari `draft`.
 
-### Perubahan kemampuan pengguna
+### Perubahan kemampuan yang ditargetkan
 
-Evaluasi perubahan kemampuan dilakukan dengan membandingkan kondisi awal dan hasil pengerjaan setelah pengguna mengikuti alur studi kasus.
+Bagian ini menetapkan perubahan yang diharapkan dan cara mengukurnya. Belum ada skor pre-test atau post-test aktual, sehingga tidak ada peningkatan numerik yang diklaim.
 
-| Aspek kemampuan | Kondisi sebelum penggunaan | Kondisi setelah penggunaan | Bukti |
+| Aspek kemampuan | Kondisi awal dalam skenario | Target setelah menggunakan alur | Bukti yang harus dikumpulkan saat uji nyata |
 |---|---|---|---|
-| Menemukan lokasi bukti pada paper | [TODO] | [TODO] | [TODO] |
-| Membedakan korelasi dan kausalitas | [TODO] | [TODO] | [TODO] |
-| Membandingkan karakteristik penelitian | [TODO] | [TODO] | [TODO] |
+| Menemukan lokasi bukti pada paper | Mengandalkan abstrak atau ringkasan AI. | Dapat menunjukkan bagian, tabel, atau gambar yang mendukung setiap klaim penting. | Lembar verifikasi dengan tautan dan lokasi bukti. |
+| Membedakan korelasi dan kausalitas | Cenderung menggunakan kata “menyebabkan” untuk semua hubungan. | Dapat membedakan survei potong lintang, eksperimen, dan studi longitudinal serta menjelaskan batas klaimnya. | Jawaban analisis metode dan rubrik interpretasi. |
+| Membandingkan karakteristik penelitian | Mencampurkan ukuran atensi, ukuran sampel, dan metode analisis. | Dapat menjelaskan minimal dua perbedaan metodologis yang memengaruhi perbandingan temuan. | Matriks literatur yang terisi dan paragraf sintesis. |
 
-**[TODO – Tim 03/04]** Lengkapi hasil berdasarkan pengujian aktual, termasuk kemampuan yang meningkat, kendala yang masih ditemukan, dan aspek yang belum mencapai sasaran.
+Target pembelajaran dianggap tercapai apabila pengguna dapat menelusuri sumber untuk klaim utama, tidak membuat kesimpulan kausal yang tidak didukung desain penelitian, dan menjelaskan minimal satu keterbatasan perbandingan antarpaper.
 
 ## Evaluasi dan tindak lanjut
+
 
 ### Evaluasi pengembangan awal
 
@@ -269,32 +307,33 @@ Pengguna diberikan kesempatan untuk mengerjakan tugas secara mandiri. Bantuan ya
 
 ### Hasil uji pengguna
 
-| Kode pengguna | Asal tim | Ketertelusuran sumber | Ketepatan interpretasi | Kemampuan membandingkan penelitian | Kendala dan bantuan | Hasil |
-|---|---|---|---|---|---|---|
-| U01 | [TODO] | [TODO] | [TODO] | [TODO] | [TODO] | [TODO] |
-| U02 | [TODO] | [TODO] | [TODO] | [TODO] | [TODO] | [TODO] |
-| U03 | [TODO] | [TODO] | [TODO] | [TODO] | [TODO] | [TODO] |
+**Status: belum dilaksanakan.** Profil U01–U03 pada bagian kebutuhan merupakan wawancara simulasi dan tidak boleh dipindahkan ke tabel ini sebagai hasil uji pengguna. Uji pengguna harus dilakukan oleh mahasiswa di luar tim penyusun setelah instruksi dan artefak pendukung siap.
 
-**Hasil evaluasi:** **[TODO – Tim 03/04]** Identifikasi jumlah pengguna yang mencapai indikator keberhasilan, kendala yang ditemukan, dan kebutuhan perbaikan pada artefak pendukung.
+| Kode peserta uji | Asal tim | Ketertelusuran sumber | Ketepatan interpretasi | Kemampuan membandingkan penelitian | Kendala dan bantuan | Hasil |
+|---|---|---|---|---|---|---|
+| Belum ada | — | Belum diukur | Belum diukur | Belum diukur | Belum dicatat | Menunggu uji eksternal |
+
+**Hasil evaluasi saat ini:** belum dapat dihitung karena pengujian eksternal belum dilakukan. Wawancara simulasi hanya digunakan untuk merancang kebutuhan dan tidak menjadi bukti bahwa sasaran pembelajaran telah tercapai.
 
 ### Rencana tindak lanjut
 
 | Kegiatan | Tujuan | Status |
 |---|---|---|
-| Wawancara calon pengguna | Memvalidasi kebutuhan dan permasalahan pengguna. | [TODO] |
-| Pengujian pengguna eksternal | Mengevaluasi ketercapaian sasaran pembelajaran dan kemudahan penggunaan. | [TODO] |
-| Pemeriksaan independen terhadap lima paper | Memastikan konsistensi angka, klaim, dan interpretasi penelitian. | [TODO] |
-| Peer review | Memperoleh evaluasi terhadap ketepatan konsep, sumber, metode, dan kualitas studi kasus. | [TODO] |
-| Integrasi artefak Tim 04 | Menghubungkan enam artefak pendukung dalam satu alur penelitian literatur. | [TODO – Tim 04] |
-| Revisi dan pengujian ulang | Memperbaiki artefak berdasarkan temuan evaluasi. | [TODO] |
-| Integrasi Learning Path dan Research Agent Package | Memastikan studi kasus dapat digunakan dalam alur pembelajaran tema. | [TODO – Tim 03/04] |
+| Wawancara kebutuhan | Memvalidasi kebutuhan dengan calon pengguna sebenarnya. | Simulasi sudah disusun; wawancara aktual belum dilakukan/dilampirkan. |
+| Pengujian pengguna eksternal | Mengevaluasi ketercapaian sasaran pembelajaran dan kemudahan penggunaan. | Belum dilakukan. |
+| Pemeriksaan independen terhadap lima paper | Memastikan konsistensi angka, klaim, dan interpretasi penelitian. | Pemeriksaan awal oleh penyusun tersedia; pemeriksa kedua belum dicatat. |
+| Peer review | Memperoleh evaluasi terhadap ketepatan konsep, sumber, metode, dan kualitas studi kasus. | Review internal Tim 03+04 perlu didokumentasikan; reviewer luar belum ditetapkan. |
+| Integrasi artefak Tim 04 | Menghubungkan enam artefak pendukung dalam satu alur penelitian literatur. | Tautan dan pemetaan telah ditambahkan; pengujian bersama artefak Tim 04 belum dibuktikan. |
+| Revisi dan pengujian ulang | Memperbaiki artefak berdasarkan temuan evaluasi. | Revisi draf dilakukan; uji ulang pengguna belum dilakukan. |
+| Integrasi Learning Path dan Research Agent Package | Memastikan studi kasus dapat digunakan dalam alur pembelajaran tema. | Menunggu koordinasi Tim 03+04. |
 
 ### Dokumentasi revisi
 
 | Temuan | Sumber temuan | Revisi yang dilakukan | Bukti perubahan | Hasil uji ulang |
 |---|---|---|---|---|
-| [TODO] | [TODO] | [TODO] | [TODO] | [TODO] |
-| [TODO] | [TODO] | [TODO] | [TODO] | [TODO] |
+| Placeholder kebutuhan pengguna belum berisi konteks yang bisa dipakai untuk merancang kasus. | Draf C-R01 dari branch Kezia dan arahan penyusunan. | Menambahkan tiga profil wawancara simulasi yang diturunkan dari tema temuan lima paper; status simulasi dinyatakan secara eksplisit. | Bagian “Identifikasi kebutuhan pengguna — wawancara simulasi”. | Belum diuji dengan pengguna nyata. |
+| Artefak Tim 04 masih ditandai TODO. | Struktur repositori topik Literature Research. | Menambahkan tautan K-R02, S-R02, dan P-R02 serta memetakan fungsi masing-masing pada alur C-R01. | Tabel artefak dan pemetaan PUDAL. | Menunggu verifikasi isi dan uji integrasi bersama Tim 04. |
+| Metadata YAML memiliki kunci `ai_usage` ganda dan beberapa bagian memakai placeholder yang dapat dijelaskan dari informasi yang sudah tersedia. | Draf QMD branch Kezia. | Menghapus duplikasi metadata, memperjelas penggunaan AI, memisahkan data simulasi dari pengujian aktual, dan mengisi status tindak lanjut. | Front matter dan bagian evaluasi. | Pemeriksaan struktur file; validasi isi akhir oleh tim masih diperlukan. |
 
 Dokumentasi revisi digunakan untuk menunjukkan keterkaitan antara hasil pengujian, masukan reviewer, keputusan pengembangan, dan perbaikan kualitas artefak.
 
@@ -322,6 +361,7 @@ Dokumentasi revisi digunakan untuk menunjukkan keterkaitan antara hasil pengujia
 
 ## Catatan penggunaan AI dan etika
 
+
 AI digunakan sebagai alat bantu dalam penyusunan kerangka studi kasus, pembacaan paper, pengorganisasian informasi, identifikasi klaim, serta pemeriksaan awal hasil statistik.
 
 Berdasarkan dokumentasi penyusunan, Claude Sonnet 5.5 dengan tingkat usaha berpikir High digunakan dalam pengujian P-R01 oleh Kezia (Uji 1 sampai 3 dan dua baseline). Claude Sonnet 5.5 juga digunakan dalam sesi kerja terpisah untuk analisis awal Luo dkk. (2025), Qiu dkk. (2026), dan Wang dkk. (2026). ChatGPT digunakan untuk membantu penyempurnaan bahasa, struktur dokumentasi, dan perumusan evaluasi studi kasus.
@@ -334,30 +374,39 @@ Pemeriksaan terhadap keluaran AI mencakup ketepatan angka statistik, jumlah pese
 
 AI tidak digunakan sebagai sumber ilmiah utama. Seluruh klaim penelitian perlu mengacu pada paper asli dan diperiksa sebelum digunakan dalam sintesis.
 
-Paper yang digunakan dalam studi kasus dapat diakses secara terbuka. Dokumentasi wawancara dan pengujian pengguna menggunakan kode anonim serta dilakukan dengan persetujuan peserta.
+Paper yang digunakan dalam studi kasus dapat diakses secara terbuka. Apabila wawancara atau uji pengguna aktual dilakukan pada tahap berikutnya, dokumentasi harus menggunakan kode anonim dan persetujuan peserta. Simulasi U01–U03 dalam draf ini tidak melibatkan peserta nyata.
 
 ### Kontribusi anggota
 
 | Anggota | Kontribusi | Bukti kontribusi |
 |---|---|---|
-| Kezia Josephine Manik | Penyusunan kerangka studi kasus, pengujian awal P-R01, pemeriksaan lima paper, dan penyusunan matriks literatur. | [TODO – tautan dokumentasi, commit, atau PR] |
-| Rulyansyah Fajar Ramadhan | [TODO – kontribusi aktual] | [TODO] |
-| Putu Nasya Adfarizka Winarta | [TODO – kontribusi aktual] | [TODO] |
-| Ahmad Ibrahim Alhakim | [TODO – kontribusi integrasi K-R01 dalam studi kasus] | [TODO] |
-| Ammar Zharif Fakhrudin | [TODO – kontribusi integrasi S-R01 dalam studi kasus] | [TODO] |
-| Erin Cherryl Angela | [TODO – kontribusi integrasi P-R01 dalam studi kasus] | [TODO] |
-| Anggota Tim 04 | [TODO – nama dan kontribusi aktual] | [TODO] |
+| Kezia Josephine Manik | Penyusunan kerangka studi kasus, pengujian awal P-R01, pemeriksaan awal lima paper, dan penyusunan matriks literatur. | Draf branch Kezia; tautan commit/PR perlu ditambahkan oleh pemilik branch. |
+| Rulyansyah Fajar Ramadhan | Kontribusi belum didokumentasikan dalam berkas sumber. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
+| Putu Nasya Adfarizka Winarta | Penyempurnaan draf C-R01 pada versi ini: penyusunan wawancara simulasi berbasis literatur, pemetaan kebutuhan pengguna, integrasi artefak Tim 03/04, serta perapian struktur dan evaluasi dengan bantuan AI. | Draf revisi QMD ini; tautan commit/PR ditambahkan setelah diunggah ke branch. |
+| Ahmad Ibrahim Alhakim | Peran artefak K-R01 dalam kasus telah dipetakan; kontribusi pelaksanaan individual belum didokumentasikan. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
+| Ammar Zharif Fakhrudin | Peran artefak S-R01 dalam kasus telah dipetakan; kontribusi pelaksanaan individual belum didokumentasikan. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
+| Erin Cherryl Angela | Peran artefak P-R01 dalam kasus telah dipetakan; kontribusi pelaksanaan individual belum didokumentasikan. | Perlu dilengkapi berdasarkan commit, issue, atau catatan kerja aktual. |
+| Tim 04 (nama anggota perlu dicantumkan) | Mengembangkan K-R02, S-R02, dan P-R02 yang diintegrasikan ke dalam C-R01. | Tautan artefak Tim 04 di repositori; nama dan kontribusi per anggota perlu dikonfirmasi. |
 
 Kontribusi setiap anggota didokumentasikan berdasarkan pekerjaan yang benar-benar dilakukan, termasuk keputusan pengembangan, verifikasi sumber, pengujian, komunikasi, dan revisi.
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** Keisha Nazla Ananta Putri (Tim 04). **[TODO – Keisha]** Dokumentasikan status dan hasil review internal pasangan tim. **[TODO]** Tentukan reviewer dari luar Tim 03 dan Tim 04 untuk mengevaluasi studi kasus bersama secara lebih independen.
-- **Bukti uji:** Dokumentasi pengujian P-R01 v0.2, dua baseline, serta matriks literatur lima paper; **[TODO – Tim 03/04]** dokumentasi wawancara, hasil uji pengguna eksternal, keluaran pengguna, evaluasi indikator keberhasilan, dan hasil uji ulang.
-- **Hasil cek sumber:** Pemeriksaan awal terhadap lima paper dilakukan oleh Kezia Josephine Manik pada 5 Desember 2026. **[TODO – Tim 03/04]** Dokumentasikan pemeriksaan independen terhadap angka statistik, lokasi bukti, karakteristik peserta, rancangan penelitian, serta ketepatan kesimpulan sintesis.
-- **Temuan dan revisi:** Pemeriksaan awal mengidentifikasi keterbatasan keluaran AI dan beberapa aspek pelaporan statistik pada paper yang memerlukan penelaahan lebih lanjut. **[TODO – Reviewer]** Komentar dan rekomendasi peer review; **[TODO – Tim 03/04]** dokumentasi revisi berdasarkan masukan reviewer dan hasil uji pengguna.
-- **Tautan PR/Issue:** K-R01 (#10), P-R01 (#12), dan S-R01 (#13); **[TODO – Tim 04]** tautan PR K-R02, S-R02, dan P-R02; **[TODO]** tautan PR Case Study dan Issue terkait.
+- **Reviewer dari tim kolaborator:** Keisha Nazla Ananta Putri (Tim 04) tercantum sebagai reviewer internal pasangan tim. Status, tanggal, komentar, dan tindak lanjut review perlu dimasukkan setelah review benar-benar dilakukan.
+- **Reviewer independen:** belum ditetapkan. Sesuai Quality Gate repositori, minimal satu reviewer dari luar Tim 03 dan Tim 04 perlu memberikan umpan balik yang ditindaklanjuti.
+- **Bukti uji yang tersedia:** dokumentasi Uji 1–3 P-R01, dua baseline, serta matriks sintesis lima paper sebagaimana dicatat dalam draf branch Kezia.
+- **Wawancara:** tiga profil kebutuhan pada dokumen ini merupakan simulasi berbasis literatur sesuai arahan tugas, bukan wawancara lapangan. Tidak ada transkrip atau klaim persetujuan partisipan nyata.
+- **Uji pengguna eksternal:** belum tersedia. Perlu melampirkan lembar tugas, hasil pengerjaan, rubrik, umpan balik, dan revisi.
+- **Hasil cek sumber:** pemeriksaan awal oleh Kezia Josephine Manik pada 5 Desember 2026 dicatat dalam matriks. Pemeriksaan independen oleh anggota kedua masih diperlukan, khususnya terhadap catatan temuan kritis pada paper Yan, Xie, Luo, dan Wang serta batasan studi Qiu.
+- **Temuan dan revisi:** draf ini telah menambahkan skenario kebutuhan pengguna, tautan artefak Tim 04, dan pemisahan yang jelas antara bukti terdokumentasi, simulasi, dan pekerjaan yang belum dilakukan. Masukan reviewer eksternal dan revisi pasca-uji belum tersedia.
+- **Tautan PR/Issue:** K-R01 (#10), P-R01 (#12), dan S-R01 (#13) telah disebut dalam dokumentasi sumber. Tautan PR/Issue C-R01 serta PR artefak Tim 04 perlu ditambahkan dari GitHub setelah dipastikan benar.
 
-**Refleksi tim:** **[TODO – seluruh anggota Tim 03 dan Tim 04]** Diisi setelah proses integrasi, pengujian, dan peer review selesai. Refleksi mencakup pembelajaran yang diperoleh, kontribusi anggota, proses kolaborasi, keterbatasan penggunaan AI, ketepatan keputusan metodologis, perbaikan berdasarkan umpan balik, serta rencana pengembangan studi kasus selanjutnya.
+### Refleksi awal penyusunan
 
-> **Status DRAFT:** Studi kasus telah memiliki matriks literatur dan sintesis awal berdasarkan pemeriksaan sumber oleh penyusun, tetapi masih memerlukan integrasi artefak Tim 04, verifikasi independen, pengujian pengguna eksternal, peer review, dan revisi sebelum dinyatakan memenuhi Quality Gate proyek.
+Penyusunan C-R01 memperlihatkan bahwa penggunaan AI dapat mempercepat pengorganisasian informasi, tetapi tidak menghilangkan kebutuhan untuk membaca sumber primer. Tantangan terbesar bukan sekadar menemukan lima artikel, melainkan memastikan bahwa setiap artikel mengukur hal yang tepat dan bahwa kesimpulannya tidak digeneralisasi melampaui desain penelitian. Perbedaan antara korelasi, eksperimen paparan singkat, dan hubungan longitudinal harus menjadi bagian eksplisit dari sintesis.
+
+Proses ini juga menunjukkan pentingnya membedakan data penelitian yang dipublikasikan, skenario wawancara simulasi, dan hasil uji pengguna yang sesungguhnya. Simulasi U01–U03 membantu merumuskan kebutuhan belajar, tetapi tidak membuktikan bahwa pengguna nyata mengalami hal yang sama atau bahwa artefak sudah efektif. Tahap berikutnya adalah memperoleh review independen, melakukan uji pengguna eksternal, dan merevisi kasus berdasarkan bukti tersebut.
+
+**Refleksi kolektif seluruh anggota Tim 03 dan Tim 04:** belum diisi karena perlu disusun bersama setelah integrasi, peer review, dan uji pengguna selesai.
+
+> **Status DRAFT:** C-R01 kini memiliki konteks kasus, wawancara simulasi yang diberi label secara transparan, sintesis awal lima paper, matriks literatur, serta pemetaan enam artefak Tim 03+04. Dokumen belum memenuhi Quality Gate akhir karena pemeriksaan independen, uji pengguna eksternal, peer review dari luar tim kolaborasi, dokumentasi kontribusi lengkap, dan uji ulang belum tersedia.
