@@ -1,5 +1,5 @@
 ---
-title: "Strategi penelusuran dan validasi sumber"
+title: "Strategi Penelusuran dan Validasi Sumber"
 id: "K-R02"
 index_code: "02.01.02"
 type: "knowledge"
@@ -7,32 +7,396 @@ theme: "research"
 owner: "Tim 04"
 priority: P0
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "AI generatif digunakan untuk membantu penyusunan kerangka dan penyuntingan bahasa. Seluruh konsep dan referensi harus diperiksa kembali oleh penulis melalui sumber aslinya."
 ---
 
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **strategi penelusuran dan validasi sumber** dan memeriksa contoh.]
+
+Setelah mempelajari materi ini, mahasiswa diharapkan mampu:
+
+1. Memahami cara menentukan kebutuhan informasi sebelum melakukan pencarian literatur.
+2. Menentukan kata kunci yang tepat berdasarkan topik penelitian.
+3. Menggunakan berbagai teknik pencarian, seperti Boolean Operators dan pencarian frasa.
+4. Memilih database dan sumber informasi akademik yang sesuai.
+5. Memvalidasi kredibilitas sumber menggunakan metode TRAAP.
+6. Mengidentifikasi sumber yang relevan dan dapat dipertanggungjawabkan untuk kebutuhan akademik.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+
+Dalam kegiatan akademik, mahasiswa sering mengalami kesulitan ketika mencari referensi untuk menyelesaikan tugas, membuat makalah, maupun melakukan penelitian. Salah satu penyebabnya adalah kurangnya pemahaman mengenai strategi penelusuran informasi yang efektif. Banyak mahasiswa hanya mengandalkan mesin pencari umum tanpa memperhatikan kualitas dan kredibilitas informasi yang ditemukan.
+
+Selain itu, tidak semua informasi yang tersedia di internet dapat digunakan sebagai referensi akademik. Beberapa sumber mungkin tidak memiliki penulis yang jelas, tidak mencantumkan referensi, atau menyampaikan informasi yang belum dapat dibuktikan kebenarannya. Penggunaan sumber yang kurang tepat dapat memengaruhi kualitas argumentasi dan hasil penelitian.
+
+Oleh karena itu, kemampuan melakukan penelusuran dan validasi sumber menjadi keterampilan penting bagi mahasiswa. Dengan strategi pencarian yang tepat dan proses evaluasi yang sistematis, mahasiswa dapat menemukan informasi yang relevan, menghemat waktu, serta meningkatkan kualitas karya akademik.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+### 1. Pengertian Penelusuran Sumber
+
+Penelusuran sumber merupakan proses mencari, menemukan, dan mengumpulkan informasi dari berbagai sumber untuk memenuhi kebutuhan akademik atau penelitian.
+
+Proses ini tidak hanya berfokus pada menemukan sebanyak mungkin referensi, tetapi juga memastikan bahwa informasi yang diperoleh sesuai dengan topik yang sedang dibahas.
+
+Dalam melakukan penelusuran, mahasiswa perlu memperhatikan beberapa hal:
+
+- Topik atau permasalahan yang ingin diteliti.
+- Kata kunci yang sesuai dengan topik.
+- Jenis sumber informasi yang dibutuhkan.
+- Database atau platform pencarian yang digunakan.
+- Kesesuaian informasi dengan tujuan penelitian.
+
+### 2. Jenis-Jenis Sumber Informasi
+
+Secara umum, sumber informasi dapat dibedakan menjadi tiga jenis.
+
+**a. Sumber Primer**
+
+Sumber primer merupakan sumber yang menyajikan informasi atau bukti secara langsung dari hasil penelitian maupun kejadian asli.
+
+Contoh:
+- Artikel penelitian asli.
+- Hasil eksperimen.
+- Data hasil survei.
+- Dokumen resmi.
+- Hasil wawancara penelitian.
+
+**b. Sumber Sekunder**
+
+Sumber sekunder merupakan sumber yang membahas, menganalisis, atau menginterpretasikan informasi dari sumber primer.
+
+Contoh:
+- Literature review.
+- Systematic review.
+- Buku akademik yang membahas penelitian sebelumnya.
+- Artikel analisis ilmiah.
+
+**c. Sumber Tersier**
+
+Sumber tersier merupakan sumber yang mengumpulkan dan merangkum informasi dari sumber primer maupun sekunder.
+
+Contoh:
+- Ensiklopedia.
+- Kamus.
+- Direktori.
+- Buku referensi umum.
+
+Pemilihan jenis sumber perlu disesuaikan dengan tujuan penelitian. Jika ingin menganalisis hasil eksperimen, sumber primer biasanya lebih tepat. Sementara itu, sumber sekunder dapat membantu memahami perkembangan penelitian dalam suatu bidang.
+
+### 3. Strategi Penelusuran Sumber
+
+Agar pencarian informasi lebih efektif, mahasiswa dapat menerapkan beberapa strategi berikut.
+
+**a. Menentukan Kata Kunci (Keywords)**
+
+Kata kunci merupakan istilah utama yang digunakan untuk mencari informasi. Kata kunci sebaiknya diambil dari konsep penting dalam topik penelitian.
+
+Contoh topik:
+
+"Penggunaan Artificial Intelligence dalam meningkatkan efektivitas pembelajaran mahasiswa."
+
+Kata kunci yang dapat digunakan:
+- Artificial Intelligence.
+- AI in Education.
+- Student Learning.
+- Learning Effectiveness.
+- Higher Education.
+
+Penggunaan sinonim dan istilah dalam bahasa Inggris juga dapat memperluas hasil pencarian.
+
+**b. Menggunakan Boolean Operators**
+
+Boolean Operators merupakan operator logika yang digunakan untuk menggabungkan atau membatasi kata kunci dalam pencarian.
+
+| Operator | Fungsi | Contoh |
+|---|---|---|
+| AND | Menggabungkan dua konsep agar keduanya muncul | AI AND Education |
+| OR | Mencari salah satu atau kedua istilah | Student OR University |
+| NOT | Mengecualikan istilah tertentu | AI NOT Robotics |
+
+Contoh penggunaan:
+
+`("Artificial Intelligence" OR AI) AND ("Higher Education" OR University Students)`
+
+Kueri tersebut digunakan untuk menemukan informasi mengenai AI dalam konteks pendidikan tinggi.
+
+**c. Menggunakan Pencarian Frasa**
+
+Tanda kutip digunakan untuk mencari kombinasi kata yang berurutan secara spesifik.
+
+Contoh:
+
+`"Artificial Intelligence in Education"`
+
+Teknik ini membantu mempersempit pencarian ketika mahasiswa membutuhkan informasi dengan istilah tertentu.
+
+**d. Menggunakan Filter Pencarian**
+
+Beberapa database menyediakan filter untuk mempersempit hasil pencarian, seperti:
+
+- Tahun publikasi.
+- Nama penulis.
+- Jenis publikasi.
+- Bahasa.
+- Bidang penelitian.
+- Status peer-reviewed jika tersedia.
+
+Filter perlu digunakan sesuai kebutuhan penelitian. Artikel lama tidak selalu tidak relevan, terutama jika membahas teori dasar.
+
+### 4. Platform Penelusuran Sumber Akademik
+
+Beberapa platform yang dapat digunakan mahasiswa untuk menemukan referensi akademik adalah:
+
+**a. Google Scholar**
+
+Google Scholar merupakan mesin pencari yang membantu menemukan artikel ilmiah, buku akademik, tesis, dan publikasi lainnya.
+
+Fitur yang dapat dimanfaatkan:
+- Pencarian berdasarkan kata kunci.
+- Melihat jumlah sitasi.
+- Melihat artikel yang mengutip suatu penelitian.
+- Menemukan versi lain dari sebuah publikasi.
+
+Website: https://scholar.google.com/
+
+**b. PubMed**
+
+PubMed merupakan database yang menyediakan akses pencarian literatur dalam bidang biomedis dan ilmu kesehatan.
+
+Website: https://pubmed.ncbi.nlm.nih.gov/
+
+**c. ScienceDirect**
+
+ScienceDirect menyediakan akses ke berbagai artikel jurnal dan buku ilmiah dalam berbagai bidang penelitian.
+
+Website: https://www.sciencedirect.com/
+
+**d. JSTOR**
+
+JSTOR merupakan platform yang menyediakan koleksi jurnal akademik, buku, dan sumber penelitian, terutama dalam bidang humaniora dan ilmu sosial.
+
+Website: https://www.jstor.org/
+
+**e. Portal Perpustakaan Perguruan Tinggi**
+
+Mahasiswa juga dapat menggunakan portal perpustakaan kampus untuk memperoleh akses ke koleksi jurnal dan publikasi akademik yang telah dilanggan oleh institusi.
+
+Perlu diperhatikan bahwa kemunculan suatu dokumen pada mesin pencari akademik tidak otomatis menjamin bahwa dokumen tersebut telah melalui proses peer review.
+
+### 5. Validasi dan Evaluasi Sumber Menggunakan TRAAP
+
+Setelah menemukan sumber, mahasiswa perlu melakukan evaluasi untuk memastikan bahwa informasi tersebut layak digunakan.
+
+Salah satu metode yang dapat digunakan adalah TRAAP, yaitu:
+
+| Aspek | Penjelasan | Pertanyaan Evaluasi |
+|---|---|---|
+| Timeliness | Kebaruan informasi | Apakah sumber masih relevan dengan perkembangan topik? |
+| Relevance | Kesesuaian informasi | Apakah isi sumber menjawab pertanyaan penelitian? |
+| Authority | Kredibilitas penulis dan penerbit | Apakah penulis memiliki keahlian yang sesuai? |
+| Accuracy | Ketepatan informasi | Apakah informasi didukung data dan referensi? |
+| Purpose | Tujuan penerbitan | Apakah sumber bertujuan memberikan informasi, menjual, atau memengaruhi pembaca? |
+
+**Contoh penerapan TRAAP:**
+
+Ketika menemukan artikel tentang penggunaan AI dalam pendidikan, mahasiswa dapat melakukan pemeriksaan berikut:
+
+- Timeliness: Memeriksa tahun publikasi artikel.
+- Relevance: Memastikan pembahasan berkaitan dengan penggunaan AI dalam pendidikan.
+- Authority: Memeriksa identitas penulis dan penerbit jurnal.
+- Accuracy: Memeriksa metode penelitian, data, serta referensi yang digunakan.
+- Purpose: Memahami tujuan penelitian dan kemungkinan kepentingan tertentu.
+
+TRAAP membantu mahasiswa mengevaluasi sumber secara sistematis. Namun, metode ini bukan jaminan bahwa suatu sumber pasti benar. Hasil evaluasi tetap membutuhkan penilaian kritis.
+
+### 6. Memeriksa Kredibilitas Artikel Ilmiah
+
+Selain menggunakan TRAAP, mahasiswa perlu memperhatikan beberapa komponen berikut:
+
+1. Identitas penulis: Pastikan nama dan afiliasi penulis dapat ditemukan.
+2. Identitas jurnal: Periksa nama jurnal dan penerbitnya.
+3. DOI: Periksa apakah DOI mengarah ke artikel dengan metadata yang sesuai.
+4. Metode penelitian: Pastikan metode yang digunakan dijelaskan secara jelas.
+5. Referensi: Periksa apakah artikel memiliki sumber pendukung yang relevan.
+6. Peer review: Periksa informasi mengenai proses penilaian artikel oleh ahli di bidang terkait.
+7. Koreksi publikasi: Periksa apakah terdapat pemberitahuan koreksi atau penarikan artikel.
+
+Peer review merupakan proses evaluasi oleh ahli sebelum suatu artikel diterbitkan pada jurnal yang menerapkan proses tersebut. Namun, peer review tidak menjamin bahwa seluruh isi artikel bebas dari kesalahan.
+
+### 7. Kesalahan Umum dalam Penelusuran Sumber
+
+Beberapa kesalahan yang sering dilakukan mahasiswa antara lain:
+
+- Menggunakan sumber tanpa memeriksa identitas penulis.
+- Mengandalkan satu mesin pencari saja.
+- Menggunakan kata kunci yang terlalu umum.
+- Menganggap semua hasil Google Scholar sudah peer-reviewed.
+- Mengutip informasi hanya berdasarkan abstrak.
+- Menggunakan referensi yang tidak sesuai dengan topik.
+- Mengandalkan AI tanpa memeriksa sumber aslinya.
+
+Untuk menghindari kesalahan tersebut, mahasiswa perlu melakukan pemeriksaan terhadap sumber secara langsung dan membandingkan informasi dari beberapa referensi yang relevan.
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
+
+Berikut merupakan alur proses penelusuran dan validasi sumber akademik.
+
+```text
+       MENENTUKAN TOPIK
+              |
+              v
+     MENENTUKAN KATA KUNCI
+              |
+              v
+       MELAKUKAN PENCARIAN
+              |
+              v
+     MEMILIH SUMBER RELEVAN
+              |
+              v
+       VALIDASI SUMBER
+              |
+        +-----+-----+
+        |           |
+        v           v
+    TRAAP TEST   CEK METADATA
+        |           |
+        +-----+-----+
+              |
+              v
+      MEMERIKSA ISI ARTIKEL
+              |
+              v
+      MENYIMPAN REFERENSI
+              |
+              v
+       MENGGUNAKAN SUMBER
+       DALAM KARYA ILMIAH
+```
+
+Diagram tersebut menunjukkan bahwa penelusuran sumber merupakan proses bertahap. Setiap sumber yang ditemukan perlu diperiksa sebelum digunakan dalam karya akademik.
 
 ## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+
+### Studi Kasus: Mencari Referensi tentang Penggunaan AI dalam Pendidikan
+
+Seorang mahasiswa mendapatkan tugas untuk membuat makalah mengenai pengaruh penggunaan Artificial Intelligence terhadap proses pembelajaran di perguruan tinggi.
+
+Untuk memperoleh referensi yang sesuai, mahasiswa dapat melakukan langkah berikut.
+
+**Langkah 1: Menentukan Topik**
+
+Topik yang akan dibahas adalah penggunaan AI dalam pendidikan tinggi.
+
+**Langkah 2: Menentukan Kata Kunci**
+
+Mahasiswa menentukan beberapa kata kunci:
+
+- Artificial Intelligence.
+- AI in Education.
+- Higher Education.
+- Student Learning.
+- Learning Effectiveness.
+
+**Langkah 3: Melakukan Pencarian**
+
+Mahasiswa membuka Google Scholar dan memasukkan kombinasi kata kunci:
+
+`("Artificial Intelligence" OR AI) AND ("Higher Education" OR University) AND Learning`
+
+Mahasiswa kemudian memeriksa hasil pencarian berdasarkan judul, abstrak, dan tahun publikasi.
+
+**Langkah 4: Memilih Artikel**
+
+Mahasiswa memilih artikel yang pembahasannya sesuai dengan topik dan membaca teks lengkapnya jika tersedia.
+
+**Langkah 5: Melakukan Validasi**
+
+Artikel yang dipilih kemudian diperiksa menggunakan TRAAP.
+
+Mahasiswa memeriksa tahun publikasi, relevansi isi, identitas penulis, ketepatan metode, serta tujuan penerbitan.
+
+**Langkah 6: Mencatat Referensi**
+
+Informasi artikel yang telah diperiksa dicatat, seperti:
+
+- Judul artikel.
+- Nama penulis.
+- Tahun publikasi.
+- Nama jurnal.
+- DOI atau tautan artikel.
+- Ringkasan hasil penelitian.
+- Keterbatasan penelitian.
+
+**Langkah 7: Menggunakan Referensi**
+
+Setelah memastikan sumber sesuai dengan kebutuhan tugas, mahasiswa dapat menggunakan informasi tersebut dalam makalah dengan mencantumkan sitasi sesuai format yang diminta.
+
+Contoh tersebut menunjukkan bahwa pencarian referensi tidak berhenti ketika artikel ditemukan. Proses validasi merupakan bagian penting sebelum informasi digunakan dalam karya akademik.
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+### Pertanyaan 1
+
+Seorang mahasiswa sedang mencari jurnal tentang penggunaan Artificial Intelligence dalam pendidikan. Ia menemukan sebuah artikel melalui Google Scholar, tetapi belum mengetahui apakah artikel tersebut telah melalui proses peer review.
+
+Apa tindakan yang paling tepat?
+
+A. Langsung menggunakan artikel karena muncul di Google Scholar.
+
+B. Memeriksa identitas jurnal, penerbit, metadata, dan informasi peer review artikel tersebut.
+
+C. Menggunakan artikel apabila jumlah sitasinya tinggi.
+
+D. Menggunakan abstrak tanpa membaca isi artikel.
+
+**Jawaban: B.**
+
+**Penjelasan:** Google Scholar merupakan mesin pencari akademik, bukan jaminan bahwa seluruh dokumen yang ditampilkan telah melalui peer review. Oleh karena itu, mahasiswa perlu memeriksa informasi publikasi dan isi sumber secara langsung.
+
+### Pertanyaan 2
+
+Seorang mahasiswa menemukan dua artikel dengan topik yang sama. Artikel pertama diterbitkan lima tahun lalu oleh peneliti yang memiliki keahlian di bidang tersebut. Artikel kedua lebih baru, tetapi tidak memiliki informasi penulis dan referensi yang jelas.
+
+Apakah artikel kedua harus dipilih karena lebih baru?
+
+**Jawaban: Tidak.**
+
+**Penjelasan:** Kebaruan bukan satu-satunya faktor dalam menentukan kualitas sumber. Mahasiswa perlu mengevaluasi relevansi, otoritas, akurasi, dan tujuan sumber menggunakan TRAAP. Artikel pertama dapat lebih layak digunakan apabila informasi dan bukti yang disajikan sesuai dengan kebutuhan penelitian.
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+
+1. Australian National University. (n.d.). *Finding and evaluating sources*. ANU Academic Skills.  
+   https://www.anu.edu.au/students/academic-skills/study-skills/finding-and-evaluating-sources
+
+2. Australian National University Library. (n.d.). *The TRAAP Test*.  
+   https://libguides.anu.edu.au/c.php?g=985596&p=7185441
+
+3. Harvard University Library. (n.d.). *Evaluating Sources*. Harvard Guide to Using Sources.  
+   https://usingsources.fas.harvard.edu/evaluating-sources-0
+
+4. Google Scholar. (n.d.). *Google Scholar Search Help*.  
+   https://scholar.google.com/intl/en-us/scholar/help.html
+
+Referensi tersebut digunakan sebagai panduan mengenai proses penelusuran, teknik pencarian, evaluasi sumber, dan penggunaan mesin pencari akademik.
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+Dalam penyusunan materi ini, AI generatif digunakan sebagai alat bantu untuk:
+
+- Membantu menyusun struktur materi.
+- Mengembangkan contoh penggunaan kata kunci dan Boolean Operators.
+- Membantu memperjelas penjelasan konsep.
+- Membantu menyusun contoh penerapan dan latihan.
+
+Meskipun demikian, AI tidak digunakan sebagai satu-satunya sumber informasi. Setiap referensi harus diperiksa melalui halaman penerbit atau sumber aslinya.
+
+Mahasiswa perlu memperhatikan beberapa prinsip etika:
+
+1. Tidak menggunakan referensi yang dibuat atau direkomendasikan AI tanpa melakukan pemeriksaan.
+2. Tidak mencantumkan informasi yang belum dapat dibuktikan.
+3. Tidak menggunakan karya orang lain tanpa memberikan atribusi.
+4. Tidak memasukkan data pribadi atau informasi sensitif ke dalam layanan AI.
+5. Tetap bertanggung jawab terhadap seluruh isi karya akademik yang dihasilkan.
 
 ## Peer review, uji pengguna, dan refleksi
 - Reviewer dari tim lain: [ISI]
