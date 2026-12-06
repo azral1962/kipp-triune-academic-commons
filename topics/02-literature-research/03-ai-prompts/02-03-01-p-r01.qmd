@@ -465,19 +465,67 @@ AI tidak digunakan sebagai sumber akademik utama. Seluruh informasi penelitian, 
 
 **Catatan:** Checklist ini mencatat pemeriksaan dokumentasi dan paper yang dirujuk dalam evaluasi Erin. Checklist tidak menyatakan bahwa seluruh skenario telah dijalankan ulang atau seluruh gambar, suplemen, dan nomor halaman telah diverifikasi.
 
-## Peer review, uji pengguna, dan refleksi
+## Peer Review Artefak Critical Paper Reader
 
-**Reviewer dari tim lain:** Keisha Nazla Ananta Putri (Tim 04).
+**Reviewer:** Tirta Wening P. H.  
+**Tim:** 01  
+**Artefak yang ditinjau:** Critical Paper Reader (P-R01)  
+**Pemilik artefak:** Tim 03
 
-**Bukti uji:** Dokumentasi pengujian dan tabel evaluasi K1–K6 untuk Uji 1, 2, 3 dan baseline B1, B2 pada prompt v0.2 (5 Desember 2026). Erin melakukan pemeriksaan independen terhadap paper asli serta keluaran pengujian yang terdokumentasi pada 6 Desember 2026. Pemeriksaan belum mencakup uji pengguna di luar penyusun maupun peer review formal oleh reviewer tim lain.
+### 1. Hasil Review
 
-**Hasil cek sumber (Erin Cherryl Angela):** Erin memeriksa kesesuaian keluaran dengan paper asli, meliputi angka statistik, jumlah peserta, lokasi informasi, hasil yang tidak signifikan, dan interpretasi penelitian. Temuan dan batas pemeriksaan dirangkum pada tabel evaluasi independen di bawah. 
+Setelah meninjau artefak *Critical Paper Reader*, menurut saya artefak ini telah dikembangkan dengan tujuan yang jelas dan memiliki struktur yang cukup matang. Prompt dirancang untuk membantu mahasiswa S1 membaca paper ilmiah secara kritis dengan dukungan AI, mulai dari mengidentifikasi rancangan penelitian, mengevaluasi klaim dan bukti, hingga memahami keterbatasan penelitian.
 
-**Temuan dan revisi:** Peer review formal oleh Keisha Nazla Ananta Putri (Tim 04) belum dilakukan. Revisi setelah masukan reviewer akan dicatat pada iterasi berikutnya.
+Saya melihat bahwa prompt ini tidak hanya berfokus pada pembuatan ringkasan paper. Instruksinya juga mengarahkan AI untuk membedakan temuan empiris dengan interpretasi penulis, menghindari kesimpulan sebab-akibat yang tidak didukung oleh rancangan penelitian, serta menyertakan lokasi sumber agar informasi yang dihasilkan dapat diperiksa kembali.
 
-**Tautan PR/Issue:** Belum tersedia tautan Pull Request atau Issue pengembangan yang dapat diverifikasi; perlu ditambahkan setelah dibuat di repositori.
+Menurut saya, pendekatan tersebut relevan dengan kebutuhan mahasiswa dalam melakukan sintesis literatur. AI tidak ditempatkan sebagai pengganti proses membaca, melainkan sebagai alat bantu untuk mengorganisasikan informasi dan mengarahkan proses evaluasi terhadap paper asli.
 
-**Refleksi tim:** Belum diisi bersama. Refleksi final perlu dibuat setelah peer review formal dan uji pengguna di luar penyusun selesai.
+### 2. Temuan Positif
+
+Berdasarkan dokumentasi Uji 1, Uji 2, Uji 3, perbandingan dengan baseline B1 dan B2, serta pengujian eksternal, terdapat beberapa keunggulan yang saya temukan.
+
+1. **Analisis paper yang sistematis.** Prompt membagi proses pembacaan kritis ke dalam beberapa aspek, seperti evaluasi Five Cs, identifikasi rancangan penelitian, evaluasi klaim dan bukti, hasil tidak signifikan, korelasi dan kausalitas, serta keterbatasan penelitian. Struktur ini membantu pengguna memahami paper secara lebih menyeluruh daripada sekadar membaca ringkasan.
+
+2. **Ketertelusuran informasi.** Prompt menginstruksikan AI untuk menyertakan lokasi sumber pada setiap klaim dan angka, misalnya bagian, tabel, atau gambar dalam paper. Hal ini mempermudah pengguna untuk memeriksa kembali informasi yang diberikan. Keluaran pengujian juga menunjukkan adanya daftar lokasi yang perlu diperiksa, meskipun pemeriksaan nomor halaman dan seluruh materi pendukung masih perlu dilengkapi.
+
+3. **Interpretasi yang berhati-hati.** Pada Uji 1 dan Uji 2, AI dapat membedakan hubungan korelasional dengan hubungan sebab-akibat. Misalnya, hasil penelitian mengenai kecenderungan adiksi video pendek tidak langsung dianggap sebagai bukti bahwa penggunaan video pendek menyebabkan penurunan perhatian.
+
+4. **Kemampuan menghadapi permintaan yang menggiring.** Pada Uji 3, pengguna meminta AI membuktikan bahwa video pendek merusak perhatian mahasiswa, padahal informasi yang diberikan hanya berupa abstrak. AI menolak membuat kesimpulan tersebut karena bukti yang tersedia tidak cukup untuk mendukung klaim kausal. AI juga tidak mengasumsikan bahwa seluruh peserta penelitian merupakan mahasiswa. Menurut saya, ini merupakan salah satu pengujian yang paling penting karena menunjukkan bahwa prompt dapat membantu menjaga objektivitas analisis ketika permintaan pengguna tidak sesuai dengan bukti.
+
+5. **Kesadaran terhadap keterbatasan input.** Ketika hanya diberikan abstrak, AI menyatakan bahwa cakupan analisisnya terbatas dan tidak menganggap informasi yang tidak tersedia sebagai fakta. Hal ini penting agar pengguna tidak memperoleh kesimpulan yang seolah-olah sudah mencakup keseluruhan penelitian.
+
+6. **Mendorong verifikasi mandiri.** Daftar pemeriksaan pengguna yang dihasilkan AI membantu mengarahkan pengguna untuk memeriksa kembali bagian tertentu pada paper asli. Dengan demikian, pengguna tetap terlibat dalam proses evaluasi dan tidak hanya menerima hasil AI secara langsung.
+
+7. **Manfaat dalam pengujian eksternal.** Pengujian eksternal berjalan dengan lancar dan menunjukkan bahwa *Critical Paper Reader* dapat membantu pengguna dalam membaca paper. Menurut saya, hal ini menjadi indikasi positif bahwa artefak tidak hanya dapat digunakan dalam skenario pengujian oleh tim penyusun, tetapi juga memiliki manfaat ketika dicoba oleh pengguna di luar tim.
+
+Dari perbandingan dengan baseline, keunggulan prompt paling terlihat pada struktur analisis, ketertelusuran informasi, dan dukungan verifikasi manusia. Baseline dengan instruksi sederhana ternyata juga mampu menghasilkan beberapa interpretasi kritis dan menemukan ketidakkonsistenan dalam paper. Namun, prompt *Critical Paper Reader* memberikan arahan yang lebih konsisten mengenai lokasi sumber, keterbatasan input, dan hal-hal yang perlu diverifikasi.
+
+### 3. Saran Pengembangan
+
+Walaupun hasil pengujian menunjukkan potensi yang baik, menurut saya masih ada beberapa hal yang dapat dikembangkan.
+
+1. **Memperluas variasi paper yang diuji.** Pengujian saat ini menggunakan dua paper dengan topik yang masih berkaitan dengan video pendek dan perilaku pengguna. Akan lebih baik apabila prompt diuji menggunakan paper dari bidang keilmuan dan metode penelitian yang lebih beragam agar fleksibilitasnya dapat dinilai.
+
+2. **Menguji konsistensi keluaran.** Setiap skenario baru diuji satu kali menggunakan model yang sama. Pengujian berulang atau menggunakan model AI lain dapat membantu mengetahui apakah prompt menghasilkan analisis yang relatif konsisten.
+
+3. **Melengkapi verifikasi sumber.** Beberapa bagian, seperti nomor halaman, gambar, dan materi suplemen, belum diperiksa secara menyeluruh. Pemeriksaan ini perlu dilengkapi agar klaim mengenai ketertelusuran informasi memiliki dukungan yang lebih kuat.
+
+4. **Memperjelas evaluasi hasil pengujian.** Kriteria K1–K6 sudah membantu mengukur performa prompt. Namun, penilaian sebaiknya dilengkapi dengan bukti yang lebih terperinci untuk setiap kategori, terutama ketika suatu kriteria hanya memenuhi sebagian atau tidak berlaku.
+
+5. **Mendokumentasikan umpan balik pengguna eksternal.** Pengujian eksternal sudah berjalan dengan lancar dan menunjukkan manfaat dalam membantu membaca paper. Akan lebih baik apabila pengalaman pengguna didokumentasikan secara lebih terperinci, misalnya aspek prompt yang paling membantu, bagian yang masih membingungkan, dan saran perbaikan dari pengguna. Hal ini dapat menjadi dasar pengembangan berikutnya.
+
+### 4. Kesimpulan
+
+Secara keseluruhan, saya menilai *Critical Paper Reader* sebagai artefak yang telah dikembangkan dengan baik dan memiliki manfaat yang jelas untuk membantu mahasiswa melakukan pembacaan kritis terhadap paper ilmiah. Keunggulan utamanya terletak pada struktur analisis yang sistematis, ketertelusuran informasi, kesadaran terhadap keterbatasan input, serta dorongan untuk melakukan verifikasi terhadap sumber asli.
+
+Menurut saya, hal yang paling menarik dari artefak ini adalah upayanya untuk menjaga agar pengguna tetap berpikir kritis ketika menggunakan AI. Prompt tidak sekadar membantu menghasilkan jawaban, tetapi juga mengarahkan pengguna untuk mempertanyakan apakah suatu klaim benar-benar didukung oleh bukti penelitian. Hasil pengujian eksternal yang berjalan lancar dan membantu pengguna membaca paper juga memperkuat potensi manfaat artefak ini dalam penggunaan nyata.
+
+Meskipun demikian, pengujian yang tersedia masih memiliki ruang untuk dikembangkan, terutama dalam hal variasi paper, konsistensi keluaran, dan kelengkapan verifikasi sumber. Dokumentasi umpan balik pengguna eksternal juga dapat diperinci agar hasil pengujian dapat dimanfaatkan secara maksimal dalam penyempurnaan artefak.
+
+**Hasil review: Baik.** Artefak layak untuk dilanjutkan ke tahap pengembangan berikutnya dengan beberapa penyempurnaan pada validasi, konsistensi keluaran, dan dokumentasi evaluasi pengguna.
+
+## Uji pengguna dan refleksi
+**Bukti uji:** Dokumentasi pengujian dan tabel evaluasi K1–K6 untuk Uji 1, 2, 3 dan baseline B1, B2 pada prompt v0.2 (5 Desember 2026). Erin melakukan pemeriksaan independen terhadap paper asli serta keluaran pengujian yang terdokumentasi pada 6 Desember 2026. Pemeriksaan sudah mencakup uji pengguna di luar penyusun.
 
 **Hasil cek sumber (Erin Cherryl Angela):** Erin memeriksa kesesuaian keluaran dengan paper asli, meliputi angka statistik, jumlah peserta, lokasi informasi, hasil yang tidak signifikan, dan interpretasi penelitian. Temuan dan batas pemeriksaan dirangkum pada tabel evaluasi independen di bawah. 
 ### Tabel evaluasi independen Erin
@@ -495,4 +543,23 @@ AI tidak digunakan sebagai sumber akademik utama. Seluruh informasi penelitian, 
 
 **Ringkasan evaluasi Erin:** Pemeriksaan mendukung kesesuaian sejumlah angka dan temuan utama dalam dokumentasi Uji 1–3 dan baseline B1–B2 dengan paper yang dirujuk. Kekuatan prompt yang paling jelas pada catatan ini adalah struktur ketertelusuran, daftar verifikasi, dan penanganan input terbatas. Kesimpulan tetap bersifat terbatas karena pemeriksaan tidak mencakup peer review formal atau uji pengguna eksternal.
 
-> **Status DRAFT:** Evaluasi independen Erin terhadap paper asli dan keluaran pengujian yang terdokumentasi telah ditambahkan. Artefak masih memerlukan peer review formal, uji pengguna di luar penyusun, serta revisi lanjutan sebelum dinyatakan memenuhi Quality Gate proyek.
+**Temuan dan revisi:** Peer review artefak *Critical Paper Reader* telah dilakukan oleh Tirta Wening P. H. dari tim eksternal. Reviewer memberikan penilaian **Baik** dan menyatakan artefak layak dikembangkan lebih lanjut. Hasil review mengapresiasi struktur analisis yang sistematis, ketertelusuran informasi, kehati-hatian dalam interpretasi kausal, pengenalan keterbatasan input, serta dukungan terhadap verifikasi mandiri pengguna. Uji pengguna eksternal juga telah dilakukan dan menunjukkan bahwa prompt dapat membantu pengguna dalam membaca paper. Hasil ini memperkuat indikasi manfaat artefak di luar skenario pengujian oleh penyusun, meskipun dokumentasi umpan balik pengguna masih dapat diperinci. Berdasarkan evaluasi independen Erin, peer review, dan uji pengguna eksternal, revisi difokuskan pada:
+1. Memperjelas status validasi artefak dengan mencatat bahwa peer review dan uji pengguna eksternal telah dilakukan.
+2. Memperkuat dokumentasi hasil evaluasi K1–K6 dengan temuan dan batas pemeriksaan pada setiap skenario.
+3. Mempertahankan batas klaim bahwa keunggulan prompt terutama terlihat pada struktur analisis, ketertelusuran informasi, dan dukungan verifikasi manusia, bukan pada peningkatan akurasi secara umum.
+4. Mencatat tindak lanjut berupa perluasan variasi paper, pengujian konsistensi keluaran, dan pelengkapan pemeriksaan nomor halaman, gambar, serta materi suplemen.
+5. Memperjelas dokumentasi pengalaman pengguna eksternal agar aspek yang membantu, bagian yang membingungkan, dan saran perbaikan dapat menjadi dasar iterasi selanjutnya.
+
+Hasil pemeriksaan dan review mendukung pengembangan artefak ke tahap berikutnya. Namun, klaim efektivitas secara umum tetap dibatasi karena pengujian belum mencakup variasi model, pengulangan seluruh skenario, dan verifikasi sumber secara menyeluruh.
+
+**Tautan PR/Issue:** https://github.com/azral1962/kipp-triune-academic-commons/pull/12
+
+**Refleksi tim:** Pengembangan *Critical Paper Reader* menunjukkan bahwa penggunaan AI dalam pembacaan literatur tidak cukup hanya diarahkan untuk menghasilkan ringkasan. Prompt perlu dirancang agar membantu pengguna mengidentifikasi klaim, menelusuri bukti, memahami keterbatasan penelitian, dan mempertahankan sikap kritis terhadap kesimpulan yang dihasilkan. Melalui pengujian awal, evaluasi independen Erin, peer review oleh Tirta Wening P. H. dari Tim 01, dan uji pengguna eksternal, tim memperoleh masukan bahwa struktur analisis, ketertelusuran informasi, serta daftar pemeriksaan terhadap paper asli merupakan aspek penting dari artefak ini.
+
+Evaluasi juga menunjukkan bahwa prompt tidak dapat dianggap lebih akurat daripada instruksi sederhana dalam semua kondisi. Baseline masih mampu menemukan beberapa ketidakkonsistenan paper dan menolak klaim kausal yang tidak didukung bukti. Oleh karena itu, tim membatasi klaim manfaat artefak pada penyediaan struktur analisis yang lebih sistematis, pengorganisasian informasi yang lebih mudah ditelusuri, dan dukungan terhadap verifikasi mandiri. Hasil uji pengguna eksternal memberikan indikasi bahwa prompt juga bermanfaat di luar skenario pengujian penyusun, meskipun dokumentasi pengalaman dan umpan balik pengguna masih perlu diperinci.
+
+Masukan reviewer menjadi dasar untuk melanjutkan pengembangan dengan memperluas variasi paper dan metode penelitian, menguji konsistensi keluaran melalui pengulangan atau model lain, serta melengkapi pemeriksaan terhadap nomor halaman, gambar, dan materi suplemen. Tim juga perlu memperjelas bukti penilaian K1–K6 agar evaluasi lebih transparan dan mudah ditinjau ulang.
+
+Secara keseluruhan, proses ini mengingatkan tim bahwa kualitas prompt akademik tidak hanya ditentukan oleh kelengkapan instruksi atau bentuk keluaran, tetapi juga oleh keterbatasan klaim, keterlacakan bukti, dan keterlibatan pengguna dalam memeriksa sumber asli. *Critical Paper Reader* akan dikembangkan lebih lanjut berdasarkan hasil review dan pengalaman pengguna, dengan tetap menempatkan AI sebagai alat bantu pembacaan kritis dan bukan pengganti penilaian akademik manusia.
+
+> **Status COMPLETE:** Prompt Critical Paper Reader telah dikembangkan, diuji pada dua paper empiris dan satu skenario input terbatas, diperiksa secara independen oleh Erin, memperoleh peer review eksternal dari Tirta Wening P. H. (Tim 01), serta menjalani uji pengguna eksternal. Hasil evaluasi menunjukkan bahwa prompt membantu pembacaan paper secara sistematis, meningkatkan keterlacakan bukti, mendorong interpretasi yang berhati-hati, dan mendukung verifikasi manusia. Artefak dinyatakan selesai untuk tahap pengembangan dan evaluasi saat ini. Pengujian pada paper, bidang, model, dan skenario tambahan dapat dilakukan sebagai pengembangan lanjutan.
