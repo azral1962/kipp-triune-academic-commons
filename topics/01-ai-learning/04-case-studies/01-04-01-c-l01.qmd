@@ -39,6 +39,7 @@ Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
 ## Masalah nyata dan siapa pengguna
 
 **Pengguna:** mahasiswa tahun pertama atau kedua yang belum pernah mempelajari probabilitas dan statistika secara formal di perkuliahan. Berdasarkan wawancara dan karakteristik peserta uji, pengguna memiliki latar belakang pemahaman yang beragam (skor pre-test 1–5 dari 10) dan belum terbiasa menyelesaikan persoalan probabilitas bersyarat. Meskipun demikian, mereka sudah cukup familiar dengan penerapan peluang dalam kehidupan sehari-hari, seperti hasil tes kesehatan, deteksi spam, dan sistem penanda otomatis. Oleh karena itu, materi disajikan melalui permasalahan kontekstual agar pengguna dapat memahami konsep tanpa harus menghafalkan rumus terlebih dahulu.
+
 **Konsep yang diukur:** probabilitas bersyarat dan Teorema Bayes. Konsep ini dipilih karena:
 
 1. kesalahannya mudah diamati, yaitu tertukarnya P(D|+) dengan P(+|D) serta pengabaian *base rate*;
@@ -50,6 +51,7 @@ Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
 - *Fakta yang diamati:* responden belum pernah mempelajari probabilitas dan statistika secara formal di perkuliahan dan belum terbiasa menyelesaikan persoalan peluang suatu kejadian berdasarkan informasi atau kondisi tertentu. Pada pre-test, rata-rata skor 3 dari 10 (rentang 1–5); skor rata-rata S4 dan S5 masing-masing 0,25 dari 2.
 - *Pendapat responden:* responden cenderung menganggap angka persentase yang diberikan suatu sistem sebagai gambaran langsung kemungkinan suatu kejadian benar-benar terjadi. Mereka juga merasa membutuhkan contoh konkret agar lebih mudah memahami persoalan berbasis peluang.
 - *Dugaan tim:* kurangnya pemahaman probabilitas bersyarat dapat menyebabkan pengguna salah menafsirkan hasil sistem, misalnya menganggap tes yang mampu mendeteksi 90% orang sakit berarti seseorang dengan hasil positif berpeluang 90% benar-benar sakit. Tim menduga kesulitan ini berkaitan dengan tertukarnya kondisi probabilitas dan kurangnya perhatian terhadap prevalensi (*base rate*).
+
 **Persetujuan:** setiap penguji diberi tahu tujuan uji dan memberi izin data skornya dicatat secara anonim (U01, U02, …). Identitas dan percakapan pribadi tidak dipublikasikan.
 
 ## Target dan ukuran keberhasilan
@@ -58,7 +60,8 @@ Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
 
 **Keadaan B (target):** pengguna dapat menghitung posterior dengan tabel populasi, menjelaskan pengaruh prevalensi, mengenali kesalahan chatbot, dan menyelesaikan satu soal transfer **tanpa bantuan AI**. Bukti: skor post-test pada form paralel.
 
-**Kriteria keberhasilan per penguji** (ditetapkan sebelum uji): disepakati Tim 01–02 pada 5 Desember 2026, sebelum sesi uji 6 Desember 2026
+**Kriteria keberhasilan per penguji** (ditetapkan sebelum uji): disepakati Tim 01–02 pada 5 Desember 2026, sebelum sesi uji 6 Desember 2026.
+
 - skor post-test ≥ 8 dari 10;
 - soal transfer (S5) bernilai 2;
 - *normalized gain* g = (post − pre) / (10 − pre) ≥ 0,5. Rumus mengikuti Hake (1998), yang mengelompokkan gain menjadi rendah (g < 0,3), sedang (0,3–0,7), dan tinggi (g > 0,7); batas 0,5 adalah target yang ditetapkan tim, berada di kategori sedang [Hake, R. R. (1998). *Am. J. Phys.* 66(1), 64–74. doi:10.1119/1.18809].
@@ -85,6 +88,7 @@ Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
 | Learn | [P-L02 — Penguji pemahaman dan miskonsepsi](../03-ai-prompts/01-03-02-p-l02.qmd) | Mendeteksi miskonsepsi setelah sesi belajar |
 
 Visual, notebook, dan forum: tabel 2×2 (dari S-L01) digunakan sebagai alat bantu visual selama sesi belajar; notebook dan forum tidak digunakan.
+
 ## Alternatif dan keputusan
 
 | Rute | Deskripsi | Kelebihan | Risiko |
@@ -216,4 +220,4 @@ Perubahan dari kesadaran hingga tindakan dan kualitas relasi tim–penguji: pada
 - Reviewer dari tim lain: [ISI]
 - Bukti uji: [ISI — catatan `templates/user-test.md` per penguji]
 - Temuan dan revisi: [ISI]
-- Tautan PR/Issue: https://github.com/azral1962/kipp-triune-academic-commons/pull/61 
+- Tautan PR: https://github.com/azral1962/kipp-triune-academic-commons/pull/61
