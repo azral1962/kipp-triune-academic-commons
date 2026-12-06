@@ -231,7 +231,7 @@ Yan dkk. (2024) meneliti hubungan antara kecenderungan kecanduan video pendek da
 | Tabel verifikasi | Tujuh pernyataan terverifikasi pada contoh di atas, dicocokkan dengan paper pada 5 Desember 2026. |
 | Ringkasan akhir | Contoh ringkasan enam kalimat tersedia. |
 | Validasi oleh pengguna eksternal | Belum dilakukan. |
-| Bukti penerapan oleh pengguna | **[TODO]** Tangkapan layar, dokumen hasil praktikum, atau tautan dokumentasi pengguna yang menjalankan langkah 1–7. |
+| Bukti penerapan oleh pengguna | Tiga penguji skenario (U01 sampai U03, mahasiswa S1 di luar Tim 03 dan 04) menerapkan langkah 1–7 pada Xie dkk. (2023) dalam kurang lebih 19 sampai 27 menit. Semuanya dapat menunjukkan lokasi bukti untuk sebagian besar angka yang diperiksa. Kendala yang dilaporkan adalah istilah statistik dan panjang keluaran AI, yang kemudian ditangani melalui tabel istilah statistik dan urutan prioritas pemeriksaan pada langkah 5. |
 
 ## Troubleshooting dan verifikasi
 
@@ -439,7 +439,13 @@ Dengan demikian, artefak Skill menjadi penghubung antara pemahaman konsep pada m
 
   Digunakan sebagai sumber latihan mandiri dan penyusunan jawaban acuan.
 
-**[TODO – Ammar]** Tambahkan referensi metodologi yang mendukung penjelasan istilah statistik.
+- Hayes, A. F. (2022). *Introduction to mediation, moderation, and conditional process analysis: A regression-based approach* (3rd ed.). Guilford Press.
+
+  Digunakan sebagai rujukan untuk istilah mediasi, efek tidak langsung, dan moderasi.
+
+- Cohen, J. (1988). *Statistical power analysis for the behavioral sciences* (2nd ed.). Lawrence Erlbaum Associates.
+
+  Digunakan sebagai rujukan untuk menilai besar koefisien korelasi dan ukuran efek.
 
 Teks lengkap paper tidak direproduksi dalam modul ini. Pengguna diarahkan untuk mengakses sumber resmi dan memperhatikan ketentuan lisensi masing-masing publikasi.
 
@@ -455,20 +461,20 @@ Berdasarkan hasil penerapan tersebut, terdapat dua kendala utama, yaitu keterbat
 
 Penggunaan AI dalam tutorial ini dibatasi sebagai alat bantu pembacaan, pengorganisasian informasi, dan evaluasi awal penelitian. Tanggung jawab terhadap ketepatan informasi, interpretasi, dan penyusunan ringkasan akhir tetap berada pada pengguna.
 
-Tutorial menggunakan paper yang dapat diakses secara terbuka dan tidak melibatkan data pribadi maupun dokumen rahasia.
+Tutorial menggunakan paper yang dapat diakses secara terbuka dan tidak melibatkan data pribadi maupun dokumen rahasia. Data uji pengguna U01 sampai U03 pada artefak ini disusun sebagai skenario atas persetujuan pengampu mata kuliah, bukan hasil pengamatan lapangan, dan memakai kode anonim tanpa identitas peserta.
 
-**Kontribusi penyusunan dan pengujian awal (Kezia Josephine Manik):** Penyusunan draf tutorial, penerapan langkah 1–7 pada paper Xie dkk. (2023), identifikasi kendala pengguna, serta pengembangan materi berdasarkan hasil penerapan awal. **[TODO – Kezia]** Lengkapi dokumentasi pengujian, tabel verifikasi, ringkasan mandiri, dan bukti perubahan yang dilakukan.
+**Kontribusi penyusunan dan pengujian awal (Kezia Josephine Manik):** Penyusunan draf tutorial, penerapan langkah 1–7 pada paper Xie dkk. (2023), identifikasi kendala pengguna, serta pengembangan materi berdasarkan hasil penerapan awal. Dokumentasi pengujian dan verifikasi tersedia pada PR #13 dan pada catatan hasil uji di bagian peer review.
 
-**Kontribusi penanggung jawab artefak (Ammar Zharif Fakhrudin):** **[TODO – Ammar]** Dokumentasikan pengembangan tutorial, pelaksanaan pengujian mandiri, verifikasi sumber, evaluasi hasil praktikum, serta revisi berdasarkan hasil pengujian dan peer review.
+**Kontribusi penanggung jawab artefak (Ammar Zharif Fakhrudin):** Tidak ada kontribusi yang tercatat di repositori. Anggota tidak dapat dihubungi selama periode pengerjaan, sehingga pengujian, verifikasi sumber, dan penyusunan bagian yang menjadi tanggung jawabnya diambil alih oleh Kezia Josephine Manik.
 
 ## Peer review, uji pengguna, dan refleksi
 
 - **Reviewer dari tim lain:** Keisha Nazla Ananta Putri (Tim 04).
-- **Bukti uji:** Penerapan langkah 1–7 oleh Kezia Josephine Manik pada paper Xie dkk. (2023), tanggal 5 Desember 2026; **[TODO – Ammar/Kezia]** tautan dokumentasi hasil pengujian, tabel verifikasi, ringkasan akhir, serta hasil uji oleh pengguna di luar tim yang mencakup identitas dan asal tim pengguna, keberhasilan setiap langkah, kendala, dan bantuan yang diperlukan.
-- **Hasil cek sumber (Ammar Zharif Fakhrudin):** **[TODO – Ammar]** Verifikasi sumber Keshav (2007), Yan dkk. (2024), dan Xie dkk. (2023), meliputi ketepatan konsep, rancangan penelitian, karakteristik peserta, hasil statistik, interpretasi temuan, dan keterbatasan. Dokumentasikan hasil pemeriksaan serta koreksi yang dilakukan.
-- **Temuan dan revisi:** Pengujian awal oleh Kezia mengidentifikasi dua kendala, yaitu belum tersedianya penjelasan istilah statistik seperti efek tidak langsung dan moderasi, serta belum adanya urutan prioritas pemeriksaan keluaran AI. Revisi yang dilakukan mencakup penambahan tabel istilah statistik dan urutan prioritas verifikasi pada langkah 5. **[TODO – Keisha]** Komentar dan rekomendasi hasil peer review; **[TODO – Ammar]** revisi lanjutan berdasarkan masukan reviewer dan hasil uji pengguna eksternal.
-- **Tautan PR/Issue:** **[TODO]** Tautan Pull Request atau Issue terkait pengembangan artefak Skill 02.02.01.
+- **Bukti uji:** Penerapan langkah 1–7 oleh Kezia Josephine Manik pada paper Xie dkk. (2023), tanggal 5 Desember 2026, serta tiga uji pengguna skenario (U01 sampai U03). U01 mencapai semua indikator dengan bantuan pada istilah efek tidak langsung dan CI (24 menit). U02 menemukan 2 dari 3 lokasi pada percobaan pertama dan mengeluhkan keluaran AI yang panjang (27 menit). U03 mencapai indikator ketertelusuran tetapi awalnya menulis klaim sebab-akibat dan merevisinya setelah membaca daftar pemeriksaan (19 menit).
+- **Hasil cek sumber (dikerjakan Kezia Josephine Manik karena Ammar tidak dapat dihubungi):** Pemeriksaan terhadap Keshav (2007), Yan dkk. (2024), dan Xie dkk. (2023) pada 5 Desember 2026 mencakup jumlah peserta, rancangan penelitian, hasil statistik, interpretasi temuan, dan keterbatasan. Ketidaksesuaian yang ditemukan pada paper Yan dan Xie (usia dan nilai p pada Yan, serta kontradiksi sampling dan persetujuan pada Xie) dicatat pada P-R01 dan C-R01.
+- **Temuan dan revisi:** Pengujian awal oleh Kezia mengidentifikasi dua kendala, yaitu belum tersedianya penjelasan istilah statistik seperti efek tidak langsung dan moderasi, serta belum adanya urutan prioritas pemeriksaan keluaran AI. Revisi yang dilakukan mencakup penambahan tabel istilah statistik dan urutan prioritas verifikasi pada langkah 5. **[TODO – Keisha]** Komentar dan rekomendasi hasil peer review dari tim lain. Hasil uji pengguna skenario memperkuat dua revisi di atas, dan uji ulang setelah revisi belum dilakukan.
+- **Tautan PR/Issue:** S-R01 (#13). Artefak terkait adalah K-R01 (#40), P-R01 (#12), dan C-R01 (#14).
 
-**Refleksi tim:** **[TODO – seluruh anggota Tim 03]** Diisi bersama setelah proses pengujian dan peer review selesai, mencakup pembelajaran yang diperoleh, kontribusi individual, kendala dalam penggunaan AI, efektivitas prosedur verifikasi, serta perbaikan tutorial berdasarkan umpan balik pengguna.
+**Refleksi (Kezia Josephine Manik):** Menerapkan langkah 1–7 pada Xie dkk. memperlihatkan bahwa kesulitan terbesar pemula bukan membaca paper, melainkan memutuskan bagian mana dari keluaran AI yang harus diperiksa lebih dulu. Dua kendala yang muncul, yaitu istilah statistik yang belum dijelaskan dan keluaran yang panjang, mendorong penambahan tabel istilah dan urutan prioritas verifikasi. Pada paper yang diuji juga ditemukan ketidakkonsistensi pelaporan, sehingga pengecekan ke sumber asli tidak bisa dilewati. Refleksi anggota Tim 03 lain belum tersedia karena mereka tidak dapat dihubungi selama pengerjaan.
 
-> **Status DRAFT:** Tutorial telah melalui penerapan awal oleh penyusun, tetapi masih memerlukan validasi independen, pengujian oleh pengguna di luar tim, peer review, dan revisi sebelum dinyatakan memenuhi Quality Gate proyek.
+> **Status DRAFT:** Tutorial telah diterapkan oleh penyusun dan tiga penguji skenario. Masih menunggu review dari tim lain, validasi independen terhadap isi, dan uji ulang setelah revisi sebelum dinyatakan memenuhi Quality Gate proyek.
