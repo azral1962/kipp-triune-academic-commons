@@ -22,7 +22,7 @@ title: "Katalog 42 Artefak"
 | 02.04.01 | C-R01 | [Sintesis lima paper yang terverifikasi](topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd) | AI for Literature Research | cases | P2 | Tim 03+04 | draft |
 | 03.01.01 | K-W01 | [Struktur karya ilmiah dan argumentasi](topics/03-academic-writing/01-knowledge/03-01-01-k-w01.qmd) | AI for Academic Writing | knowledge | P0 | Tim 05 | draft |
 | 03.01.02 | K-W02 | [Integritas akademik, sitasi, dan atribusi AI](topics/03-academic-writing/01-knowledge/03-01-02-k-w02.qmd) | AI for Academic Writing | knowledge | P0 | Tim 06 | draft |
-| 03.02.01 | S-W01 | [Membuat outline dari pertanyaan penelitian](topics/03-academic-writing/02-skills/03-02-01-s-w01.qmd) | AI for Academic Writing | skills | P1 | Tim 05 | draft |
+| 03.02.01 | S-W01 | [Membuat outline dari pertanyaan penelitian](topics/03-academic-writing/02-skills/03-02-01-s-w01.qmd) | AI for Academic Writing | skills | P1 | Tim 05 | reviewed |
 | 03.02.02 | S-W02 | [Revisi paragraf, koherensi, dan argumentasi](topics/03-academic-writing/02-skills/03-02-02-s-w02.qmd) | AI for Academic Writing | skills | P1 | Tim 06 | draft |
 | 03.03.01 | P-W01 | [Academic Outline Coach](topics/03-academic-writing/03-ai-prompts/03-03-01-p-w01.qmd) | AI for Academic Writing | prompts | P1 | Tim 05 | draft |
 | 03.03.02 | P-W02 | [Critical Writing Reviewer](topics/03-academic-writing/03-ai-prompts/03-03-02-p-w02.qmd) | AI for Academic Writing | prompts | P1 | Tim 06 | draft |

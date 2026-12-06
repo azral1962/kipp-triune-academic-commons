@@ -6,7 +6,7 @@ type: "skills"
 theme: "writing"
 owner: "Tim 05"
 priority: P1
-status: draft
+status: reviewed
 ai_usage: "Generative AI dipakai untuk membantu merapikan struktur draft tutorial dan menyiapkan variasi pertanyaan latihan."
 ---
 
@@ -203,7 +203,7 @@ Referensi yang dipakai sebagai acuan kerangka argumentasi dan contoh dalam prakt
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** Omerio Orlando Manalu (Tim 06), review pertama diberikan pada 6 Desember 2026 (Request changes) dan saat ini menunggu pengecekan ulang atas hasil revisi.
+- **Reviewer dari tim lain:** Omerio Orlando Manalu (Tim 06). Review pertama diberikan pada 6 Desember 2026 (Request changes), lalu hasil revisi telah dicek ulang dan Approved pada PR #44.
 - **Bukti uji internal:** penulis menjalankan langsung Langkah 1 sampai 6 pada satu topik esai pendek sekitar 1.000 kata (hasil lengkap ditampilkan pada bagian Contoh masukan dan hasil).
 - **Bukti uji pengguna eksternal (6 Desember 2026):**
   - **Penguji:** U01 (Tim 03)
@@ -221,4 +221,4 @@ Referensi yang dipakai sebagai acuan kerangka argumentasi dan contoh dalam prakt
   - Dari review Omerio (Tim 06) di PR #44, seluruh masukan sudah ditindaklanjuti pada branch yang sama, yaitu menganonimkan identitas penguji eksternal menjadi U01 (Tim 03), menyeragamkan penyebutan nama reviewer menjadi Omerio, dan mencantumkan tautan PR #44.
 - **Tautan PR/Issue:** diajukan melalui branch `tim-05/S-W01-outline-penelitian` ke repositori `azral1962/kipp-triune-academic-commons` (https://github.com/azral1962/kipp-triune-academic-commons/pull/44).
 
-> **Status DRAFT:** draft praktikum `S-W01` telah dilengkapi bukti uji pengguna lintas tema dan revisi berdasarkan review Tim 06, menunggu pengecekan ulang pada Pull Request sebelum status diubah menjadi `reviewed`.
+> **Status REVIEWED:** praktikum `S-W01` telah dilengkapi bukti uji pengguna lintas tema (U01, Tim 03) serta melewati peer review dan revisi bersama Tim 06 pada PR #44. Status `reviewed` menunjukkan kelulusan prosedur internal pilot.

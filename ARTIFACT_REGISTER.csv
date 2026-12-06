@@ -15,7 +15,7 @@ P-R02,research,AI for Literature Research,prompts,Literature Comparison and Synt
 C-R01,research,AI for Literature Research,cases,Sintesis lima paper yang terverifikasi,Tim 03+04,P2,draft,topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd,02.04.01,T02,A04
 K-W01,writing,AI for Academic Writing,knowledge,Struktur karya ilmiah dan argumentasi,Tim 05,P0,draft,topics/03-academic-writing/01-knowledge/03-01-01-k-w01.qmd,03.01.01,T03,A01
 K-W02,writing,AI for Academic Writing,knowledge,"Integritas akademik, sitasi, dan atribusi AI",Tim 06,P0,draft,topics/03-academic-writing/01-knowledge/03-01-02-k-w02.qmd,03.01.02,T03,A01
-S-W01,writing,AI for Academic Writing,skills,Membuat outline dari pertanyaan penelitian,Tim 05,P1,draft,topics/03-academic-writing/02-skills/03-02-01-s-w01.qmd,03.02.01,T03,A02
+S-W01,writing,AI for Academic Writing,skills,Membuat outline dari pertanyaan penelitian,Tim 05,P1,reviewed,topics/03-academic-writing/02-skills/03-02-01-s-w01.qmd,03.02.01,T03,A02
 S-W02,writing,AI for Academic Writing,skills,"Revisi paragraf, koherensi, dan argumentasi",Tim 06,P1,draft,topics/03-academic-writing/02-skills/03-02-02-s-w02.qmd,03.02.02,T03,A02
 P-W01,writing,AI for Academic Writing,prompts,Academic Outline Coach,Tim 05,P1,draft,topics/03-academic-writing/03-ai-prompts/03-03-01-p-w01.qmd,03.03.01,T03,A03
 P-W02,writing,AI for Academic Writing,prompts,Critical Writing Reviewer,Tim 06,P1,draft,topics/03-academic-writing/03-ai-prompts/03-03-02-p-w02.qmd,03.03.02,T03,A03
