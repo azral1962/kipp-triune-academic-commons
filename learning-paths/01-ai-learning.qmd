@@ -4,7 +4,7 @@ title: "Alur Belajar — AI for Learning"
 
 # AI for Learning
 
-**Durasi:** ± 2,5–3 jam (3 sesi @ 45–60 menit) · **Tingkat:** Dasar (mahasiswa S1 tahun 1–2) · **Status:** DRAFT
+**Durasi:** ± 2,5–3 jam (3 sesi @ 45–60 menit) · **Tingkat:** Dasar (mahasiswa S1 tahun 1–2, belum pernah belajar probstat) · **Status:** DRAFT
 
 Alur belajar ini membantu mahasiswa memahami satu konsep sulit dengan AI sebagai **tutor yang bertanya**, bukan pemberi jawaban. Konsep contoh yang dipakai adalah **probabilitas bersyarat dan Teorema Bayes**. Peserta mencoba sendiri dulu, memakai AI saat macet, lalu membuktikan pemahamannya pada soal baru tanpa AI. Alurnya mengikuti siklus PUDAL: **Perceive → Understand → Decide → Act → Learn**.
 
@@ -26,7 +26,7 @@ Kompetensi ini dapat diperiksa teman sebaya melalui lima indikator:
 
 ## Prasyarat
 
-- Memahami peluang dasar: peluang suatu kejadian, pecahan, dan persentase.
+- **Tidak perlu** pernah belajar probabilitas dan statistik; cukup memahami pecahan dan persentase.
 - Memiliki akses ke satu chatbot AI generatif (versi gratis cukup).
 - Bersedia mengerjakan pre-test dan post-test **tanpa AI** agar peningkatan pemahaman dapat diukur.
 - Tidak perlu kemampuan pemrograman.
@@ -36,7 +36,7 @@ Kompetensi ini dapat diperiksa teman sebaya melalui lima indikator:
 | Tahap | Yang dialami pengguna | Artefak yang menjawab |
 | --- | --- | --- |
 | **Target** | "Saya ingin benar-benar paham, bukan sekadar bisa menyalin jawaban AI." Pengguna menetapkan lima indikator di atas sebagai ukuran berhasil. | Sasaran kompetensi |
-| **Attention** | Pada pre-test, pengguna menjawab soal tes penyakit. Banyak orang mengira peluang sakit setelah hasil positif sama dengan sensitivitas tes, padahal angkanya bisa jauh lebih kecil. | Pre-test (lihat C-L01) |
+| **Attention** | Pada pre-test, pengguna menjawab soal tes penyakit. Banyak orang mengira peluang sakit setelah hasil positif sama dengan "tes mendeteksi 90% orang sakit", padahal angkanya bisa jauh lebih kecil. | Pre-test (lihat C-L01) |
 | **Interest** | Pengguna memahami **mengapa** salah paham terjadi: kondisi yang tertukar, *base rate* yang diabaikan, dan rasa paham semu ketika AI langsung memberi jawaban. | K-L01, K-L02 |
 | **Desire** | Pengguna mencoba sendiri dengan tabel 2×2, lalu dibantu tutor AI yang **bertanya** alih-alih menjawab. Pengguna merasakan bahwa jawabannya kini bisa ia pertanggungjawabkan. | S-L01, P-L01, S-L02 |
 | **Action** | Pengguna mengerjakan post-test dan soal transfer tanpa AI, memeriksa miskonsepsi yang tersisa, lalu membandingkan skornya sendiri. | P-L02, asesmen di bawah; C-L01 sebagai contoh |
@@ -73,6 +73,8 @@ flowchart LR
 | 3 | **Learn** | P-L02 | Menguji pemahaman dengan penguji miskonsepsi; memverifikasi setiap koreksi AI | Daftar miskonsepsi yang tersisa | 15 menit |
 | 3 | **Learn** | C-L01 (Form post-test) | Mengerjakan post-test dan soal transfer tanpa AI, lalu membandingkan skor dengan pre-test | Lembar post-test + skor | 20 menit |
 
+**Versi ringkas untuk sesi uji C-L01 (±40 menit):** S-L01 (tabel 2×2) → P-L01 saat macet → satu latihan, lalu P-L02 untuk memeriksa miskonsepsi.
+
 **Aturan jalan:** urutan K → S → P disengaja. Peserta selalu mencoba sendiri dulu (S-L01) sebelum meminta bantuan tutor AI (P-L01), dan pre-test serta post-test selalu dikerjakan tanpa AI. Urutan ini menjaga agar yang terukur adalah pemahaman peserta, bukan kemampuan AI.
 
 > Isi tiap sesi perlu disesuaikan kembali setelah K, S, dan P final. [TODO – Rosianna + Winda]
@@ -95,7 +97,7 @@ Setiap soal tes bernilai 0–2, total 10. Rincian deskriptor dan kunci jawaban t
 
 | Kriteria | 2 – Tercapai | 1 – Sebagian | 0 – Belum |
 | --- | --- | --- | --- |
-| **Pemahaman** (K-L01, K-L02) | Membedakan P(+\|D) dan P(D\|+) serta menyebut informasi yang kurang | Menolak klaim keliru tanpa alasan tepat | Menyamakan kedua peluang |
+| **Pemahaman** (K-L01, K-L02) | Membedakan "peluang positif jika sakit" dan "peluang sakit jika positif" serta menyebut informasi yang kurang | Menolak klaim keliru tanpa alasan tepat | Menyamakan kedua peluang |
 | **Akurasi** (S-L01) | Tabel dan posterior benar | Tabel atau hitungan benar, tidak keduanya | Penyebut salah |
 | **Penalaran** (S-L01, S-L02) | Arah, angka, dan peran prior dijelaskan | Arah benar tanpa alasan | Arah salah |
 | **Kemandirian** (P-L01, P-L02) | Menyebut kondisi tertukar dan positif palsu yang diabaikan | Hanya menyatakan jawaban AI salah | Menerima jawaban AI |
