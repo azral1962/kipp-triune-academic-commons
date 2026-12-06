@@ -198,15 +198,15 @@ Referensi yang dipakai sebagai acuan kerangka argumentasi dan contoh dalam prakt
 
 - **Tujuan dan alat:** Generative AI dipakai sebagai asisten untuk membantu merapikan struktur draft tutorial, menyusun variasi pertanyaan latihan, serta memeriksa keterbacaan tabel.
 - **Pemeriksaan dan koreksi manusia:** Saya menyelaraskan seluruh langkah praktikum dengan aturan pembuatan `Outline v1` tanpa AI di [Alur Belajar Tema 03](../../../learning-paths/03-academic-writing.qmd), menghubungkan contoh dengan [C-W01](../04-case-studies/03-04-01-c-w01.qmd), serta menyunting gaya bahasa agar ringkas dan praktis.
-- **Data yang tidak dibagikan:** tidak ada data pribadi sensitif mahasiswa seperti NIM, kontak, atau isi percakapan pribadi, data mentah wawancara, maupun naskah rahasia yang dimasukkan ke layanan AI atau dipublikasikan. Pencantuman nama reviewer dan penguji pada halaman ini dilakukan sebatas atribusi peran kelas dengan izin yang bersangkutan.
+- **Data yang tidak dibagikan:** tidak ada data pribadi sensitif mahasiswa seperti NIM, kontak, atau isi percakapan pribadi, data mentah wawancara, maupun naskah rahasia yang dimasukkan ke layanan AI atau dipublikasikan. Pencantuman nama reviewer pada halaman ini dilakukan sebatas atribusi peran kelas, sedangkan identitas penguji disamarkan menggunakan kode U01.
 - **Keterbatasan yang tersisa:** contoh praktikum saat ini baru diuji pada satu skenario esai pendek berukuran sekitar 1.000 kata. Untuk karya panjang seperti laporan penelitian atau skripsi, langkah pemetaan klaim dan outline perlu diulang per bab.
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** Omerio Orlando Manalu (Tim 06). Menunggu komentar review pada Pull Request.
+- **Reviewer dari tim lain:** Omerio Orlando Manalu (Tim 06), review pertama diberikan pada 6 Desember 2026 (Request changes) dan saat ini menunggu pengecekan ulang atas hasil revisi.
 - **Bukti uji internal:** penulis menjalankan langsung Langkah 1 sampai 6 pada satu topik esai pendek sekitar 1.000 kata (hasil lengkap ditampilkan pada bagian Contoh masukan dan hasil).
 - **Bukti uji pengguna eksternal (6 Desember 2026):**
-  - **Penguji:** Rulyansyah Fajar Ramadhan (Tim 03)
+  - **Penguji:** U01 (Tim 03)
   - **Kondisi awal:** penguji terbiasa membaca dan meringkas literatur, tetapi saat menyusun makalah biasanya langsung membuat daftar subbab umum tanpa merumuskan tesis tegas dan argumen tandingan terlebih dahulu.
   - **Tugas yang diuji:** mengikuti Langkah 1 sampai 5 pada Latihan mandiri Opsi A ("Apakah kuliah daring lebih efektif dibandingkan kuliah tatap muka?") secara mandiri tanpa AI selama sekitar 35 menit.
   - **Ringkasan hasil outline penguji:**
@@ -217,8 +217,8 @@ Referensi yang dipakai sebagai acuan kerangka argumentasi dan contoh dalam prakt
   - **Bagian yang sempat membingungkan:** pada awal Langkah 3, penguji sempat bingung membedakan kolom "penalaran penghubung" dengan kolom "rencana bukti" di Langkah 4 sehingga hampir memasukkan nama jurnal di kedua bagian sekaligus.
 - **Temuan dan revisi:**
   - Dari uji internal, fokus Argumen 1 (proses belajar) dan Argumen 2 (mutu draft) dipisahkan agar tidak tumpang tindih.
-  - Dari uji pengguna bersama Ruly, ditambahkan penegasan pada Langkah 3 agar pengguna menuliskan alasan logis terlebih dahulu tanpa mencantumkan judul jurnal sebelum masuk ke pencarian sumber pada Langkah 4.
-  - Revisi lanjutan akan dikerjakan pada branch yang sama setelah komentar review dari Lando masuk di Pull Request.
-- **Tautan PR/Issue:** diajukan melalui branch `tim-05/S-W01-outline-penelitian` ke repositori `azral1962/kipp-triune-academic-commons` (nomor Pull Request akan diperbarui segera setelah PR dibuka).
+  - Dari uji pengguna bersama U01 (Tim 03), ditambahkan penegasan pada Langkah 3 agar pengguna menuliskan alasan logis terlebih dahulu tanpa mencantumkan judul jurnal sebelum masuk ke pencarian sumber pada Langkah 4.
+  - Dari review Omerio (Tim 06) di PR #44, seluruh masukan sudah ditindaklanjuti pada branch yang sama, yaitu menganonimkan identitas penguji eksternal menjadi U01 (Tim 03), menyeragamkan penyebutan nama reviewer menjadi Omerio, dan mencantumkan tautan PR #44.
+- **Tautan PR/Issue:** diajukan melalui branch `tim-05/S-W01-outline-penelitian` ke repositori `azral1962/kipp-triune-academic-commons` (https://github.com/azral1962/kipp-triune-academic-commons/pull/44).
 
-> **Status DRAFT:** draft praktikum `S-W01` telah dilengkapi bukti uji pengguna lintas tema dan selaras dengan Alur Belajar Tema 03, menunggu review dari Tim 06 pada Pull Request sebelum status diubah menjadi `reviewed`.
+> **Status DRAFT:** draft praktikum `S-W01` telah dilengkapi bukti uji pengguna lintas tema dan revisi berdasarkan review Tim 06, menunggu pengecekan ulang pada Pull Request sebelum status diubah menjadi `reviewed`.
