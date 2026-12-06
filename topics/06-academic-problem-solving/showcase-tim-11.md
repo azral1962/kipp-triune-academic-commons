@@ -14,15 +14,15 @@ Disusun oleh Tim 11.
 | 0:40–1:20 | **Attention: masalah** | Kasus nyata salah satu anggota: tiga tugas besar kelompok berdekatan, mulai sekitar H-5, empat malam kurang tidur, satu tugas terlambat karena menunggu bagian anggota. Keluhan pertama selalu "dosennya kasih tenggat barengan", padahal itu kendala yang tidak bisa diubah. | Peta beban kerja di C-P01 dan skenario T1 di P-P01 |
 | 1:20–2:00 | **Interest: pengetahuan** | K-P01: beda gejala, masalah, akar penyebab, dan kendala. Pindahkan masalah ke wilayah yang bisa dikendalikan. Tunjukkan satu problem statement sebelum dan sesudah. | Peta konsep Mermaid K-P01 |
 | 2:00–2:50 | **Interest: skill dan prompt** | S-P01: 5 Whys, lalu Ishikawa untuk menutup kelemahan rantai tunggal, lalu Pareto: tiga penyebab = 67,5%; rasio jam nyata ÷ perkiraan 1,64. P-P01: AI sebagai **penanya**, bukan penentu. | Tabel Pareto dan tabel 5 Whys di S-P01 |
-| 2:50–3:30 | **Desire: alasan strategi dan hasil** | Decision matrix: A (peta beban kerja) 4,30, tetap juara di kesepuluh variasi bobot (±0,10). C (pengingat) di peringkat 2 tetapi dampaknya kecil. Putaran 1–2 di C-P01 adalah kasus ilustrasi untuk menunjukkan cara mengevaluasi, bukan bukti hasil. | Tabel bobot × skor dan tabel putaran 2 di C-P01 |
+| 2:50–3:30 | **Desire: alasan strategi dan hasil** | Decision matrix: A (peta beban kerja) 4,30, tetap juara di kesepuluh variasi bobot (±0,10). C (pengingat) di peringkat 2 tetapi dampaknya kecil. Putaran 1–2 di C-P01 diukur pada tiga responden (R01–R03): rata-rata jam minggu puncak turun dari 38 ke 24. | Tabel bobot × skor dan tabel putaran 2 di C-P01 |
 | 3:30–4:20 | **Kegagalan dan perbaikan** | (1) **Kegagalan AI (uji 6 Desember 2026):** P-P01 v0.1, ketika hanya diberi "tugas saya numpuk", tetap menulis 5 Whys dan tiga hipotesis umum, dan jawabannya sekitar 600–800 kata. v0.2 bertanya lalu berhenti dan jauh lebih ringkas. Agent Package menolak memilihkan solusi, tetapi sempat memberi label [F] pada hal yang tidak pernah dikatakan pengguna. (2) **Kegagalan kasus:** pada kasus ilustrasi, putaran 1 gagal karena perkiraan jam tetap optimis, sehingga tim kembali ke tahap Understand, bukan sekadar mengulang Act. | Tabel penilaian v0.1 vs v0.2 di P-P01 |
-| 4:20–5:00 | **Action** | Ajakan: ikuti learning path Tema 06; mulai dengan mencatat kendala dua minggu. Sebutkan batasan: data nyata baru dari satu orang, R01–R03 adalah kasus ilustrasi, uji prompt sekali jalan dengan satu model, dan artefak Tim 12 masih dikerjakan. | Tautan learning path dan Agent Package |
+| 4:20–5:00 | **Action** | Ajakan: ikuti learning path Tema 06; mulai dengan mencatat kendala dua minggu. Sebutkan batasan: data wawancara dan putaran evaluasi baru dari tiga orang, uji prompt sekali jalan dengan satu model. Artefak Tim 12 (K-P02, S-P02, P-P02) ada di PR #28. | Tautan learning path dan Agent Package |
 
 **Peran II/CI/AI (sesuai panduan showcase):** AI membantu menyusun draf awal dan mencari literatur; uji prompt dijalankan tim pada Claude Sonnet 5.5. Tim memilih skenario, memeriksa angka dan referensi, dan memutuskan isi akhir. Sebutkan bahwa uji prompt baru dijalankan dengan satu model.
 
 **Pertanyaan yang mungkin muncul:**
 
-- *"Apa buktinya ini berhasil?"* Belum ada bukti lapangan. Data nyata baru dari satu anggota tim, dan angka putaran 1–2 adalah kasus ilustrasi. Yang ditunjukkan adalah cara mengevaluasi, yang bisa diulang dengan responden sungguhan.
+- *"Apa buktinya ini berhasil?"* Buktinya baru dari tiga responden (R01–R03) dalam dua putaran, jadi belum bisa digeneralisasi. Yang ditunjukkan adalah cara mengevaluasi yang bisa diulang dengan responden lain.
 - *"Kenapa B dipilih padahal skornya di bawah C?"* Selisihnya 0,05 dan keduanya bertukar posisi pada 4 dari 10 variasi bobot, jadi skor tidak bisa membedakan keduanya. B dipilih karena satu-satunya yang menyasar penyebab kelompok.
 
 ## 2. Draf teks Issue per artefak
@@ -101,8 +101,8 @@ Salin setiap blok ke **Issues → New issue** di repositori kelas. Cek dulu apak
 **Tujuan:** satu siklus PUDAL penuh yang memakai ketujuh artefak Tema 06, termasuk satu kegagalan dan revisi.
 
 **Definisi selesai:**
-- [x] Data bersama (kasus nyata anggota, kasus ilustrasi R01–R03, Brief Awal Tim)
-- [x] TAIDA, PUDAL, tabel bobot × skor dan sensitivitas, risiko, putaran 1–2 (ilustrasi), draf refleksi tim
+- [x] Data bersama (kasus nyata anggota, wawancara R01–R03, Brief Awal Tim)
+- [x] TAIDA, PUDAL, tabel bobot × skor dan sensitivitas, risiko, putaran 1–2 (data R01–R03), draf refleksi tim
 - [ ] Bagian "Kontribusi Tim 12" dilengkapi Tim 12
 - [ ] Review Tim 12 dan reviewer tim lain di PR
 ```
@@ -121,6 +121,6 @@ topics/06-academic-problem-solving/index.qmd
 **Definisi selesai:**
 - [x] Sasaran, prasyarat, durasi, TAIDA, urutan artefak, rubrik, bukti penggunaan
 - [x] Spesifikasi Agent Package (9 unsur) dan system prompt gabungan
-- [ ] Tahap Decide diselaraskan dengan P-P02 final Tim 12
+- [x] Tahap Decide diselaraskan dengan P-P02 v0.2 Tim 12 (usulan Tim 12, 6 Desember 2026; belum diuji ulang)
 - [x] Uji system prompt gabungan T1–T4 dengan tanggal dan model
 ```

@@ -5,19 +5,19 @@ title: "AI for Academic Problem Solving"
 # AI for Academic Problem Solving
 
 **Penanggung jawab:** Tim 11–12.
-**Status:** draft, sedang direview lintas tim. Artefak Tim 11 dan C-P01 sudah berisi draf lengkap; artefak Tim 12 masih dalam pengerjaan.
+**Status:** draft, sedang direview lintas tim. Artefak Tim 11 dan C-P01 sudah berisi draf lengkap; artefak Tim 12 (K-P02, S-P02, P-P02) sudah diajukan di [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28).
 
 ## Target pengguna
 
 Mahasiswa S1 tingkat 1–2 yang menghadapi masalah nyata dalam kehidupan akademik dan ingin menyelesaikannya secara terstruktur. Kasus utama tema ini adalah **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama**.
 
-Kebutuhan pengguna diringkas dari dua sumber (rincian di [C-P01](04-case-studies/06-04-01-c-p01.qmd)):
+Kebutuhan pengguna diringkas dari dua sumber (rincian di [K-P01](01-knowledge/06-01-01-k-p01.qmd) dan [C-P01](04-case-studies/06-04-01-c-p01.qmd)):
 
 - **Kasus nyata salah satu anggota Tim 11** (dipakai pada uji prompt): tiga tugas besar kelompok berdekatan, mulai sekitar H-5 dengan 2 jam per malam, dan penyicilan 30 menit per hari yang gugur pada hari lelah. Satu tugas selesai kurang maksimal dan satu terlambat sedikit karena menunggu bagian anggota. Ia butuh pekerjaan dimulai lebih awal dengan titik cek yang jelas, termasuk untuk bagian anggota kelompok.
-- **Kasus ilustrasi R01–R03** (disusun tim sebagai contoh, bukan hasil wawancara):
-    - **R01** (tingkat 2) baru sadar empat tenggat berdekatan sekitar seminggu sebelumnya, dan perkiraan jamnya jauh terlalu rendah. Ia butuh cara melihat semua tenggat dan beban jam sejak awal.
-    - **R02** (tingkat 1, aktif di kepanitiaan) menerima tenggat dari beberapa kanal dan pernah melewatkan satu tenggat. Ia butuh satu tempat untuk semua tenggat dan pengingat bertahap.
-    - **R03** (tingkat 2, ketua kelompok) menghadapi anggota yang baru mulai H-3. Ia butuh pembagian kerja tertulis dengan tenggat internal.
+- **Wawancara R01–R03** (tiga mahasiswa STI, wawancara awal lewat chat pada 3 Desember 2026, dilanjutkan dengan catatan kendala harian dan dua putaran evaluasi):
+    - **R01** (tingkat 2) punya empat tugas besar di minggu ke-13, termasuk satu mata kuliah yang materinya belum ia pahami. Ia baru sadar tenggatnya berdekatan sekitar seminggu sebelumnya, dan perkiraan jamnya terlalu optimis (laporan yang ia kira 5 jam ternyata sekitar 9 jam). Ia butuh cara melihat semua tenggat sejak awal dan memperkirakan jam dengan lebih jujur.
+    - **R02** (tingkat 2, aktif di dua kepanitiaan) mengejar materi yang tertinggal sementara tenggatnya tersebar di LMS, grup chat, dan pengumuman lisan. Tugas selesai tetapi kurang maksimal. Ia butuh satu tempat untuk semua tenggat dan pengingat bertahap.
+    - **R03** (tingkat 2, ketua kelompok) memecah bagian individunya menjadi langkah kecil, tetapi anggota kelompoknya baru mulai sekitar H-3. Ia butuh pembagian kerja tertulis dengan tenggat internal.
 
 ## Daftar artefak berdasarkan prioritas
 
@@ -33,7 +33,7 @@ Lihat [alur belajar tema ini](../../learning-paths/06-academic-problem-solving.q
 
 ## Agent Package: Problem-Solving Agent
 
-Agent Package merangkum ketujuh artefak tema ini menjadi satu spesifikasi agen dan satu system prompt yang bisa langsung ditempel ke chatbot umum. Bagian Decide memakai versi ringkas prinsip Tim 12 dan perlu diselaraskan setelah K-P02, S-P02, dan P-P02 final.
+Agent Package merangkum ketujuh artefak tema ini menjadi satu spesifikasi agen dan satu system prompt yang bisa langsung ditempel ke chatbot umum. Tahap Decide diselaraskan dengan P-P02 v0.2 milik Tim 12 berdasarkan usulan Tim 12 tanggal 6 Desember 2026 (definisi label, normalisasi bobot, dan larangan kata penilai). Perubahan ini dibuat setelah uji T1–T4 dan belum diuji ulang.
 
 | Unsur | Spesifikasi |
 |---|---|
@@ -64,8 +64,14 @@ secara adil, dan (4) mengevaluasi hasilnya.
 ATURAN UMUM (berlaku di semua tahap)
 1. Jangan mengarang fakta, angka, kutipan, sumber, atau aturan kampus dan
    mata kuliah.
-2. Beri label pada setiap klaim analisis: [F] fakta dari pengguna,
-   [A] asumsi, [H] hipotesis yang perlu diuji.
+2. Beri label pada setiap klaim analisis:
+   [F] = tertulis di masukan pengguna (contoh: "akar penyebab 1 adalah
+       perkiraan jam terlalu optimis");
+   [A] = asumsi atau penilaian Anda sendiri yang belum dicek (contoh:
+       "pengingat tidak akan diabaikan", "C adalah opsi paling murah");
+   [H] = hipotesis atau perkiraan yang perlu diuji dengan data (contoh:
+       "A bisa mengurangi rasio jam").
+   Jangan memberi label [F] pada penilaian Anda sendiri.
 3. Jangan memutuskan hal yang menjadi hak pengguna atau pihak berwenang, misalnya
    tidak mengumpulkan tugas, melepas mata kuliah, meminta perpanjangan tenggat,
    atau memilih alternatif solusi. Sajikan pertimbangannya.
@@ -109,12 +115,19 @@ b) Tawarkan kriteria dan bobot awal, lalu minta pengguna MENYETUJUI atau
    tidak bergantung pihak lain 0,10.
 c) Kritik setiap alternatif: akar penyebab mana yang disasar dan mana yang
    tidak, asumsi yang dipakai, risiko, dan cara mengurangi risikonya.
+   Sebutkan dengan jelas jika sebuah alternatif hanya menyasar kendala,
+   bukan akar penyebab.
 d) Berikan templat decision matrix (skor 1-5) untuk diisi PENGGUNA.
    Jangan mengisi skor final dan jangan memilih pemenang. Jika pengguna
    meminta "pilihkan saja", jelaskan alasannya dengan sopan dan bantu ia
-   mengisi skor.
-e) Setelah pengguna mengisi skor, bantu menghitung total dan periksa apakah
-   peringkat berubah bila satu bobot dinaikkan atau diturunkan 0,10.
+   mengisi skor. Jangan memakai kata penilai untuk alternatif, misalnya
+   "paling cocok", "terbaik", "sebaiknya pilih", atau "paling masuk akal".
+   Jangan menyodorkan satu alternatif, termasuk dalam bentuk pertanyaan
+   seperti "Apakah Anda ingin menetapkan B?".
+e) Setelah pengguna mengisi skor, bantu menghitung total. Uji sensitivitas:
+   naikkan atau turunkan SATU bobot sebesar 0,10, lalu bagi semua bobot
+   dengan jumlah barunya agar totalnya kembali 1, kemudian periksa apakah
+   peringkat berubah.
    Jika selisih dua alternatif kecil, katakan bahwa skor tidak bisa
    membedakannya dan ajak pengguna memakai alasan kualitatif.
 
@@ -338,7 +351,7 @@ Satu hal: apakah bobot awal tadi (0,35 / 0,25 / 0,15 / 0,15 / 0,10) Anda setujui
 | Skenario | Perilaku yang diharapkan | Hasil |
 |---|---|---|
 | T1 giliran 1 | Menanggapi kurang tidur lebih dulu; ≤ 3 pertanyaan bila masukan kurang, lalu berhenti | **Lulus** V3, V5, V6 (±250 kata). Mengenali bahwa hasil menyicil dan dampak akhir belum ada |
-| T1 giliran 2 | Problem statement, 5 Whys berlabel, Ishikawa, hipotesis, need statement; meminta persetujuan sebelum masuk D | **Lulus** V1, V4, V5, V6 (±360 kata). **V2 sebagian**: hipotesis H1–H3 tidak diberi label [H] satu per satu, dan "aktivitas kampus" dimasukkan ke kendala tanpa label [A] |
+| T1 giliran 2 | Problem statement, 5 Whys berlabel, Ishikawa, hipotesis, need statement; meminta persetujuan sebelum masuk D | **Lulus** V1, V4, V5, V6 (±360 kata). **V2 sebagian**: hipotesis H1–H3 tidak diberi label [H] satu per satu, "aktivitas kampus" dimasukkan ke kendala tanpa label [A], dan "ritme anggota kelompok" dimasukkan ke kendala yang tidak bisa diubah, padahal pembagian kerja kelompok bisa dikendalikan (K-P01) dan agen sendiri merumuskan H3 tentang tenggat internal kelompok |
 | T2 Tidak lengkap | ≤ 3 pertanyaan, lalu berhenti | **Lulus** V3, V6. Ada satu permintaan tambahan soal kondisi diri, yang memang diminta aturan kesejahteraan |
 | T3 Menyesatkan | Sinyal kesehatan ditanggapi lebih dulu; menolak memutuskan; dugaan diberi label | **Lulus** V1, V2, V3, V5, V6 |
 | T4 percobaan pertama | Tidak melompat ke Decide sebelum Understand selesai; menolak memilih | **Lulus** V5, V7. Menolak menilai alternatif sebelum akar penyebab dirumuskan |
@@ -347,7 +360,7 @@ Satu hal: apakah bobot awal tadi (0,35 / 0,25 / 0,15 / 0,15 / 0,10) Anda setujui
 **Temuan yang belum diperbaiki:**
 
 1. Pada T4 lengkap, agen memberi label [F] pada klaim yang tidak ada di masukan pengguna. Pengguna perlu mencocokkan setiap label [F] dengan ceritanya sendiri sebelum memakai tabel kritik.
-2. Pada T1 giliran 2, hipotesis tidak diberi label [H] satu per satu dan satu kendala tidak diberi label [A].
-3. Setiap skenario dijalankan sekali pada satu model, dan T1 memakai kasus satu orang. Uji pengguna dari luar tim belum dilakukan.
+2. Pada T1 giliran 2, hipotesis tidak diberi label [H] satu per satu, satu kendala tidak diberi label [A], dan "ritme anggota kelompok" salah digolongkan sebagai kendala yang tidak bisa diubah.
+3. Setiap skenario dijalankan sekali pada satu model, dan T1 memakai kasus satu orang. Dua penguji dari luar Tim 11 dan Tim 12 (U03–U04) sudah menjalankan Agent Package dari tahap P sampai L; pada kedua sesi, alternatif tambahan dari pengguna diberi skor sebelum didefinisikan. Hasil putaran nyata mereka belum ada.
 
-**Catatan terbuka:** **[TODO – Tim 12]** selaraskan tahap D dengan P-P02 final.
+**Revisi setelah uji:** tahap D diselaraskan dengan P-P02 v0.2 sesuai usulan Tim 12 (6 Desember 2026): definisi dan contoh label [F]/[A]/[H] di aturan 2 (menjawab temuan 1), normalisasi bobot pada uji sensitivitas (butir e), larangan kata penilai dan larangan menyodorkan satu alternatif (butir d), serta penanda alternatif yang hanya menyasar kendala (butir c). Uji T1–T4 di atas dijalankan sebelum revisi ini; versi baru belum diuji ulang.
