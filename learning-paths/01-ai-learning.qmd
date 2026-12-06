@@ -8,7 +8,7 @@ title: "Alur Belajar — AI for Learning"
 
 Alur belajar ini membantu mahasiswa memahami satu konsep sulit dengan AI sebagai **tutor yang bertanya**, bukan pemberi jawaban. Konsep contoh yang dipakai adalah **probabilitas bersyarat dan Teorema Bayes**. Peserta mencoba sendiri dulu, memakai AI saat macet, lalu membuktikan pemahamannya pada soal baru tanpa AI. Alurnya mengikuti siklus PUDAL: **Perceive → Understand → Decide → Act → Learn**.
 
-> Konsep contoh masih menunggu kesepakatan final Tim 01–02. [TODO – Rosianna + Winda]
+> Konsep contoh disepakati Tim 01–02 pada 5 Desember 2026 dan sudah diuji pada sesi uji [C-L01](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd) tanggal 6 Desember 2026.
 
 ## Sasaran kompetensi
 
@@ -77,7 +77,7 @@ flowchart LR
 
 **Aturan jalan:** urutan K → S → P disengaja. Peserta selalu mencoba sendiri dulu (S-L01) sebelum meminta bantuan tutor AI (P-L01), dan pre-test serta post-test selalu dikerjakan tanpa AI. Urutan ini menjaga agar yang terukur adalah pemahaman peserta, bukan kemampuan AI.
 
-> Isi tiap sesi perlu disesuaikan kembali setelah K, S, dan P final. [TODO – Rosianna + Winda]
+> **Hasil uji versi ringkas (6 Desember 2026, 4 peserta):** rata-rata skor naik dari 3 menjadi 7,5 dari 10, tetapi indikator 4 (menemukan kesalahan pada jawaban chatbot) paling lambat berkembang. Karena itu, pada putaran berikutnya waktu untuk soal deteksi kesalahan AI ditambah, dan langkah memeriksa jawaban AI di S-L01 diberi latihan tambahan sebelum post-test.
 
 ## Asesmen dan umpan balik
 
@@ -115,22 +115,23 @@ Setiap soal tes bernilai 0–2, total 10. Rincian deskriptor dan kunci jawaban t
 
 | Bukti | Status | Tautan |
 | --- | --- | --- |
-| Rancangan kasus C-L01: instrumen pre/post-test paralel, rubrik, dan protokol uji | Ada (draf) | [TODO – tautan PR C-L01] |
-| Pilot instrumen pada 1 orang | **[TODO – Tirta]** | – |
-| Uji alur oleh min. 2 pengguna dari luar tim pembuat (U01, U02) | **[TODO – Tirta + Athaillah]** | – |
-| Hasil skor pre/post dan revisi alur berdasarkan masukan penguji | **[TODO – Rosianna + Winda]** | – |
+| Rancangan kasus C-L01: instrumen pre/post-test paralel, rubrik, dan protokol uji | Ada (draf, menunggu peer review) | [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61) |
+| Pilot Form A pada 5 orang di luar tim (P01–P05) | Selesai, 6 Desember 2026 | [C-L01 — Pilot instrumen](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd) |
+| Uji alur versi ringkas oleh 4 pengguna di luar Tim 01–02 yang belum belajar probstat (U01–U04), P-L01 v0.4 pada Gemini | Selesai, 6 Desember 2026 | [C-L01 — Proses pengujian dan data](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd) |
+| Hasil skor pre/post: rata-rata 3 → 7,5; *normalized gain* rata-rata 0,64; 2 dari 4 peserta memenuhi semua kriteria | Selesai; revisi alur direncanakan (lihat catatan di atas) | [C-L01 — Evaluasi dan tindak lanjut](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd) |
 
 **Format catatan uji (diisi pengamat):** kode penguji · asal tim · sesi yang dijalankan · berapa lama · bantuan yang diberikan · bagian yang membingungkan · skor pre/post · saran perbaikan.
 
 ### Keterbatasan
 
-- Durasi dan urutan sesi masih berupa estimasi dan perlu dikonfirmasi lewat uji pengguna.
-- Saat alur ini disusun, artefak K, S, dan P masih berstatus draf. Langkah di tabel PUDAL perlu disesuaikan lagi dengan isi final tiap artefak.
+- Yang sudah diuji baru versi ringkas (±40 menit). Durasi alur lengkap tiga sesi masih berupa estimasi.
+- Artefak K, S, dan P masih berstatus draf (belum di-merge). Langkah di tabel PUDAL perlu dicek lagi setelah isi final tiap artefak disetujui.
+- Pada uji, soal deteksi kesalahan AI (indikator 4) paling sulit dan waktunya kurang, sehingga hasil untuk indikator ini belum mencerminkan kemampuan peserta sepenuhnya.
 - Jumlah penguji kecil, sehingga hasil tidak dapat digeneralisasi.
 - Alur ini memakai satu konsep contoh. Untuk konsep lain, instrumen pre/post-test perlu disusun ulang mengikuti pola yang sama.
 
 ## Tim penyusun
 
-Disusun oleh **Rosianna Maria Aviv Silalahi** (Leader Tim 01) dan **[TODO – Winda Naila Nur Aisyah]** (Leader Tim 02), berdasarkan artefak Tim 01 (Farrel, Agastya, Banu, Tirta, Athaillah) dan Tim 02 (Orkhan, Cecilia, Daffa, Virdhi).
+Disusun oleh **Rosianna Maria Aviv Silalahi** (Leader Tim 01) dan **Winda Naila Nur Aisyah** (Leader Tim 02), berdasarkan artefak Tim 01 (Farrel, Agastya, Banu, Tirta, Athaillah) dan Tim 02 (Orkhan, Cecilia, Daffa, Virdhi).
 
-**Catatan penggunaan AI:** AI generatif (Claude) dipakai untuk membantu menyusun struktur alur, tabel PUDAL, dan rubrik. [TODO – Rosianna: isi siapa yang memeriksa dan bagian yang diubah]
+**Catatan penggunaan AI:** Claude (Anthropic) dipakai untuk membantu menyusun struktur alur, tabel PUDAL, dan rubrik, serta memperbarui bagian bukti penggunaan dengan hasil sesi uji C-L01. Konsep, urutan artefak, data uji, dan keputusan akhir berasal dari tim. Diperiksa oleh Rosianna pada 7 Desember 2026: angka hasil dicocokkan dengan tabel data di C-L01, tautan dicek, dan bagian keterbatasan diperbarui sesuai hasil sesi uji.
