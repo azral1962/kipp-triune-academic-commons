@@ -251,4 +251,4 @@ Simpulan ini menjadi masukan tahap Decide di [C-P01](../04-case-studies/06-04-01
 | 3 | U02: total Pareto melebihi jumlah catatan. | Valid; aturan pengodean belum ditulis. | Menambah baris troubleshooting dan butir tanda berhasil "jumlah sama". |
 
 - **Refleksi:** bagian yang paling sulit bagi pengguna uji adalah pengodean (langkah 5), bukan memakai AI. Bagian manual ini perlu contoh paling jelas.
-- **Tautan PR/Issue:** [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9).
+- **Tautan PR/Issue:** [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31).
