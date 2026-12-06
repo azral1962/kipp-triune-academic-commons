@@ -200,8 +200,6 @@ TAIDA dipakai untuk merancang cara Learning Path ini dikomunikasikan kepada peng
 
 **Dampak yang diharapkan dan cara mengukurnya.** Dampak dinilai dengan membandingkan Form A dan Form B memakai indikator pada bagian *Target dan ukuran keberhasilan*: skor rubrik ≥ 8, normalized gain ≥ 0,5, soal transfer S5 tanpa AI bernilai 2, kesalahan chatbot (S4) dikenali, dan jawaban "yakin tetapi salah" berkurang. Kesimpulan dampak hanya ditarik dari data yang benar-benar terkumpul pada bagian *Proses pengujian dan data*.
 
-Perubahan dari kesadaran hingga tindakan dan kualitas relasi tim–penguji: pada awalnya peserta kesulitan membedakan peluang tes positif ketika seseorang sakit dengan peluang seseorang benar-benar sakit ketika hasil tesnya positif. Setelah menggunakan tabel 2×2 dan Socratic AI Tutor, peserta mulai menyusun informasi berdasarkan jumlah populasi, membedakan positif benar dan positif palsu, serta menyelesaikan soal penerapan secara lebih mandiri. Rata-rata skor naik dari 3 menjadi 7,5 dan skor penjelasan mandiri (S5) dari 0,25 menjadi 1,5, tetapi pemahaman belum merata: S4 tetap rendah dan hanya 2 dari 4 peserta memenuhi seluruh kriteria. Suasana sesi kondusif dan tidak terlalu formal; tim berperan sebagai fasilitator dan pengamat sehingga peserta dapat mengerjakan soal secara mandiri tanpa tekanan.
-
 ## Evaluasi dan tindak lanjut
 
 **Siklus PUDAL yang dijalankan:** Hanya 2 dari 4 peserta saja yang memenuhi semua kriteria. Soal 4 memakan waktu yang cukup banyak sehingga para peserta tidak sempat mengerjakannya secara maksimal.
