@@ -8,7 +8,7 @@ theme: "coding-data"
 owner: "Tim 07+08"
 author: "Fakhri Athallah Dwi Andeo (18225029) & Azka Fathiyya Haryadi (18225041) — Tim 07 (dengan ruang integrasi Tim 08: Eka Suci Ramadhani & Muhammad Faisal Ramadhan)"
 priority: P2
-status: draft
+status: reviewed
 ai_usage: "AI digunakan dalam simulasi Putaran 1 untuk menguji risiko kode pembersihan naif serta membantu penyusunan draf analisis Putaran 2; seluruh angka, uji assert, korelasi, dan grafik dihasilkan dari eksekusi nyata notebook Python dan diverifikasi penuh oleh penulis Tim 07."
 ---
 
