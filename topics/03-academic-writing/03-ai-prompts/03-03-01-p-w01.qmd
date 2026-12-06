@@ -292,11 +292,11 @@ Hasil perbandingan baseline:
 | Evaluasi outline | Belum memiliki rubrik penilaian terstruktur | Menggunakan lima kriteria dengan skor 0–2 |
 | Referensi akademik | Belum memiliki aturan verifikasi yang memadai | Memeriksa metadata dan DOI serta melarang referensi rekaan |
 
-**Bukti pengujian V1:** [Lihat percakapan pengujian V1](https://chatgpt.com/share/6b13d573-84b8-83ec-bb51-0ad308dc9e22)
+**Bukti pengujian lengkap V1:** [Lihat percakapan pengujian V1](https://chatgpt.com/share/6b13d573-84b8-83ec-bb51-0ad308dc9e22)
 
-**Bukti pengujian V2:** [Lihat percakapan pengujian V2](https://chatgpt.com/share/6b13d585-d170-83ec-9ba9-c50b16c7d658)
+**Bukti pengujian lengkap V2:** [Lihat percakapan pengujian V2](https://chatgpt.com/share/6b13d585-d170-83ec-9ba9-c50b16c7d658)
 
-### Dokumentasi screenshot pengujian
+### Dokumentasi screenshot potongan pengujian
 
 Screenshot berikut menampilkan bukti visual dari percakapan pengujian V1 dan V2 pada lima skenario yang digunakan.
 
