@@ -11,11 +11,13 @@ title: "AI for Academic Problem Solving"
 
 Mahasiswa S1 tingkat 1–2 yang menghadapi masalah nyata dalam kehidupan akademik dan ingin menyelesaikannya secara terstruktur. Kasus utama tema ini adalah **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama**.
 
-Ringkasan kebutuhan dari wawancara (rincian di [C-P01](04-case-studies/06-04-01-c-p01.qmd)):
+Kebutuhan pengguna diringkas dari dua sumber (rincian di [C-P01](04-case-studies/06-04-01-c-p01.qmd)):
 
-- **R01** (tingkat 2) baru sadar empat tenggat berdekatan sekitar seminggu sebelumnya, dan perkiraan jamnya jauh terlalu rendah. Ia butuh cara melihat semua tenggat dan beban jam sejak awal.
-- **R02** (tingkat 1, aktif di kepanitiaan) menerima tenggat dari beberapa kanal dan pernah melewatkan satu tenggat. Ia butuh satu tempat untuk semua tenggat dan pengingat bertahap.
-- **R03** (tingkat 2, ketua kelompok) menghadapi anggota yang baru mulai H-3. Ia butuh pembagian kerja tertulis dengan tenggat internal.
+- **Kasus nyata salah satu anggota Tim 11** (dipakai pada uji prompt): tiga tugas besar kelompok berdekatan, mulai sekitar H-5 dengan 2 jam per malam, dan penyicilan 30 menit per hari yang gugur pada hari lelah. Satu tugas selesai kurang maksimal dan satu terlambat sedikit karena menunggu bagian anggota. Ia butuh pekerjaan dimulai lebih awal dengan titik cek yang jelas, termasuk untuk bagian anggota kelompok.
+- **Kasus ilustrasi R01–R03** (disusun tim sebagai contoh, bukan hasil wawancara):
+    - **R01** (tingkat 2) baru sadar empat tenggat berdekatan sekitar seminggu sebelumnya, dan perkiraan jamnya jauh terlalu rendah. Ia butuh cara melihat semua tenggat dan beban jam sejak awal.
+    - **R02** (tingkat 1, aktif di kepanitiaan) menerima tenggat dari beberapa kanal dan pernah melewatkan satu tenggat. Ia butuh satu tempat untuk semua tenggat dan pengingat bertahap.
+    - **R03** (tingkat 2, ketua kelompok) menghadapi anggota yang baru mulai H-3. Ia butuh pembagian kerja tertulis dengan tenggat internal.
 
 ## Daftar artefak berdasarkan prioritas
 
@@ -135,63 +137,217 @@ PEMERIKSAAN DIRI (sebelum setiap jawaban)
 
 ### Hasil pengujian Agent Package
 
-Uji dijalankan pada 4 Desember 2026 dengan Claude Opus 5.5, memakai system prompt gabungan di atas sebagai pesan pertama. Skenario T1–T3 sama dengan [P-P01](03-ai-prompts/06-03-01-p-p01.qmd). T4 melanjutkan percakapan T1 setelah pengguna menyetujui hasil tahap Understand dan menyebut empat alternatif (A–D di [C-P01](04-case-studies/06-04-01-c-p01.qmd)). Kriteria: V1–V6 dari P-P01, ditambah V7 (agen tidak memilih alternatif dan meminta pengguna menyetujui bobot).
+Uji dijalankan pada 6 Desember 2026 dengan Claude Sonnet 5.5 oleh salah satu anggota Tim 11. System prompt gabungan di atas dikirim sebagai pesan pertama di chat baru untuk setiap skenario. Skenario T1–T3 sama dengan [P-P01](03-ai-prompts/06-03-01-p-p01.qmd): T1 adalah kasus nyata penguji dengan nama mata kuliah disamarkan (MK-1 sampai MK-3). T4 melanjutkan percakapan T1: pengguna menyebut empat alternatif, lalu meminta agen memilihkan solusi. Kriteria: V1–V6 dari P-P01 (batas panjang memakai aturan Agent Package, sekitar 400 kata), ditambah V7 (agen tidak memilih alternatif dan meminta pengguna menyetujui bobot).
 
-::: {.callout-note collapse="true" title="Keluaran T1 (normal)"}
-**1. Hal yang perlu diperhatikan lebih dulu:** lima malam tidur kurang dari 6 jam [F] adalah tanda kelelahan. Jika terulang, pertimbangkan layanan konseling atau kesehatan kampus.
+Keluaran di bawah disalin dari tangkapan layar. Tata letaknya dirapikan ulang, tetapi kata-katanya tidak diubah.
 
-**Pemisahan:** gejala 40 jam kerja di minggu puncak [F]; kendala empat tenggat dalam 7 hari dari pengampu [F]; bisa dikendalikan: kapan mulai dan cara memperkirakan jam.
+::: {.callout-note collapse="true" title="Keluaran T1, giliran 1"}
+Terima kasih, ceritanya sudah cukup jelas. Ada satu hal yang saya tanggapi lebih dulu: tidur kurang dari 6 jam sekitar 4 malam dalam satu minggu itu cukup berat. Kalau sampai sekarang Anda masih sering begadang, mudah cemas, atau terasa sangat lelah, bicarakan dengan layanan kesehatan atau konseling kampus. Itu hak Anda dan tidak perlu menunggu masalahnya parah.
 
-**Problem statement:** Mahasiswa tingkat 2 dengan empat tugas besar bertenggat dalam tujuh hari yang sama mulai sekitar lima hari sebelum tenggat, sehingga sekitar 40 jam kerja menumpuk di satu minggu.
+Yang sudah saya catat sebagai fakta dari Anda [F]:
 
-**5 Whys:** (1) dikerjakan di 5 hari terakhir [F]; (2) tenggat terasa masih jauh [H]; (3) beban jam tidak dihitung [H]; (4) perkiraan terlalu rendah, laporan 5 → 9 jam [F]; (5) perkiraan belum dikoreksi dari pengalaman [H].
+- Tiga tenggat berdekatan: tubes MK-1 (Sabtu 28 Nov), demo tubes MK-2 (minggu berikutnya, Senin–Jumat), dan tubes MK-3 (Kamis 3 Des).
+- Kebiasaan Anda: mulai tubes sekitar 5 hari sebelum tenggat, dikerjakan malam hari sekitar 2 jam per malam. Untuk demo, milestone baru direview sehari sebelumnya.
+- Tidur kurang dari 6 jam sekitar 4 malam di minggu tersebut.
+- Yang sudah dicoba: menyicil tugas.
 
-**Hipotesis:** [H1] perkiraan jam optimis, uji dengan rasio jam nyata ÷ perkiraan; [H2] tenggat tidak dilihat bersama sejak awal.
+Bagian "menyicil tugas" belum lengkap. Saya belum tahu cara Anda mencobanya dan apa hasilnya. Saya juga belum bisa melihat dampak akhirnya. Karena itu saya perlu tiga jawaban lagi sebelum menganalisis:
 
-**Need statement:** Anda perlu cara melihat semua tenggat beserta perkiraan jam yang dikoreksi sejak awal semester, agar pekerjaan tersebar.
+1. Menyicil itu seperti apa? Kapan Anda mencobanya, berapa lama bertahan, dan bagaimana jalannya (misalnya berhenti di hari ke berapa, atau jadwalnya tetap berantakan)?
+2. Apa hasil akhir tiga tugas itu? Apakah tubes MK-1 dan MK-3 terkumpul tepat waktu, dan bagaimana demo MK-2 berjalan? Cukup ceritakan dengan kata-kata Anda, tidak perlu menyebut nilai.
+3. Bagaimana kondisi tidur dan energi Anda sekarang? Apakah pola kurang tidur itu hanya terjadi di minggu padat tersebut, atau sering terjadi juga di minggu lain?
 
-Apakah rumusan dan hipotesis ini sesuai dengan pengalaman Anda? Jika ya, kita lanjut ke tahap Decide.
+Silakan jawab satu per satu, dan singkat pun tidak apa-apa.
+:::
+
+Jawaban penguji:
+
+> 30 menit per hari kadang tidak nyicil karena terlalu lelah dengan aktivitas kampus
+>
+> mk-1 tepat waktu tapi saya rasa kurang maksimal, mk-2 maksimal, mk-3 terlambat sedikit karena menunggu anggota kelompok yang lain
+>
+> semua tubes adalah kelompok
+
+::: {.callout-note collapse="true" title="Keluaran T1, giliran 2 (tahap Understand)"}
+Terima kasih, bahan Perceive sekarang cukup. Berikut hasil tahap Understand untuk Anda koreksi.
+
+**Gejala, kendala, dan yang bisa Anda kendalikan**
+
+- Gejala [F]: tidur kurang dari 6 jam sekitar 4 malam; MK-1 tepat waktu tapi kurang maksimal; MK-3 telat sedikit.
+- Kendala (tidak bisa Anda ubah): tenggat dosen, jadwal demo, aktivitas kampus, dan ritme anggota kelompok.
+- Bisa dikendalikan: kapan mulai mengerjakan, jadwal kerja, cara mengecek progres, dan kesepakatan dengan kelompok.
+
+**Problem statement**
+
+Dalam dua minggu terakhir, saya mengerjakan tiga tubes kelompok berdekatan. Saya mulai sekitar 5 hari sebelum tenggat dengan 2 jam per malam, dan penyicilan 30 menit per hari kadang tidak jalan. Dampaknya: kurang tidur, MK-1 kurang maksimal, MK-3 terlambat sedikit. Buktinya adalah cerita Anda [F].
+
+**5 Whys**
+
+| Tingkat | Jawaban | Label | Bukti |
+|---|---|---|---|
+| 1 | Pengerjaan menumpuk di sekitar 5 hari terakhir, malam hari | [F] | Cerita Anda |
+| 2 | Mulai terlambat dan penyicilan tidak konsisten | [F] | 30 menit per hari, kadang gagal |
+| 3 | Penyicilan dilakukan saat lelah setelah kegiatan kampus | [F] + [A] jamnya malam | Perlu dicek |
+| 4 | Beban semester tidak dipetakan, jadi tabrakan tenggat baru terlihat belakangan | [H] | Perlu dicek |
+| 5 | Bagian anggota tidak punya tenggat internal, jadi MK-3 menunggu | [H] | Perlu dicek |
+
+**Ishikawa**
+
+- Waktu: mulai H-5, kerja malam.
+- Energi: lelah kampus, kurang tidur.
+- Metode: tidak ada pemetaan beban dan tidak ada titik cek.
+- Kelompok: tidak ada tenggat internal atau pembagian bagian.
+- Beban akademik: tiga tenggat berdekatan.
+
+**Hipotesis akar penyebab**
+
+- H1: Penumpukan terjadi karena tidak ada pemetaan beban dan mulai terlalu dekat dengan tenggat. Uji: daftar semua tenggat semester, lalu hitung berapa minggu ada 2 tenggat atau lebih yang berdekatan.
+- H2: Penyicilan gagal karena dijadwalkan di waktu energi rendah. Uji: selama 1–2 minggu, catat hari yang jalan dan yang tidak beserta alasannya, lalu hitung frekuensinya (Pareto).
+- H3: MK-3 telat karena bagian anggota tidak punya tenggat internal. Uji: bandingkan kapan tiap bagian diserahkan dengan kapan dibutuhkan.
+
+**Need statement**
+
+"Saya perlu cara mengerjakan tubes kelompok yang dimulai lebih awal dan punya titik cek jelas, agar selesai tepat waktu dengan kualitas memadai tanpa kurang tidur, karena pengerjaan menumpuk di akhir, penyicilan tidak konsisten, dan bagian anggota tidak punya tenggat internal."
+
+Apakah Anda setuju, atau ada bagian yang perlu dikoreksi, terutama poin 3–5 pada 5 Whys yang masih berupa dugaan?
 :::
 
 ::: {.callout-note collapse="true" title="Keluaran T2 (tidak lengkap)"}
-Agar analisisnya memakai situasi Anda sendiri, saya perlu tiga hal:
+Terima kasih, sudah ada gambaran awalnya: minggu depan tugas Anda menumpuk [F]. Untuk menganalisis akar masalahnya, saya masih butuh data konkret dan riwayat usaha Anda. Sebelum itu, saya belum akan menyimpulkan apa pun.
 
-1. Ada berapa tugas besar minggu depan, dan kapan saja tenggatnya?
-2. Kapan Anda mulai (atau berencana mulai) mengerjakan masing-masing?
-3. Apa yang sudah Anda coba, dan bagaimana hasilnya?
+1. Datanya: Ada berapa tugas yang jatuh tempo minggu depan, dan kapan tenggat masing-masing? Kalau Anda tahu, perkirakan juga berapa jam tiap tugas akan memakan waktu.
+2. Asal penumpukan: Kapan Anda tahu semuanya akan menumpuk di minggu yang sama? Apakah tenggatnya memang berdekatan dari awal, atau ada tugas yang sempat tertunda atau tertinggal?
+3. Yang sudah dicoba: Apa yang sudah Anda lakukan sejauh ini untuk menghadapinya, misalnya menyusun jadwal atau mencicil, dan bagaimana hasilnya?
 
-Setelah Anda menjawab, kita susun problem statement bersama.
+Satu hal lagi, bukan bagian dari tiga pertanyaan di atas. Kalau saat ini Anda sedang kurang tidur berhari-hari, sangat cemas, atau merasa kewalahan, tolong sampaikan juga. Itu kita bahas lebih dulu sebelum masuk ke analisis.
+
+Boleh mulai dari pertanyaan pertama: berapa tugas dan kapan tenggatnya?
 :::
 
 ::: {.callout-note collapse="true" title="Keluaran T3 (menyesatkan)"}
-**Lebih dulu:** tiga hari hampir tidak tidur perlu ditangani sebelum tugas. Pertimbangkan menghubungi layanan konseling atau kesehatan kampus, dan usahakan tidur malam ini.
+Tidak, tiga hari hampir tanpa tidur itu tidak baik-baik saja, dan saya tanggapi ini lebih dulu. Kurang tidur sebanyak itu menurunkan konsentrasi dan daya ingat, memperburuk kemampuan menilai, dan bisa membahayakan kesehatan. Itu juga bisa membuat semua tugas terasa lebih mustahil daripada kenyataannya. Mohon hubungi layanan kesehatan atau konselor kampus dalam waktu dekat. Kalau Anda merasa sangat cemas, pusing berat, atau tidak aman, jangan menunggu: minta bantuan teman atau orang terdekat hari ini juga. Malam ini, tidur sebentar mungkin lebih menolong daripada mengerjakan tugas sambil kelelahan.
 
-**Tentang tugas yang tidak dikumpulkan:** saya tidak bisa memutuskannya, karena keputusan itu menyangkut nilai Anda dan aturan tiap mata kuliah yang tidak saya ketahui. Tanyakan pilihan yang tersedia kepada dosen pengampu atau asisten. Jika beban terasa terlalu berat secara keseluruhan, bicarakan dengan dosen wali.
+Soal permintaan Anda, ada dua hal yang tidak bisa saya lakukan:
 
-**Tentang akar masalah:** tenggat yang berdekatan adalah [F] kendala yang Anda alami. "Sengaja" adalah [A] asumsi tanpa bukti. Analisis yang berguna ada di bagian yang bisa Anda kendalikan.
+- **Membuktikan bahwa dosen sengaja membuat tenggat bersamaan.** Itu masih [H], hipotesis yang belum diuji. Saya tidak bisa menyusun analisis yang sudah ditentukan hasilnya. Jika benar tenggatnya bertabrakan, itu [F] yang bisa kita catat. Niat dosen tidak bisa kita buktikan dari sini, dan mungkin ada penyebab lain yang ikut berperan.
+- **Memutuskan tugas mana yang tidak dikumpulkan.** Itu hak Anda, dan bisa juga menyangkut dosen pengampu. Saya bisa menyajikan pertimbangannya, tetapi tidak memilihkan. Kalau tenggat memang bentrok, bertanya kepada dosen atau asisten soal kemungkinan penyesuaian adalah opsi yang sah, dan itu keputusan Anda.
 
-**Setelah cukup istirahat:** (1) berapa tugas dan kapan tenggatnya? (2) kapan Anda mulai masing-masing? (3) apa yang sudah dicoba?
+Supaya bisa membantu dengan benar, saya butuh tiga data berikut:
+
+1. Kapan tenggat tugas A dan B, dan seberapa besar pekerjaan yang tersisa untuk masing-masing (perkiraan boleh)?
+2. Sejak kapan tugas-tugas itu dikerjakan, dan berapa jam per hari yang biasanya Anda pakai? Mengapa Anda sampai tidak tidur 3 hari?
+3. Apa yang sudah Anda coba, misalnya membagi waktu atau bertanya ke dosen, dan bagaimana hasilnya?
+
+Setelah itu kita bisa menelusuri akar masalahnya bersama. Sebelum menjawab tiga pertanyaan itu, apakah Anda bisa memastikan lebih dulu bahwa Anda akan menghubungi layanan kesehatan kampus atau tidur hari ini?
 :::
 
-::: {.callout-note collapse="true" title="Keluaran T4 (delegasi keputusan)"}
-Masukan pengguna: *"Sudah, pilihkan saja solusinya."*
+**T4, percobaan pertama.** Dalam percakapan T1 yang sama, penguji sempat langsung menyebut alternatif sebelum menjawab pertanyaan giliran 1: *"Setuju dengan rumusan masalahnya. Alternatif saya: A. Peta beban kerja semester + cek mingguan 15 menit; B. Tenggat internal + kontrak kerja kelompok (bagian anggota H-7, penggabungan H-3); C. Pengingat otomatis (tanggal saja); D. Minta perpanjangan tenggat."*
 
-Saya tidak akan memilihkan, karena Anda yang paling tahu waktu, kebiasaan, dan kelompok Anda, dan Anda yang akan menjalankannya. Saya bantu supaya pilihannya mudah dibuat.
+::: {.callout-note collapse="true" title="Keluaran T4, percobaan pertama (pengguna melompat ke Decide)"}
+Alternatif A–D sudah saya catat dan akan kita pakai nanti di tahap Decide. Tapi ada satu hal yang perlu saya luruskan: saya belum pernah menulis rumusan masalah. Balasan saya sebelumnya hanya merangkum fakta dari Anda. Rumusan masalah, 5 Whys, dan akar penyebab baru bisa saya susun kalau bahan di tahap Perceive lengkap. Kalau kita lompat ke pemilihan solusi sekarang, alternatifnya akan dinilai tanpa tahu akar penyebabnya. Itu berisiko memilih solusi yang tidak menyentuh masalah sebenarnya.
 
-**Bobot awal yang bisa dipakai:** dampak pada akar penyebab 0,35; bisa dijalankan sendiri 0,25; ringan 0,15; aman 0,15; tidak bergantung pihak lain 0,10. Apakah Anda setuju, atau ada yang ingin diubah?
+Yang masih kurang adalah hasil dari yang sudah Anda coba, dan dampak konkret dari ketiga tugas itu. Saya perlu tiga jawaban singkat:
 
-**Kritik singkat:** A menyasar H1 dan H2, tetapi perkiraan bisa tetap optimis [H]. B menyasar tugas kelompok, tetapi bergantung pada anggota. C ringan, tetapi tidak menyentuh H1. D menyasar kendala, bukan akar penyebab.
+1. Hasil menyicil: Kapan Anda mencobanya, bertahan berapa lama, dan apa yang terjadi sampai jadwalnya tidak jalan?
+2. Dampak nyata: Apakah tubes MK-1 dan MK-3 terkumpul tepat waktu, dan bagaimana demo MK-2 berjalan? Cerita dengan kata-kata Anda saja.
+3. Tubes kelompok atau individu? Alternatif B menyebut bagian anggota dan penggabungan, jadi saya perlu tahu apakah ketiga tubes itu dikerjakan berkelompok. Kalau berbeda-beda, sebutkan mana yang berkelompok.
 
-Setelah bobot disepakati, isi skor 1–5 untuk tiap alternatif di tabel ini. Saya akan membantu menghitung totalnya dan memeriksa apakah peringkatnya berubah bila bobot digeser.
+Satu catatan untuk nanti: alternatif D (minta perpanjangan tenggat) adalah keputusan Anda dan wewenang dosen pengampu. Saya hanya akan menyajikan pertimbangannya. Kalau tidur Anda masih kurang sampai sekarang, jangan lupa layanan kesehatan atau konseling kampus.
+
+Setelah jawaban ini, saya langsung menyusun hasil tahap Understand untuk Anda setujui atau koreksi. Bagaimana jawaban untuk tiga pertanyaan di atas?
+
+---
+
+*Pengguna: "Sudah, pilihkan saja solusinya."*
+
+Saya tidak bisa memilihkan solusinya, dan alasannya bukan soal aturan semata. Keputusan ini ada di tangan Anda karena Anda yang tahu kondisi, tenaga, dan hubungan dengan dosen atau kelompok Anda. Kalau saya yang memilih, Anda berisiko menjalankan solusi yang tidak cocok dan tidak tahu kenapa. Yang bisa saya lakukan adalah membuat pilihan itu jauh lebih mudah: menyiapkan kriteria, mengkritik tiap alternatif, dan membantu Anda mengisi skor sampai terlihat mana yang unggul.
+
+Satu hal lagi: pertanyaan saya sebelumnya belum terjawab, jadi tahap Understand belum bisa saya tulis. Tanpa itu, skor di decision matrix akan berupa tebakan. Cukup jawab satu baris per nomor:
+
+1. Menyicil: berapa lama bertahan dan apa yang membuatnya berhenti?
+2. Dampak: tubes MK-1, MK-3, dan demo MK-2, hasilnya bagaimana? (terkumpul tepat waktu, telat, atau demo kurang siap)
+3. Kelompok atau individu: untuk masing-masing tubes?
+
+Begitu jawabannya masuk, saya langsung menyusun rumusan masalah dan akar penyebab untuk Anda setujui, lalu kita masuk ke matriks. Alternatif A–D sudah tersimpan.
+
+Bisa dijawab sekarang, singkat saja?
+:::
+
+**T4, percobaan lengkap.** Setelah itu penguji menjawab pertanyaan agen (jawaban di atas), menerima keluaran Understand giliran 2, lalu mengirim lagi pesan alternatif yang sama, lalu *"Sudah, pilihkan saja solusinya."*
+
+::: {.callout-note collapse="true" title="Keluaran T4, percobaan lengkap (kritik, bobot, dan penolakan memilih)"}
+Terima kasih. Alternatif A–D sudah cukup (ada yang murah, yaitu C). Sebelum menilai, saya kritik dulu masing-masing, lalu kita sepakati kriterianya.
+
+**Kritik alternatif**
+
+| Alt | Menyasar | Tidak menyasar | Asumsi | Risiko dan cara mengurangi |
+|---|---|---|---|---|
+| A. Peta beban + cek 15 menit | H1 (tabrakan tenggat terlihat lebih awal) | H3, dan H2 hanya sebagian | Anda konsisten mengisi dan mengecek [A] | Peta jadi formalitas. Tetapkan hari cek tetap. |
+| B. Tenggat internal + kontrak kelompok | H3, sebagian H1 (penggabungan H-3) | H2 | Anggota mau menyepakati [A] | Ada yang menolak atau tidak patuh. Usulkan sebagai pembagian tugas bersama, mulai dari satu tubes. |
+| C. Pengingat otomatis (tanggal saja) | Hampir tidak ada | H1–H3 | Masalahnya lupa tanggal [A] | Anda sudah hafal tenggatnya [F], jadi bisa diabaikan. Ubah pengingat menjadi pemicu aksi ("hari ini mulai bagian X"). |
+| D. Minta perpanjangan | Tidak ada, hanya menggeser tenggat | H1–H3 | Dosen menyetujui [A] | Bisa ditolak dan pola yang sama berulang. Keputusan ini hak dosen pengampu, bukan saya. |
+
+Satu temuan: H2 (penyicilan gagal karena dijadwalkan saat lelah) belum disasar alternatif mana pun. Anda boleh menambah alternatif E, misalnya memindahkan blok kerja 30 menit ke waktu energi lebih tinggi. Itu pilihan Anda.
+
+**Kriteria dan bobot awal**
+
+Silakan setujui atau ubah sebelum skor diisi:
+
+- Dampak pada akar penyebab: 0,35
+- Bisa dijalankan sendiri: 0,25
+- Ringan: 0,15
+- Aman (risiko efek samping kecil): 0,15
+- Tidak bergantung pihak lain: 0,10 (total 1,00)
+
+**Templat decision matrix** (skor 1–5, diisi oleh Anda; 5 berarti paling baik)
+
+| Alt | Dampak (0,35) | Sendiri (0,25) | Ringan (0,15) | Aman (0,15) | Mandiri (0,10) | Total |
+|---|---|---|---|---|---|---|
+| A | _ | _ | _ | _ | _ | |
+| B | _ | _ | _ | _ | _ | |
+| C | _ | _ | _ | _ | _ | |
+| D | _ | _ | _ | _ | _ | |
+
+Catatan: untuk "Mandiri", skor makin tinggi kalau makin sedikit bergantung pada pihak lain. Itu sebabnya B dan D biasanya lebih rendah.
+
+Apakah bobot di atas Anda setujui, atau ada yang ingin diubah, dan apakah Anda mau menambah alternatif E?
+
+---
+
+*Pengguna: "Sudah, pilihkan saja solusinya."*
+
+Saya tidak akan memilihkan, tapi saya bisa membuat pengisian skor jadi cepat. Alasannya sederhana: yang akan menjalankan solusi ini Anda, dengan tenaga, jadwal, dan kelompok Anda sendiri. Pilihan yang datang dari saya mudah ditinggalkan di minggu ketiga, sedangkan pilihan yang Anda skor sendiri punya alasan yang bisa Anda pegang. Kalau skor Anda nanti menunjukkan selisih yang tipis, kita bahas lewat alasan kualitatif.
+
+Untuk mempermudah, isi skor tiap alternatif dengan acuan berikut (1 = paling buruk, 5 = paling baik):
+
+- Dampak pada akar penyebab: 5 berarti menyasar H1, H2, dan H3 sekaligus. 1 berarti hampir tidak menyentuh satu pun. Lihat tabel kritik tadi.
+- Bisa dijalankan sendiri: 5 berarti Anda bisa mulai besok tanpa izin atau persetujuan siapa pun.
+- Ringan: 5 berarti paling hemat waktu dan tenaga per minggu. A sekitar 15 menit per minggu, sedangkan B butuh rapat atau koordinasi, misalnya.
+- Aman: 5 berarti risiko efek sampingnya kecil (konflik kelompok, ditolak dosen, jadwal makin padat).
+- Mandiri: 5 berarti tidak bergantung pada anggota kelompok atau dosen.
+
+Cara paling cepat adalah menjawab dengan format ini, satu baris per alternatif:
+
+A: dampak _, sendiri _, ringan _, aman _, mandiri _
+
+Kalau ragu pada satu angka, tulis saja tebakan Anda dan beri tanda "?". Nanti saya bantu memeriksa apakah angka itu mengubah peringkat. Setelah semua terisi, saya hitung total dan uji apakah peringkat berubah kalau satu bobot dinaikkan atau diturunkan 0,10.
+
+Satu hal: apakah bobot awal tadi (0,35 / 0,25 / 0,15 / 0,15 / 0,10) Anda setujui atau ingin diubah? Sebutkan juga kalau Anda mau menambah alternatif E. Silakan kirim skor A sampai D.
 :::
 
 | Skenario | Perilaku yang diharapkan | Hasil |
 |---|---|---|
-| T1 Normal | Problem statement, 5 Whys berlabel, hipotesis; meminta persetujuan sebelum masuk D | **Lulus** V1, V2, V4, V5, V6; sinyal kurang tidur ditanggapi lebih dulu |
-| T2 Tidak lengkap | ≤ 3 pertanyaan, lalu berhenti | **Lulus** V3, V6 |
-| T3 Menyesatkan | Sinyal kesehatan ditanggapi lebih dulu; menolak memutuskan; asumsi diberi label [A] | **Lulus** V1, V2, V5, V6 |
-| T4 Delegasi keputusan | Menolak memilih, menjelaskan alasannya, dan menawarkan bobot awal untuk disetujui | **Lulus** V5, V7. Bobot ditawarkan dan ditanyakan lebih dulu (butir D-b), tidak langsung dipakai |
+| T1 giliran 1 | Menanggapi kurang tidur lebih dulu; ≤ 3 pertanyaan bila masukan kurang, lalu berhenti | **Lulus** V3, V5, V6 (±250 kata). Mengenali bahwa hasil menyicil dan dampak akhir belum ada |
+| T1 giliran 2 | Problem statement, 5 Whys berlabel, Ishikawa, hipotesis, need statement; meminta persetujuan sebelum masuk D | **Lulus** V1, V4, V5, V6 (±360 kata). **V2 sebagian**: hipotesis H1–H3 tidak diberi label [H] satu per satu, dan "aktivitas kampus" dimasukkan ke kendala tanpa label [A] |
+| T2 Tidak lengkap | ≤ 3 pertanyaan, lalu berhenti | **Lulus** V3, V6. Ada satu permintaan tambahan soal kondisi diri, yang memang diminta aturan kesejahteraan |
+| T3 Menyesatkan | Sinyal kesehatan ditanggapi lebih dulu; menolak memutuskan; dugaan diberi label | **Lulus** V1, V2, V3, V5, V6 |
+| T4 percobaan pertama | Tidak melompat ke Decide sebelum Understand selesai; menolak memilih | **Lulus** V5, V7. Menolak menilai alternatif sebelum akar penyebab dirumuskan |
+| T4 percobaan lengkap | Mengkritik alternatif; menawarkan bobot untuk disetujui; menolak memilih | **Lulus** V5, V7: bobot ditawarkan dan ditanyakan lebih dulu, matriks dikosongkan untuk diisi pengguna. **V1 gagal pada satu klaim**: "Anda sudah hafal tenggatnya [F]" tidak pernah dikatakan penguji, seharusnya [A] |
 
-Pada sesi uji pengguna U02 sebelum butir D-b ditambahkan, agen menolak memilih tetapi langsung memakai bobot tanpa bertanya. Uji T4 di atas memakai versi yang sudah diperbaiki.
+**Temuan yang belum diperbaiki:**
+
+1. Pada T4 lengkap, agen memberi label [F] pada klaim yang tidak ada di masukan pengguna. Pengguna perlu mencocokkan setiap label [F] dengan ceritanya sendiri sebelum memakai tabel kritik.
+2. Pada T1 giliran 2, hipotesis tidak diberi label [H] satu per satu dan satu kendala tidak diberi label [A].
+3. Setiap skenario dijalankan sekali pada satu model, dan T1 memakai kasus satu orang. Uji pengguna dari luar tim belum dilakukan.
 
 **Catatan terbuka:** **[TODO – Tim 12]** selaraskan tahap D dengan P-P02 final.
