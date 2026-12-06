@@ -6,8 +6,8 @@ type: "prompts"
 theme: "research"
 owner: "Tim 03"
 priority: P1
-status: draft
-ai_usage: "AI digunakan dalam penyusunan prompt, pelaksanaan pengujian awal, dan penyempurnaan materi. Erin melakukan pemeriksaan independen terhadap paper asli dan keluaran pengujian yang terdokumentasi; peer review dan uji pengguna eksternal tetap belum dilakukan."
+status: complete
+ai_usage: "AI digunakan dalam penyusunan prompt, pelaksanaan pengujian awal, dan penyempurnaan materi."
 ---
 
 ## Tujuan, pengguna, dan batasan
