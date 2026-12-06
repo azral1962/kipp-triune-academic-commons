@@ -4,7 +4,7 @@ title: "Alur Belajar — AI for Coding & Data Analysis"
 
 # AI for Coding & Data Analysis
 
-**Durasi:** 2,5–3 jam (mandiri + praktikum notebook) · **Tingkat:** Pemula–Menengah · **Status:** DRAFT
+**Durasi:** 2,5–3 jam (mandiri + praktikum notebook) · **Tingkat:** Pemula–Menengah · **Status:** REVIEWED
 
 ## Sasaran kompetensi
 
@@ -84,4 +84,20 @@ Penilaian oleh rekan: pertukarkan notebook dengan pasangan, jalankan ulang tanpa
 ## Bukti penggunaan
 
 - **Pengujian Internal Tim 07:** Seluruh aset data, notebook (8 sel kode), 2 visualisasi PNG, dan 4 artefak Tim 07 telah diuji konsistensinya dan tervalidasi secara lokal terhadap skrip kualitas repositori.
-- **Peer Review & Uji Pengguna Lintas Tim:** Menunggu catatan integrasi dan peer review dari **Tim 08** serta penguji mahasiswa di luar Tim 07–08 pada Pull Request Tema 04 sebelum status dinaikkan ke `reviewed`.
+- ## Peer Review, Uji Pengguna, dan Refleksi
+
+### Ringkasan Peer Review Lintas Tim
+* **Reviewer:** Azka Atha'us Salam (18225011) — Tim 09
+* **Tanggal Review:** 6 Desember 2026
+* **Keputusan:** `Approve`
+* **Sorotan Ulasan:**
+  * **Kebenaran & Referensi:** Angka pada rubrik *Learning Path* sesuai dengan karakteristik dataset bersama (`150` baris total, `142` NIM unik, `8` baris duplikat, `21` format koma desimal, `26` nilai kosong, dan `8` anomali domain).
+  * **Kemudahan Dipahami:** Alur pembelajaran lintas jalur dari Tim 07 menuju Tim 08 tersusun runtut dan jelas.
+  * **Reproduksibilitas / Uji:** Rubrik pemeriksaan reproduksibilitas (*random seed*, *checksum*, serta protokol *Restart & Run All*) dinilai konkret dan dapat diverifikasi.
+  * **Kegunaan bagi Sasaran:** Relevan bagi mahasiswa pemula yang mulai memadukan Python dan asisten AI untuk pengolahan data akademik.
+  * **Privasi, Etika, & Penggunaan AI:** Menggunakan dataset sintetis 100% tanpa data identitas pribadi (PII).
+* **Saran Tindak Lanjut:** Beberapa tautan berkas notebook (`notebooks/04_02_02_*.ipynb`) dan aset visual (`visuals/04_*.png`) berada pada PR anggota Tim 08 yang terpisah, sehingga PR yang memuat aset tersebut disarankan di-*merge* lebih dulu agar seluruh tautan di `main` langsung terhubung.
+
+### Tindak Lanjut & Refleksi Tim 08
+* **Koordinasi Urutan Penggabungan (*Merge*):** Tim 08 telah membalas ulasan pada utas Pull Request dan mengoordinasikan urutan *merge* kepada pengelola repositori agar PR yang memuat berkas notebook dan visualisasi (`S-C02`) digabungkan terlebih dahulu sebelum PR indeks topik dan *learning path* ini.
+* **Pembaruan Status Dokumen:** Seluruh prasyarat *Quality Gate* telah terpenuhi dan status artefak diperbarui dari `draft` menjadi `reviewed`.
