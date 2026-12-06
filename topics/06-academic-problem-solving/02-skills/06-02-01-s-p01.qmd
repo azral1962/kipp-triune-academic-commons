@@ -45,14 +45,14 @@ Bukti kompetensi: satu problem statement, satu rantai 5 Whys dengan bukti di set
 
 ## Prosedur praktikum
 
-Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama**. Datanya adalah data ilustratif dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd) untuk mendemonstrasikan siklus PUDAL; kode R01–R03 di sini adalah tokoh skenario ilustrasi, bukan narasumber wawancara 3 Desember 2026.
+Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama**. Datanya adalah data R01–R03 dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd) (wawancara lewat chat pada 3 Desember 2026, catatan kendala harian, dan pengukuran putaran 1–2) untuk mendemonstrasikan siklus PUDAL.
 
 1. **Kumpulkan data kendala.** Selama dua minggu, catat setiap kejadian yang membuat pekerjaan tertunda atau menumpuk, satu baris per kejadian.
-   *Hasil yang diharapkan:* tabel minimal 20 baris. Pada contoh: 40 catatan (R01 = 13, R02 = 15, R03 = 12).
+   *Hasil yang diharapkan:* tabel minimal 20 baris. Pada contoh: 40 catatan (R01 = 14, R02 = 13, R03 = 13).
 
 2. **Tulis problem statement** dengan pola K-P01 (siapa, apa, kapan, dampak, bukti) tanpa menyebut solusi.
    *Hasil yang diharapkan:* satu kalimat yang lolos lima kriteria K-P01.
-   *Contoh:* "Mahasiswa tingkat 1–2 dengan 3–4 tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan rata-rata enam hari sebelum tenggat, sehingga sekitar 38 jam kerja menumpuk di satu minggu dan mereka tidur kurang dari 6 jam selama rata-rata lima malam (data ilustratif C-P01)."
+   *Contoh:* "Mahasiswa tingkat 1–2 dengan 3–4 tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan rata-rata enam hari sebelum tenggat, sehingga sekitar 38 jam kerja menumpuk di satu minggu dan mereka tidur kurang dari 6 jam selama rata-rata lima malam (data R01–R03 di C-P01)."
 
 3. **Jalankan 5 Whys dengan AI sebagai penanya.** Tempel problem statement ke chatbot bersama prompt [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd). Jawab pertanyaan "mengapa" satu per satu dengan data **Anda**, bukan dengan tebakan AI. Tulis buktinya di setiap tingkat.
    *Hasil yang diharapkan:* rantai sampai tingkat yang bisa ditindaklanjuti, biasanya 4–5 tingkat. Setiap "karena" punya bukti atau ditandai "belum ada bukti".
@@ -75,10 +75,10 @@ Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beber
 
 | Tingkat | Pertanyaan | Jawaban | Bukti |
 |---|---|---|---|
-| 1 | Mengapa 38 jam kerja menumpuk di satu minggu? | Karena 3–4 tugas besar dikerjakan di tujuh hari terakhir sebelum tenggat. | Rata-rata mulai H-6 (data ilustratif R01–R03 di C-P01) |
-| 2 | Mengapa baru dikerjakan di tujuh hari terakhir? | Karena tenggatnya baru terasa dekat sekitar seminggu sebelumnya. | Catatan ilustratif R01: baru sadar tenggatnya berdekatan sekitar seminggu sebelumnya |
+| 1 | Mengapa 38 jam kerja menumpuk di satu minggu? | Karena 3–4 tugas besar dikerjakan di tujuh hari terakhir sebelum tenggat. | Rata-rata mulai H-6 (data R01–R03 di C-P01) |
+| 2 | Mengapa baru dikerjakan di tujuh hari terakhir? | Karena tenggatnya baru terasa dekat sekitar seminggu sebelumnya. | Wawancara R01: baru sadar tenggatnya berdekatan sekitar seminggu sebelumnya |
 | 3 | Mengapa baru terasa dekat seminggu sebelumnya? | Karena tenggat tidak pernah dilihat bersama-sama; masing-masing ada di kanal berbeda. | 9 dari 40 catatan: tenggat tersebar di banyak kanal |
-| 4 | Mengapa tidak dilihat bersama dan direncanakan lebih awal? | Karena yang dicatat hanya tanggal, tanpa perkiraan jam kerja, sehingga beban tiap minggu tidak terlihat. | R02 mencatat tanggal saja; tidak ada responden yang mencatat jam |
+| 4 | Mengapa tidak dilihat bersama dan direncanakan lebih awal? | Karena yang dicatat hanya tanggal, tanpa perkiraan jam kerja, sehingga beban tiap minggu tidak terlihat. | R02 hanya mencatat tanggal tenggat, tanpa perkiraan lama pengerjaan |
 | 5 | Mengapa beban tidak terlihat walaupun ada catatan? | Karena perkiraan jam, kalau dibuat, terlalu optimis sehingga tugas terasa "masih cukup waktu". | 11 dari 40 catatan; rasio jam nyata ÷ perkiraan 1,64 |
 
 **Simpulan 5 Whys:** hipotesis akar penyebab = *tidak ada perencanaan beban kerja berbasis perkiraan jam sejak awal, dan perkiraan jam yang dibuat terlalu optimis.*
@@ -92,19 +92,20 @@ Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beber
 flowchart LR
   subgraph K1["Kebiasaan & estimasi"]
     a1["✔ Perkiraan waktu terlalu optimis"]
-    a2["✔ Mulai dari tugas paling mudah"]
+    a2["? Mulai dari tugas paling mudah"]
   end
   subgraph K2["Informasi & alat"]
     b1["✔ Tenggat tersebar di banyak kanal"]
-    b2["✔ Instruksi baru ditanyakan dekat tenggat"]
+    b2["? Instruksi baru ditanyakan dekat tenggat"]
   end
   subgraph K3["Koordinasi kelompok"]
     c1["✔ Tidak ada tenggat internal"]
     c2["? Pembagian kerja tidak tertulis"]
   end
   subgraph K4["Lingkungan & beban"]
-    d1["✔ Bentrok dengan kegiatan organisasi"]
-    d2["✔ Sakit / perangkat rusak"]
+    d1["✔ Materi tertinggal atau kurang dipahami"]
+    d2["✔ Rapat kepanitiaan atau organisasi bentrok jadwal"]
+    d3["✔ Fokus turun setelah begadang"]
   end
   subgraph K5["Metode kerja"]
     e1["? Tugas besar tidak dipecah menjadi langkah"]
@@ -117,15 +118,15 @@ flowchart LR
   K5 --> M
 ```
 
-*Alt text:* Lima kategori penyebab (kebiasaan dan estimasi, informasi dan alat, koordinasi kelompok, lingkungan dan beban, metode kerja), masing-masing dengan dua penyebab, mengarah ke kotak masalah. Tujuh penyebab ditandai didukung data, tiga ditandai belum diuji.
+*Alt text:* Lima kategori penyebab (kebiasaan dan estimasi, informasi dan alat, koordinasi kelompok, lingkungan dan beban, metode kerja), masing-masing dengan dua atau tiga penyebab, mengarah ke kotak masalah. Enam penyebab ditandai didukung data, lima ditandai belum diuji.
 
 Mermaid belum punya bentuk tulang ikan bawaan, jadi diagram digambar sebagai alur kategori menuju masalah. Isinya sama dengan diagram tulang ikan Ishikawa (1986).
 
-Tanda "?" pada "Pembagian kerja tidak tertulis" dipakai karena penyebab ini tidak muncul sebagai kode di 40 catatan kendala; penyebab ini perlu diuji dengan data lanjutan.
+Tanda "?" pada "Pembagian kerja tidak tertulis", "Mulai dari tugas paling mudah", dan "Instruksi baru ditanyakan dekat tenggat" dipakai karena ketiganya hanya disebut di lembar wawancara (R01 dan R03) dan tidak muncul sebagai kode di 40 catatan kendala; ketiganya perlu diuji dengan data lanjutan.
 
 ### Langkah 5–6 — Tabel Pareto dan rasio estimasi
 
-Perhitungan berikut dibuat di spreadsheet dari 40 catatan kendala ilustratif R01–R03 di [C-P01](../04-case-studies/06-04-01-c-p01.qmd) (bukan hasil wawancara). Cara menghitungnya:
+Perhitungan berikut dibuat di spreadsheet dari 40 catatan kendala harian R01–R03 di [C-P01](../04-case-studies/06-04-01-c-p01.qmd). Cara menghitungnya:
 
 1. Satu baris per catatan, dengan kolom `responden` dan `penyebab` (satu kode utama per catatan).
 2. Hitung frekuensi tiap penyebab dengan `COUNTIF`, lalu urutkan dari yang terbesar.
@@ -136,14 +137,14 @@ Perhitungan berikut dibuat di spreadsheet dari 40 catatan kendala ilustratif R01
 
 | No | Penyebab | R01 | R02 | R03 | Jumlah | Persen | Kumulatif |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | Perkiraan waktu terlalu optimis | 5 | 3 | 3 | 11 | 27,5% | 27,5% |
-| 2 | Tenggat tersebar di banyak kanal | 2 | 5 | 2 | 9 | 22,5% | 50,0% |
-| 3 | Tidak ada tenggat internal kelompok | 2 | 0 | 5 | 7 | 17,5% | 67,5% |
-| 4 | Mulai dari tugas yang paling mudah | 3 | 2 | 0 | 5 | 12,5% | 80,0% |
-| 5 | Bentrok dengan kegiatan organisasi | 0 | 3 | 1 | 4 | 10,0% | 90,0% |
-| 6 | Instruksi tugas baru ditanyakan mendekati tenggat | 1 | 1 | 1 | 3 | 7,5% | 97,5% |
-| 7 | Lainnya (sakit, perangkat rusak) | 0 | 1 | 0 | 1 | 2,5% | 100,0% |
-| | **Total** | **13** | **15** | **12** | **40** | **100%** | |
+| 1 | Perkiraan waktu terlalu optimis | 5 | 2 | 4 | 11 | 27,5% | 27,5% |
+| 2 | Tenggat tersebar di banyak kanal | 3 | 5 | 1 | 9 | 22,5% | 50,0% |
+| 3 | Tidak ada tenggat internal kelompok | 1 | 0 | 6 | 7 | 17,5% | 67,5% |
+| 4 | Materi tertinggal atau kurang dipahami | 3 | 3 | 0 | 6 | 15,0% | 82,5% |
+| 5 | Rapat kepanitiaan atau organisasi bentrok jadwal | 0 | 2 | 1 | 3 | 7,5% | 90,0% |
+| 6 | Fokus turun setelah begadang | 1 | 1 | 0 | 2 | 5,0% | 95,0% |
+| 7 | Lain-lain | 1 | 0 | 1 | 2 | 5,0% | 100,0% |
+| | **Total** | **14** | **13** | **13** | **40** | **100%** | |
 
 Tiga penyebab teratas mencakup 27 dari 40 catatan (67,5%). Penanganan sebaiknya difokuskan ke sana lebih dulu (prinsip Pareto). Angka 80% hanya panduan, bukan aturan pasti.
 
@@ -151,10 +152,11 @@ Tiga penyebab teratas mencakup 27 dari 40 catatan (67,5%). Penanganan sebaiknya 
 
 | Kategori | Penyebab yang masuk | Jumlah | Persen |
 |---|---|---:|---:|
-| Kebiasaan & estimasi | No 1 dan 4 | 16 | 40,0% |
-| Informasi & alat | No 2 dan 6 | 12 | 30,0% |
+| Kebiasaan & estimasi | No 1 | 11 | 27,5% |
+| Informasi & alat | No 2 | 9 | 22,5% |
 | Koordinasi kelompok | No 3 | 7 | 17,5% |
-| Lingkungan & beban | No 5 dan 7 | 5 | 12,5% |
+| Lingkungan & beban | No 4, 5, dan 6 | 11 | 27,5% |
+| Tidak dikelompokkan | No 7 (Lain-lain) | 2 | 5,0% |
 
 **Uji hipotesis "perkiraan waktu terlalu optimis" dengan data kedua (11 tugas besar)**
 
@@ -190,7 +192,7 @@ Simpulan ini menjadi masukan tahap Decide di [C-P01](../04-case-studies/06-04-01
 - [ ] Problem statement lolos lima kriteria K-P01.
 - [ ] Setiap tingkat 5 Whys punya bukti atau label "belum ada bukti".
 - [ ] Setiap kategori Ishikawa punya minimal dua penyebab, dan usulan AI yang belum diuji diberi tanda.
-- [ ] Jumlah catatan di tabel Pareto sama dengan jumlah catatan mentah. Pada contoh: 40 = 13 + 15 + 12.
+- [ ] Jumlah catatan di tabel Pareto sama dengan jumlah catatan mentah. Pada contoh: 40 = 14 + 13 + 13.
 - [ ] Minimal satu hipotesis diuji dengan data kedua.
 - [ ] Tidak ada akar penyebab yang berada di luar kendali pengguna.
 
@@ -231,19 +233,28 @@ Simpulan ini menjadi masukan tahap Decide di [C-P01](../04-case-studies/06-04-01
 4. Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366 — dasar hipotesis perkiraan waktu yang optimis (langkah 6).
 5. Kasneci, E., et al. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. *Learning and Individual Differences, 103*, 102274. https://doi.org/10.1016/j.lindif.2023.102274 — peluang dan risiko model bahasa besar dalam pendidikan, termasuk keluaran yang meyakinkan tetapi keliru.
 
-**Izin:** tabel dan diagram dibuat Tim 11 dari data ilustratif kasus C-P01, tanpa materi berhak cipta pihak lain. Metadata DOI dicek lewat Crossref. Edisi dan ISBN buku Ishikawa dicek di katalog CiNii, dan buku Ohno di Open Library, pada 4 Desember 2026.
+**Izin:** tabel dan diagram dibuat Tim 11 dari data R01–R03 di kasus C-P01, tanpa materi berhak cipta pihak lain. Metadata DOI dicek lewat Crossref. Edisi dan ISBN buku Ishikawa dicek di katalog CiNii, dan buku Ohno di Open Library, pada 4 Desember 2026.
 
 ## Catatan penggunaan AI dan etika
 
 - **Peran AI:** membantu menyusun draf prosedur, mencari literatur, menyusun tabel perhitungan Pareto dan rasio, serta tabel troubleshooting.
 - **Pengecekan manusia:** setiap angka di tabel Pareto dan tabel rasio dihitung ulang (jumlah, persen, kumulatif, rasio); jumlah catatan (40) dicocokkan dengan C-P01; referensi dibuka dan dicocokkan; usulan penyebab yang tidak didukung data diberi tanda "?" oleh tim.
-- **Data yang tidak dibagikan:** contoh memakai data ilustratif dengan kode R01–R03 (bukan narasumber wawancara); tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
+- **Data yang tidak dibagikan:** contoh memakai data wawancara dengan kode R01–R03; tidak ada nama, data pribadi, atau NIM yang dipublikasikan.
 - **Batasan:** pengodean catatan kendala ke penyebab dilakukan satu kali tanpa pembanding; pada data lapangan sebaiknya dua orang mengodekan secara terpisah lalu membandingkan hasilnya.
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** **[TODO – reviewer tim lain]** diisi setelah review di Pull Request artefak ini.
-- **Bukti uji:** **[TODO – Tim 11]** uji pengguna dari luar tim.
-- **Temuan dan revisi:** **[TODO – reviewer tim lain]** diisi dari komentar review di Pull Request artefak ini.
+- **Reviewer dari tim lain:** Owen (Tim 12), review di [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31) pada 6 Desember 2026.
+- **Bukti uji:** **[TODO – Tim 11]** uji pengguna dari luar tim: minimal satu mahasiswa di luar tim menjalankan langkah 1, 2, dan 5 dengan data kecil, lalu bagian yang membingungkan dicatat di sini. Diisi hanya setelah uji benar-benar dilakukan.
+- **Temuan dan revisi:**
+
+| Temuan | Tanggapan | Revisi |
+|---|---|---|
+| Alasan tanda "?" pada "Pembagian kerja tidak tertulis" belum jelas | Diperbaiki | Penjelasan ditambahkan di bawah diagram Ishikawa |
+| Usulan label "kasus ilustrasi" pada data R01–R03 | Perlu penjelasan | Label tidak ditambahkan karena R01–R03 adalah data wawancara 3 Desember 2026 lewat chat; label ilustratif yang lama dihapus dari berkas ini |
+| Sisa kode U01–U02 di catatan etika | Diperbaiki | Kode dihapus; yang tersisa hanya R01–R03 |
+| "Keempat tugas" tidak sesuai data (rata-rata 3,7 tugas) | Diperbaiki | Diubah menjadi "3–4 tugas besar"; kalimat yang terpotong dilengkapi |
+| Belum ada uji pengguna dari luar tim | Belum bisa | Uji belum dijalankan; baris bukti uji di atas tetap TODO |
+
 - **Refleksi:** diisi setelah review lintas tim.
 - **Tautan PR/Issue:** [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31).
