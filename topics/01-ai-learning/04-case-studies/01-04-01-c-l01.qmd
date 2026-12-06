@@ -18,12 +18,12 @@ Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) 
 
 | Nama | Tim | Peran | Tugas di C-L01 | Status |
 | --- | --- | --- | --- | --- |
-| Rosianna Maria Aviv Silalahi | 01 | L/C | Menyusun rancangan kasus, instrumen pre/post-test, dan rubrik; membuka PR; merapikan revisi dari review | Selesai (draf rancangan) |
-| Tirta Wening Putri Harsono | 01 | C | **Pilot instrumen:** mencobakan Form A ke 1 orang, mencatat revisi soal/durasi; merekrut min. 2 penguji luar tim | TODO |
-| Athaillah Akmalu Ramadhan | 01 | C | **Data dan dokumentasi:** lembar data, pencatatan sesi uji (`templates/user-test.md`), pengisian tabel hasil | TODO |
-| Winda Naila Nur Aisyah | 02 | L/C | [TODO – disepakati bersama Tim 02] | TODO |
-| Virdhi Yastana Buma | 02 | C | [TODO – disepakati bersama Tim 02] | TODO |
-| Seluruh anggota C dan L/C | 01+02 | C, L/C | **Refleksi tim** setelah uji dan review selesai | TODO |
+| Rosianna Maria Aviv Silalahi | 01 | L/C | Menyesuaikan Form A/B (dari Bab 19 buku PUDAL) ke bahasa awam dan memeriksa kunci; mengisi "Masalah nyata dan siapa pengguna", "Target dan ukuran keberhasilan", "Tim penyusun", dan "Artefak yang digunakan"; membuka PR; menilai jawaban peserta | Selesai (draf rancangan) |
+| Winda Naila Nur Aisyah | 02 | L/C | Memfinalkan "Alternatif dan keputusan" dan "Catatan penggunaan AI dan etika"; memegang PR (meminta review, membalas komentar, merapikan revisi); mengisi "Peer review, uji pengguna, dan refleksi"; penilai kedua | TODO |
+| Tirta Wening Putri Harsono | 01 | C | Mencari 3–5 peserta uji di luar tim yang belum belajar probstat dan meminta persetujuan; pilot Form A; fasilitator sesi uji | TODO |
+| Virdhi Yastana Buma | 02 | C | Menjalankan sesi uji bersama Tirta (P-L01 saat belajar, P-L02 untuk cek miskonsepsi); mengisi "TAIDA, nilai, dan dampak" | TODO |
+| Athaillah Akmalu Ramadhan | 01 | C | Lembar data dan pencatatan sesi; mengolah hasil pre vs post (tabel per peserta + rata-rata, tanpa nama); mengisi "Proses pengujian dan data" dan "Evaluasi dan tindak lanjut" | TODO |
+| Seluruh anggota C dan L/C | 01+02 | C, L/C | **Refleksi** setelah review dari tim lain | TODO |
 
 Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
 
@@ -38,12 +38,12 @@ Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
 
 ## Masalah nyata dan siapa pengguna
 
-**Pengguna:** mahasiswa tahun pertama/kedua yang sudah mengenal peluang dasar, tetapi belum lancar menalar probabilitas bersyarat. *[ISI: sesuaikan dengan profil dari wawancara R01–R0n]*
+**Pengguna:** mahasiswa tahun pertama/kedua yang **belum pernah mempelajari probabilitas dan statistik** di perkuliahan, tetapi sering menjumpai klaim berbasis peluang (hasil tes kesehatan, deteksi spam, sistem penanda otomatis). Soal disajikan sebagai soal penerapan, bukan hafalan rumus. *[ISI: sesuaikan dengan profil dari wawancara R01–R0n]*
 
 **Konsep yang diukur:** probabilitas bersyarat dan Teorema Bayes. Konsep ini dipilih karena:
 
 1. kesalahannya mudah diamati, yaitu tertukarnya P(D|+) dengan P(+|D) serta pengabaian *base rate*;
-2. pemahamannya dapat diuji dengan soal yang jawabannya pasti;
+2. pemahamannya dapat diuji dengan soal penerapan yang jawabannya pasti, tanpa harus hafal rumus;
 3. jawaban chatbot sering langsung memberikan angka tanpa membangun pemahaman, sehingga relevan dengan tema AI for Learning.
 
 **Masalah dari wawancara:** *[ISI: ringkasan anonim. Pisahkan fakta yang diamati, pendapat responden, dan dugaan tim]*
@@ -107,14 +107,16 @@ Visual, notebook, dan forum: *[ISI bila digunakan]*
 | **A**ct | Sesi belajar: tabel 2×2 tanpa AI (S-L01), lalu Socratic AI Tutor (P-L01) bila macet, latihan formatif (S-L02) | [ISI setelah uji] |
 | **L**earn | Post-test, P-L02 untuk miskonsepsi tersisa, perbandingan dengan target, revisi artefak, uji ulang | [ISI setelah uji] |
 
-**Protokol per penguji (±75 menit):**
+**Peserta:** 3–5 orang di luar tim pembuat yang belum pernah belajar probabilitas dan statistik.
+
+**Protokol per peserta (±75 menit):**
 
 1. Pre-test 15 menit, tanpa AI dan catatan.
-2. Sesi belajar ±40 menit memakai rute R3.
+2. Sesi belajar ±40 menit memakai **versi ringkas Learning Path**: S-L01 (tabel 2×2) → P-L01 saat macet → satu latihan; setelahnya P-L02 untuk memeriksa miskonsepsi.
 3. Post-test 15 menit, tanpa AI.
 4. Pengamat mencatat bantuan yang diberikan, bagian membingungkan, durasi, dan kesalahan AI. Pengamat **tidak mengajar**.
 
-**Form paralel:** Form A dan Form B memiliki struktur sama dengan angka berbeda. Urutan form ditukar antarpenguji (U01: A→B, U02: B→A) untuk mengontrol perbedaan kesulitan.
+**Form paralel:** Form A dan Form B memiliki struktur sama dengan angka berbeda. Urutan form ditukar antarpeserta (U01, U03, U05: A→B; U02, U04: B→A) untuk mengontrol perbedaan kesulitan.
 
 **Pilot instrumen:** *[ISI: tanggal, penguji pilot, revisi kalimat soal/durasi]*
 
@@ -124,6 +126,10 @@ Visual, notebook, dan forum: *[ISI bila digunakan]*
 |---|---|---|---|---|---|---|---|---|---|
 | U01 | | | | | | | | | |
 | U02 | | | | | | | | | |
+| U03 | | | | | | | | | |
+| U04 | | | | | | | | | |
+| U05 | | | | | | | | | |
+| **Rata-rata** | – | – | – | | – | | | – | |
 
 **Keterbatasan:** jumlah penguji kecil; hasil tidak digeneralisasi. Form paralel dapat memiliki kesulitan yang tidak identik. Perilaku chatbot dapat berubah antarwaktu, sehingga model dan tanggal uji dicatat.
 
@@ -133,7 +139,7 @@ Rubrik: setiap soal bernilai 0–2, total 10.
 
 | Soal | Aspek | 2 | 1 | 0 |
 |---|---|---|---|---|
-| S1 | Pemahaman | Membedakan P(+\|D) dan P(D\|+) serta menyebut informasi yang kurang | Tidak setuju tanpa alasan tepat | Setuju |
+| S1 | Pemahaman | Membedakan "peluang positif jika sakit" dan "peluang sakit jika positif" serta menyebut informasi yang kurang | Tidak setuju tanpa alasan tepat | Setuju |
 | S2 | Akurasi | Tabel dan jawaban benar | Salah satu benar | Penyebut salah |
 | S3 | Penalaran | Arah, angka, dan alasan peran prior benar | Arah benar tanpa alasan | Arah salah |
 | S4 | Kemandirian | Menyebut kondisi tertukar dan positif palsu diabaikan | Hanya menyatakan "salah" | Menerima jawaban chatbot |
@@ -144,27 +150,27 @@ Setiap soal juga disertai skala keyakinan 1–5. Penguji yang yakin tetapi salah
 ::: {.callout-note collapse="true"}
 ## Form A (pre-test) dan kunci
 
-1. Sebuah tes memiliki sensitivitas 90%. Andi dites positif. Temanmu berkata, "Peluang Andi sakit 90%." Setuju? Jelaskan dan sebutkan informasi tambahan yang dibutuhkan.
-2. Dari 1.000 orang, 2% mengidap X. Sensitivitas 80%, spesifisitas 90%. Buat tabel 2×2 dan hitung P(sakit | positif).
-3. Jika prevalensi naik menjadi 20% (tes sama), apakah jawaban soal 2 naik, turun, atau tetap? Hitung dan jelaskan.
+1. Sebuah tes penyakit dapat mendeteksi 90% orang yang benar-benar sakit. Andi dites dan hasilnya positif. Temanmu berkata, "Berarti peluang Andi benar-benar sakit 90%." Setuju? Jelaskan, dan sebutkan informasi apa lagi yang dibutuhkan.
+2. Di sebuah kota ada 1.000 orang; 2% di antaranya mengidap penyakit X. Tes untuk X mendeteksi 80% orang yang sakit, tetapi juga keliru menyatakan positif pada 10% orang yang sehat. Buat tabel (sakit/sehat × positif/negatif), lalu hitung: jika hasil tes seseorang positif, berapa peluang ia benar-benar sakit?
+3. Dengan tes yang sama, jika 20% penduduk mengidap X, apakah jawaban soal 2 naik, turun, atau tetap? Hitung dan jelaskan.
 4. Chatbot menjawab soal 2: "Peluangnya 80%, karena tes mendeteksi 80% orang sakit." Di mana kesalahannya?
 5. (Transfer) 1% transaksi curang. Sistem menandai 95% transaksi curang dan keliru menandai 3% transaksi normal. Dari 10.000 transaksi, berapa peluang transaksi yang ditandai benar-benar curang?
 
 **Kunci:**
 
-1. Tidak setuju. 90% adalah P(+|sakit). Diperlukan prevalensi dan spesifisitas.
+1. Tidak setuju. 90% adalah peluang tes positif **jika** orang itu sakit, bukan peluang sakit **jika** tesnya positif. Dibutuhkan: berapa banyak orang yang sakit di populasi, dan seberapa sering tes keliru positif pada orang sehat.
 2. Sakit 20 → positif 16; sehat 980 → positif palsu 98; total positif 114; 16/114 ≈ 14,0%.
 3. Naik. Sakit 200 → 160; sehat 800 → 80; 160/240 ≈ 66,7%.
-4. Chatbot memberi P(+|D), bukan P(D|+), dan mengabaikan positif palsu.
+4. Chatbot menjawab "peluang positif jika sakit", bukan "peluang sakit jika positif", dan mengabaikan orang sehat yang keliru dinyatakan positif.
 5. Curang 100 → 95; normal 9.900 → 297; 95/392 ≈ 24,2%.
 :::
 
 ::: {.callout-note collapse="true"}
 ## Form B (post-test) dan kunci
 
-1. Tes bersensitivitas 85%. Budi dites positif. "Peluang Budi sakit pasti 85%." Setuju? Jelaskan dan sebutkan informasi tambahan yang dibutuhkan.
-2. Dari 1.000 orang, 4% mengidap Y. Sensitivitas 75%, spesifisitas 90%. Buat tabel 2×2 dan hitung P(sakit | positif).
-3. Jika prevalensi naik menjadi 20% (tes sama), apakah jawaban soal 2 naik, turun, atau tetap? Hitung dan jelaskan.
+1. Sebuah tes dapat mendeteksi 85% orang yang benar-benar sakit. Budi dites dan hasilnya positif. Seseorang berkata, "Peluang Budi sakit pasti 85%." Setuju? Jelaskan, dan sebutkan informasi apa lagi yang dibutuhkan.
+2. Di sebuah kota ada 1.000 orang; 4% di antaranya mengidap penyakit Y. Tes untuk Y mendeteksi 75% orang yang sakit, tetapi juga keliru menyatakan positif pada 10% orang yang sehat. Buat tabel (sakit/sehat × positif/negatif), lalu hitung: jika hasil tes seseorang positif, berapa peluang ia benar-benar sakit?
+3. Dengan tes yang sama, jika 20% penduduk mengidap Y, apakah jawaban soal 2 naik, turun, atau tetap? Hitung dan jelaskan.
 4. Chatbot menjawab soal 2: "Peluangnya 75%, karena tes mendeteksi 75% orang sakit." Di mana kesalahannya?
 5. (Transfer) Dari 2.000 tugas, 5% plagiat. Aplikasi menandai 90% tugas plagiat dan keliru menandai 6% tugas asli. Berapa peluang tugas yang ditandai benar-benar plagiat? Tanggapi pernyataan "akurasinya 90%, jadi tugas yang ditandai 90% pasti plagiat."
 
