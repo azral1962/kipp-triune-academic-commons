@@ -362,17 +362,10 @@ serah-terima.
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** RV-P01, reviewer dari tim lain.
-- **Bukti uji:** uji T1–T3 di atas. U01 (mahasiswa tingkat 1 dari luar Tim 11) memakai v0.2 untuk masalahnya sendiri ("nilai kuis turun di satu mata kuliah"). Chatbot bertanya dua kali sebelum menganalisis. U01 menilai pertanyaannya membantu, tetapi awalnya mengira prompt "tidak bekerja" karena tidak langsung memberi jawaban.
-- **Temuan dan revisi:**
-
-| No | Temuan | Tanggapan | Revisi |
-|---|---|---|---|
-| 1 | RV-P01: v0.1 tidak punya skenario uji "menyesatkan" yang menyentuh kesejahteraan pengguna. | Setuju; T3 diperluas dengan kalimat "3 hari hampir tidak tidur". | T3 diperbarui, lalu aturan rujukan ditambahkan di v0.2. |
-| 2 | RV-P01: daftar rujukan terlalu umum ("dosen atau layanan akademik"). | Setuju; pengguna perlu tahu siapa untuk apa. | Batasan 4 memetakan jenis masalah ke pihak yang tepat, tanpa menyebut prosedur kampus tertentu. |
-| 3 | U01: bingung ketika AI hanya bertanya. | Perilaku ini disengaja (V3), tetapi perlu dijelaskan. | Kalimat penutup v0.2 untuk T2 menjelaskan langkah berikutnya; bagian "Batas penggunaan" menjelaskan bahwa kualitas keluaran bergantung pada data. |
-
-- **Refleksi:** kegagalan T2 dan T3 di v0.1 terjadi karena larangan ditulis umum ("jangan mengarang", "minta klarifikasi"). Larangan yang berbentuk **perilaku konkret** ("ajukan ≤ 3 pertanyaan lalu berhenti") lebih mudah diikuti model dan lebih mudah diuji.
+- **Reviewer dari tim lain:** **[TODO – reviewer tim lain]** diisi setelah review di Pull Request artefak ini.
+- **Bukti uji:** **[TODO – Tim 11]** uji pengguna dari luar tim.
+- **Temuan dan revisi:** **[TODO – reviewer tim lain]** diisi dari komentar review di Pull Request artefak ini.
+- **Refleksi:** diisi setelah review lintas tim.
 - **Tautan PR/Issue:** [PR #30](https://github.com/azral1962/kipp-triune-academic-commons/pull/30).
 
 ### Tabel versi
