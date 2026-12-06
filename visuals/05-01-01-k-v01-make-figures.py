@@ -33,7 +33,7 @@ a1.set_ylabel("Rata-rata nilai kuis")
 a2.bar(kelas, nilai, color=GREY, width=0.6)
 a2.set_ylim(0, 100)
 for x, v in enumerate(nilai):
-    a2.text(x, v + 1.5, f"{v:.1f}", ha="center")
+    a2.text(x, v + 1.5, f"{v:.1f}".replace(".", ","), ha="center")  # koma desimal, sama dengan teks
 a2.set_title("Sesudah: sumbu y mulai dari 0, angka ditulis", fontsize=11)
 a2.set_ylabel("Rata-rata nilai kuis (0-100)")
 fig.tight_layout()
