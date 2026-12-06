@@ -13,10 +13,12 @@ ai_usage: "AI digunakan dalam simulasi Putaran 1 untuk menguji risiko kode pembe
 ---
 
 > **Kontributor Bagian Tim 07 (Fondasi Data, Cleaning, Validasi, & Kasus Putaran 1–2):**
+>
 > - **Fakhri Athallah Dwi Andeo (`18225029`)** — *Team Leader / Coordinator (`L/C`)* Tim 07
 > - **Azka Fathiyya Haryadi (`18225041`)** — *Contributor (`C`)* Tim 07
 >
 > **Kontributor Integrasi Tim 08 (Bagian Khusus Terpisah di Bawah agar Bebas Konflik):**
+>
 > - **Eka Suci Ramadhani (`18225063`)** — *Team Leader / Coordinator (`L/C`)* Tim 08
 > - **Muhammad Faisal Ramadhan (`18225085`)** — *Contributor (`C`)* Tim 08
 
