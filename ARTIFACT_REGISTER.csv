@@ -21,7 +21,7 @@ P-W01,writing,AI for Academic Writing,prompts,Academic Outline Coach,Tim 05,P1,d
 P-W02,writing,AI for Academic Writing,prompts,Critical Writing Reviewer,Tim 06,P1,draft,topics/03-academic-writing/03-ai-prompts/03-03-02-p-w02.qmd,03.03.02,T03,A03
 C-W01,writing,AI for Academic Writing,cases,Revisi draf dengan jejak perbaikan,Tim 05+06,P2,draft,topics/03-academic-writing/04-case-studies/03-04-01-c-w01.qmd,03.04.01,T03,A04
 K-C01,coding-data,AI for Coding & Data Analysis,knowledge,Pemrograman berbantuan AI dan debugging,Tim 07,P0,draft,topics/04-coding-data/01-knowledge/04-01-01-k-c01.qmd,04.01.01,T04,A01
-K-C02,coding-data,AI for Coding & Data Analysis,knowledge,"Analisis data, validasi, dan reproduksibilitas",Tim 08,P0,reviewed,topics/04-coding-data/01-knowledge/04-01-02-k-c02.qmd,04.01.02,T04,A01
+K-C02,coding-data,AI for Coding & Data Analysis,knowledge,"Analisis data, validasi, dan reproduksibilitas",Tim 08,P0,draft,topics/04-coding-data/01-knowledge/04-01-02-k-c02.qmd,04.01.02,T04,A01
 S-C01,coding-data,AI for Coding & Data Analysis,skills,Notebook Python dari masalah ke pengujian,Tim 07,P1,draft,topics/04-coding-data/02-skills/04-02-01-s-c01.qmd,04.02.01,T04,A02
 S-C02,coding-data,AI for Coding & Data Analysis,skills,Notebook Pandas dan Matplotlib,Tim 08,P1,draft,topics/04-coding-data/02-skills/04-02-02-s-c02.qmd,04.02.02,T04,A02
 P-C01,coding-data,AI for Coding & Data Analysis,prompts,Coding Tutor and Debugging Assistant,Tim 07,P1,draft,topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd,04.03.01,T04,A03

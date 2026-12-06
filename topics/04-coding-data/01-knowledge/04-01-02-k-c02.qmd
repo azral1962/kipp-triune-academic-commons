@@ -7,7 +7,7 @@ theme: "coding-data"
 owner: "Tim 08"
 author: "Ariya Nanda Harimawan (18225089) - Knowledge (K), Tim 08; koordinasi: Eka Suci Ramadhani (18225063)"
 priority: P0
-status: reviewed
+status: draft
 ai_usage: "AI (asisten Antigravity) membantu menyusun kerangka, merapikan bahasa, dan membangun notebook pendukung. Seluruh angka pada tabel dihitung dari dataset sintetis bersama dan dicocokkan lewat implementasi ulang independen, lalu harus dijalankan ulang oleh manusia lewat notebook S-C02. Referensi dipilih dan dicek manusia; pembaca wajib membuka DOI sebelum mengutip."
 ---
 
@@ -143,4 +143,4 @@ Semua sumber di bawah adalah publikasi nyata; buka tautan DOI untuk memeriksa ba
 - **Uji pengguna (rencana dan status):** peserta yang diminta adalah satu mahasiswa di luar Tim 07–08. Minta peserta menemukan perubahan nilai `r` antara skenario A dan B, menilai apakah contoh laporan menyatakan kausalitas, lalu menjelaskan langkah untuk menjalankan ulang analisis. Catat tanggal, peran peserta tanpa data pribadi, tugas yang selesai/tidak selesai, bagian yang membingungkan, dan saran peserta. **Status: menunggu pelaksanaan; hasil belum tersedia.**
 - **Tautan PR/Issue:** PR artefak ini: [#32](https://github.com/azral1962/kipp-triune-academic-commons/pull/32). PR integrasi studi kasus terkait: [#16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16). Notebook praktik S-C02 diajukan terpisah pada [PR #29](https://github.com/azral1962/kipp-triune-academic-commons/pull/29).
 
-> **Status REVIEWED:** peer review Tim 09 telah diterima dan tindak lanjut tekstualnya dicatat. Eksekusi ulang notebook oleh anggota lain serta uji pengguna eksternal masih tertunda; bagian tersebut akan diperbarui setelah bukti tersedia.
+> **Status DRAFT:** tindak lanjut tekstual atas review Tim 09 sudah dicatat. Status artefak tetap draft sampai notebook S-C02 berhasil dijalankan ulang dan uji pengguna di luar Tim 07–08 benar-benar dilakukan serta hasilnya dicatat.
