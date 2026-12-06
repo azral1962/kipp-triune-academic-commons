@@ -190,7 +190,7 @@ Pengujian memakai dua paper akses terbuka. Paper pertama adalah Yan dkk. (2024),
 | Cara memberi paper | Uji 1 dan Uji 2 dengan PDF lengkap terlampir. Uji 3 hanya abstrak yang ditempel. Setiap uji memakai chat baru |
 | Skenario yang dijalankan | Uji 1, Uji 2, Uji 3, baseline B1, dan baseline B2 |
 | Pelaksana | Kezia Josephine Manik |
-| Status validasi | Angka dan klaim dicocokkan ke teks paper pada 5 Desember 2026 dengan bantuan Claude. Belum dinilai ulang oleh anggota tim lain atau pengguna di luar penyusun |
+| Status validasi | Angka dan klaim dicocokkan ke teks paper pada 5 Desember 2026 dengan bantuan Claude. Prompt v0.2 telah diuji pada tiga skenario dan dua baseline, diperiksa secara independen oleh Erin, memperoleh peer review eksternal dengan hasil Baik, serta menjalani uji pengguna eksternal. |
 
 Catatan tentang versi sebelumnya. Uji awal pada prompt v0.1 (tujuh aturan) dijalankan oleh Claude dalam sesi yang sama dengan penulisan prompt. Hasil itu tidak dipakai lagi karena tidak independen dan memakai teks prompt yang berbeda. Seluruh hasil di bawah berasal dari prompt v0.2.
 
