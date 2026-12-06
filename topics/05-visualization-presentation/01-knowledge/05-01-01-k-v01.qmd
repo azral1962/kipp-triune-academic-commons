@@ -288,7 +288,7 @@ Rumusan tujuh prinsip, daftar periksa, syarat keterlacakan angka (P7), dan conto
 ## Peer review, uji pengguna, dan refleksi
 
 - Reviewer: Fayza (Tim 10, reviewer Tim 09 sesuai `governance/team-roster.csv`). Review diterima 6 Desember 2026 dalam bentuk catatan tertulis.
-- Bukti uji (U01, 6 Desember 2026): satu mahasiswa di luar Tim 09 dan 10 membaca versi K-V01 tanpa kunci jawaban (PDF), lalu mengerjakan Soal 1 dan 2 dan mengirim jawaban tertulis. U01 mengonfirmasi jawabannya ditulis sendiri tanpa bantuan AI. U01 adalah mahasiswa Sistem dan Teknologi Informasi dan membaca materi selama 30 menit, sesuai perkiraan waktu baca di bagian Sasaran pembelajaran. Soal 2 (lanjutan) dan Soal 3 ditambahkan setelah uji ini, jadi belum diuji pengguna.
+- Bukti uji (U01, 6 Desember 2026): satu mahasiswa di luar Tim 09 dan 10 membaca versi K-V01 tanpa kunci jawaban (PDF), lalu mengerjakan Soal 1 dan 2 dan mengirim jawaban tertulis. U01 mengonfirmasi jawabannya ditulis sendiri tanpa bantuan AI. U01 adalah mahasiswa Sistem dan Teknologi Informasi dan membaca materi selama 30 menit, sesuai perkiraan waktu baca di bagian Sasaran pembelajaran. Soal 2 (lanjutan) dan Soal 3 ditambahkan setelah uji ini dan diuji pada U02.
   - Soal 1: menyebut lima masalah (P1, P2, P3/P6, P5, P7) dan mengganti pie dengan grafik batang horizontal yang diurutkan. Memenuhi indikator nilai penuh. U01 juga mengusulkan judul pesan "tidak ada platform yang dominan", yang lebih tajam daripada kunci awal.
   - Soal 2: urutan benar (cari angka di seluruh paper, catat di tabel verifikasi, hapus kalau tidak ditemukan, baru perbaiki sumbu). U01 tidak mengandalkan AI untuk mengecek dirinya sendiri, dan menambah satu pemeriksaan yang belum ada di kunci: membedakan persen relatif dari poin persentase.
 - Temuan dan revisi dari uji U01:
@@ -297,8 +297,16 @@ Rumusan tujuh prinsip, daftar periksa, syarat keterlacakan angka (P7), dan conto
   - Rujukan ke file skrip terasa tidak berguna bagi pembaca. **Diperbaiki:** kalimatnya diubah menjadi keterangan bahwa skrip ada di repositori untuk membuat ulang figur dan tidak perlu dibuka.
   - Catatan "dibuat Tim 09" dan bagian wawancara R03 terasa seperti catatan internal. **Dijelaskan, tidak diubah:** keterangan sumber wajib ada di setiap visual (`visuals/README.md`), dan temuan R03 adalah bukti relevansi yang diminta bagian Masalah dan relevansi.
   - Dua jawaban U01 yang lebih tajam dari kunci (judul pesan di Soal 1, persen relatif vs poin persentase di Soal 2) **ditambahkan** ke kunci sebagai indikator nilai tambah.
-- Tautan PR: <https://github.com/azral1962/kipp-triune-academic-commons/pull/25> (branch `tim-09/05-01-01-prinsip-visual`). Issue 05.01.01: **[TODO]** belum dibuka.
+- Tautan PR: <https://github.com/azral1962/kipp-triune-academic-commons/pull/25> (branch `tim-09/05-01-01-prinsip-visual`). Issue 05.01.01: <https://github.com/azral1962/kipp-triune-academic-commons/issues/47>.
 
+- Bukti uji (U02, 6 Desember 2026): Suci (Tim 08, di luar Tim 09 dan 10) membaca versi terbaru K-V01 tanpa kunci jawaban (PDF), lalu mengerjakan keempat soal dan mengirim jawaban tertulis. Menurut U02, jawaban ditulis tanpa bantuan AI. Waktu menurut perkiraan U02: membaca sekitar 18 menit, mengerjakan soal sekitar 12 menit.
+  - Soal 1: menyebut empat masalah (P2, P3/P6, P5, P7) dan mengganti pie dengan grafik batang yang diurutkan, sumbu dari 0, dan label langsung. Memenuhi indikator nilai penuh.
+  - Soal 2: urutan benar, verifikasi angka sebelum perbaikan sumbu, dan sudah membedakan poin persentase dari kenaikan relatif.
+  - Soal 2 (lanjutan): benar, 12 poin persentase atau 20% relatif, dengan versi kalimat yang menyebut Tabel 2.
+  - Soal 3: benar, panah dan judul dibaca sebagai klaim sebab-akibat yang tidak didukung survei satu waktu; perbaikan dengan scatterplot, garis tanpa mata panah, dan caption berisi n dan desain survei.
+- Temuan dan revisi dari uji U02:
+  - U02 melaporkan baris "Encoding visual" di tabel Istilah bergeser kolom di PDF. **Dicek, tidak diubah:** tabel di halaman 3 PDF uji tampil rapi saat dirender ulang, dan di file `.qmd` tabelnya berformat standar.
+  - U02 menyebut tujuh prinsip, tabel miskonsepsi, dan Figur 1–2 membantu memahami alasan aturan tanpa perlu kemampuan coding. Tidak ada perubahan.
 - Temuan dan revisi dari review:
   - Contoh 2 menulis "separuh di bawah 60, separuh di atas 88", padahal datanya memuat 60 dan 88. **Diperbaiki:** "60 atau kurang" dan "88 atau lebih".
   - Bacaan awal Contoh 2 ("sedikit lebih bervariasi") meremehkan SD yang dua kali lipat. **Diperbaiki:** ditandai sebagai bacaan sekilas dan perbandingan SD ditulis.
@@ -313,4 +321,4 @@ Rumusan tujuh prinsip, daftar periksa, syarat keterlacakan angka (P7), dan conto
   - Referensi dan catatan AI terlalu rinci untuk mahasiswa. **Dijelaskan, tidak diubah:** kedua bagian itu wajib di setiap artefak dan menjadi bukti verifikasi.
   - Rujukan skrip figur. **Sudah ditangani** pada revisi setelah uji U01.
 
-> **Status DRAFT:** isi K-V01 sudah lengkap, sudah diuji satu pengguna di luar tim (U01), dan sudah direvisi berdasarkan satu review. Soal tambahan belum diuji.
+> **Status DRAFT:** isi K-V01 sudah lengkap, sudah diuji dua pengguna di luar Tim 09 dan 10 (U01 dan U02), dan sudah direvisi berdasarkan satu review lintas tim.
