@@ -188,11 +188,17 @@ Setiap soal juga disertai skala keyakinan 1–5. Penguji yang yakin tetapi salah
 
 ## TAIDA, nilai, dan dampak
 
-- **Target:** pengguna mampu menalar probabilitas bersyarat sendiri dan mengenali jawaban AI yang keliru.
-- **Attention:** tes yang "akurat 90%" ternyata hanya memberi peluang sakit sekitar 22% (Form A). Selisih yang mengejutkan ini dipakai tim sebagai pemantik perhatian karena menggambarkan miskonsepsi yang ingin diatasi; tidak ada kutipan langsung dari peserta yang terdokumentasi.
-- **Interest:** tabel 2×2 membuat penyebut yang benar terlihat. Tutor Socratic membantu tanpa memberi jawaban.
-- **Desire:** pengguna dapat mempertanggungjawabkan jawabannya dan tidak bergantung pada angka dari chatbot.
-- **Action:** kerjakan pre-test, ikuti Learning Path, lalu bandingkan skor sendiri.
+TAIDA dipakai untuk merancang cara Learning Path ini dikomunikasikan kepada pengguna: mahasiswa yang belajar mandiri dan ingin memastikan dirinya benar-benar paham, bukan sekadar hafal rumus.
+
+- **Target:** pengguna mampu menalar probabilitas bersyarat sendiri, membedakan P(+|D) dari P(D|+), dan mengenali jawaban AI yang keliru.
+- **Attention:** tes yang "akurat 90%" ternyata hanya memberi peluang sakit sekitar 22% (Form A). Selisih yang mengejutkan ini dipakai sebagai pemantik karena langsung memperlihatkan miskonsepsi yang ingin diatasi.
+- **Interest:** tabel 2×2 membuat penyebut yang benar terlihat, sedangkan Socratic AI Tutor (P-L01) menuntun dengan pertanyaan tanpa memberikan jawaban.
+- **Desire:** pengguna dapat mempertanggungjawabkan jawabannya sendiri dan tidak bergantung pada angka dari chatbot; P-L02 membantu menunjukkan letak salah pahamnya.
+- **Action:** kerjakan pre-test (Form A), ikuti Learning Path (Knowledge → Skills → Prompts), lalu kerjakan post-test (Form B) dan bandingkan skor sendiri.
+
+**Nilai.** Bagi pengguna, alur ini mengubah AI dari "pemberi jawaban" menjadi "teman berpikir" yang bisa diperiksa. Bagi komunitas, Form A/B, rubrik, dan prompt dapat dipakai ulang oleh mahasiswa atau asisten lain untuk konsep yang berbeda.
+
+**Dampak yang diharapkan dan cara mengukurnya.** Dampak dinilai dengan membandingkan Form A dan Form B memakai indikator pada bagian *Target dan ukuran keberhasilan*: skor rubrik ≥ 8, normalized gain ≥ 0,5, soal transfer S5 tanpa AI bernilai 2, kesalahan chatbot (S4) dikenali, dan jawaban "yakin tetapi salah" berkurang. Kesimpulan dampak hanya ditarik dari data yang benar-benar terkumpul pada bagian *Proses pengujian dan data*.
 
 Perubahan dari kesadaran hingga tindakan dan kualitas relasi tim–penguji: pada awalnya peserta kesulitan membedakan peluang tes positif ketika seseorang sakit dengan peluang seseorang benar-benar sakit ketika hasil tesnya positif. Setelah menggunakan tabel 2×2 dan Socratic AI Tutor, peserta mulai menyusun informasi berdasarkan jumlah populasi, membedakan positif benar dan positif palsu, serta menyelesaikan soal penerapan secara lebih mandiri. Rata-rata skor naik dari 3 menjadi 7,5 dan skor penjelasan mandiri (S5) dari 0,25 menjadi 1,5, tetapi pemahaman belum merata: S4 tetap rendah dan hanya 2 dari 4 peserta memenuhi seluruh kriteria. Suasana sesi kondusif dan tidak terlalu formal; tim berperan sebagai fasilitator dan pengamat sehingga peserta dapat mengerjakan soal secara mandiri tanpa tekanan.
 
@@ -228,4 +234,4 @@ Perubahan dari kesadaran hingga tindakan dan kualitas relasi tim–penguji: pada
 - **Rosianna (L/C, Tim 01):** saya menyusun instrumen Form A/B, mengoordinasikan Tim 01–02, menilai jawaban peserta bersama Winda, serta menyusun berkas kasus, Learning Path, dan Agent Package dari isian anggota. Pelajaran terbesar saya: temuan pilot tentang soal 4 seharusnya langsung ditindaklanjuti, karena masalah yang sama muncul lagi di sesi uji. Jika mengulang, saya akan menyepakati jadwal dan pembagian tugas lebih awal agar ada waktu untuk merevisi instrumen sebelum sesi uji.- **Winda (L/C, Tim 02):** [ISI – Winda]
 - **Tirta (C, Tim 01):** [ISI – Tirta]
 - **Athaillah (C, Tim 01):** [ISI – Athaillah]
-- **Virdhi (C, Tim 02):** [ISI – Virdhi]
+- **Virdhi (C, Tim 02):** saya bertugas menyusun bagian TAIDA, nilai, dan dampak, yaitu merumuskan bagaimana Learning Path ini menarik perhatian pengguna hingga mendorong mereka bertindak. Pelajaran terbesar saya: TAIDA tidak hanya berguna untuk presentasi, tetapi juga untuk merancang alur belajar. Yang akan saya perbaiki: berkoordinasi lintas kelompok lebih awal agar pembagian tugas jelas sejak minggu pertama.
