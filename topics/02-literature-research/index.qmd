@@ -8,7 +8,7 @@ title: "AI for Literature Research"
 **Status:** rancangan awal / draft.
 
 ## Target pengguna
-[ISI hasil wawancara tentang kebutuhan belajar pada tema ini.]
+Mahasiswa S1 yang mulai membaca paper untuk tugas, proposal, atau tinjauan pustaka dan sudah memakai AI untuk meringkasnya. Tiga profil skenario (U01 sampai U03, lihat [C-R01](04-case-studies/02-04-01-c-r01.qmd)) menunjukkan kebutuhan yang sama. Mereka perlu memahami perbedaan rancangan penelitian dan batas klaim sebab-akibatnya, membaca paper secara bertahap dengan lokasi bukti yang jelas, memeriksa keluaran AI terhadap paper asli, dan membandingkan beberapa paper tanpa menyamakan ukuran atau instrumennya. Profil tersebut disusun sebagai skenario atas persetujuan pengampu mata kuliah, bukan hasil wawancara lapangan.
 
 ## Daftar artefak berdasarkan prioritas
 
