@@ -240,15 +240,8 @@ Simpulan ini menjadi masukan tahap Decide di [C-P01](../04-case-studies/06-04-01
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** RV-S01, reviewer dari tim lain.
-- **Bukti uji:** U02 (mahasiswa tingkat 2 dari luar Tim 11) mengikuti langkah 1–7 dengan 22 catatan kendala miliknya. Langkah 1–4 selesai dalam 55 menit. Di langkah 5, U02 bingung karena satu catatan cocok untuk dua penyebab, sehingga totalnya menjadi 25. Setelah aturan "satu kode utama per catatan" ditambahkan, totalnya kembali 22.
-- **Temuan dan revisi:**
-
-| No | Temuan | Tanggapan | Revisi |
-|---|---|---|---|
-| 1 | RV-S01: Ishikawa versi awal memasukkan semua usulan AI tanpa tanda, sehingga terlihat seperti temuan. | Setuju; ini bertentangan dengan prinsip "AI mengusulkan, data memutuskan". | Menambah tanda ✔/? dan kalimat "hapus atau tandai" di langkah 4. |
-| 2 | RV-S01: 5 Whys tidak menyebut keterbatasannya. | Setuju. | Menambah paragraf "Batas 5 Whys" dan rujukan Card (2017). |
-| 3 | U02: total Pareto melebihi jumlah catatan. | Valid; aturan pengodean belum ditulis. | Menambah baris troubleshooting dan butir tanda berhasil "jumlah sama". |
-
-- **Refleksi:** bagian yang paling sulit bagi pengguna uji adalah pengodean (langkah 5), bukan memakai AI. Bagian manual ini perlu contoh paling jelas.
+- **Reviewer dari tim lain:** **[TODO – reviewer tim lain]** diisi setelah review di Pull Request artefak ini.
+- **Bukti uji:** **[TODO – Tim 11]** uji pengguna dari luar tim.
+- **Temuan dan revisi:** **[TODO – reviewer tim lain]** diisi dari komentar review di Pull Request artefak ini.
+- **Refleksi:** diisi setelah review lintas tim.
 - **Tautan PR/Issue:** [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31).
