@@ -112,8 +112,18 @@ Peserta mengumpulkan satu paket berisi:
 | Uji alur oleh pengguna dari tim lain (minimal 1 orang menjalankan Sesi 1–3 atau bagian Action) | **[TODO – Rijal + Dimas]** | – |
 | Hasil review rubrik terhadap paket tugas penguji | **[TODO – Rijal + Dimas]** | – |
 | Revisi alur berdasarkan masukan penguji | **[TODO – Grasella + Rijal]** | – |
+| Simulasi uji alur ringkas oleh pengguna luar (`U02`, Tim 04; Sesi 3 dengan `P-W02`) | Selesai (6 Desember 2026) | Catatan uji `U02` di bawah |
+| Skor rubrik `U02` | Menunggu penilaian Tim 06 | – |
 
 **Format catatan uji (diisi penguji):** nama/tim penguji · sesi yang dijalankan · berapa lama · bagian yang membingungkan · skor rubrik · saran perbaikan.
+
+**Catatan uji pengguna (`U02` — penguji di luar Tim 05 & 06, Tim 04):**
+
+- **Sesi & durasi:** Menjalankan Sesi 3 saja (merevisi 1 paragraf dengan `P-W02`, Critical Writing Reviewer) selama **±15 menit** pada topik dampak scrolling TikTok yang ditulis sendiri oleh penguji. Sesi 1, Sesi 2, dan pemeriksaan sitasi tidak dijalankan.
+- **Hasil praktik & uji pemahaman:** Setelah dievaluasi AI, penguji memperbaiki alur sebab-akibat, memperjelas contoh, dan membuat batasan argumen lebih spesifik (durasi, tujuan penggunaan, dan pengendalian diri). Penguji mampu menyebut argumen utama dan alasan revisinya.
+- **Skor rubrik:** menunggu penilaian Tim 06 dengan rubrik yang sama seperti penguji lain. Catatan untuk penilai: pemeriksaan sitasi belum dikerjakan dan paragraf tidak memakai sumber ilmiah.
+- **Bagian yang membingungkan:** pembedaan bukti dan penjelasan; penguji belum tahu kapan memakai pengalaman pribadi dan kapan memakai sumber penelitian.
+- **Saran perbaikan dari penguji (belum diterapkan):** contoh perbedaan klaim, bukti, penjelasan, dan batasan; contoh paragraf sebelum dan sesudah revisi; panduan singkat memeriksa sumber dan sitasi; penegasan bahwa hasil evaluasi AI tetap perlu diperiksa sendiri.
 
 ### Keterbatasan
 
@@ -121,6 +131,7 @@ Peserta mengumpulkan satu paket berisi:
 - Saat alur ini disusun, artefak K, S, dan P masih berstatus draf. Langkah di tabel PUDAL perlu disesuaikan lagi dengan isi final tiap artefak.
 - Rubrik belum diuji keandalannya (misalnya, apakah dua reviewer memberi skor yang sama untuk satu paket).
 - Alur ini dirancang untuk tulisan pendek. Untuk tugas akhir atau skripsi, langkah S-W01 dan S-W02 perlu diulang per bab.
+- Uji pengguna `U02` hanya mencakup Sesi 3 (±15 menit) dengan `P-W02`. Sesi 1–2 dan pemeriksaan sitasi belum dicoba oleh penguji ini.
 
 ## Tim penyusun
 
