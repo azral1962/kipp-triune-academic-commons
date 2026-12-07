@@ -305,4 +305,4 @@ Simpulan ini menjadi masukan tahap Decide di [C-P01](../04-case-studies/06-04-01
 | Uji pengguna dari luar tim | Selesai 2 dari 2 | Lihat Bukti uji; perbaikan dari uji B belum diuji ulang, dan P-P01 belum diuji oleh pengguna luar tim |
 
 - **Refleksi:** Review Owen mengingatkan bahwa data contoh harus konsisten di seluruh berkas. Uji pengguna menunjukkan tutorial terlalu bergantung pada catatan dua minggu yang belum dimiliki pengguna baru, sehingga ditambahkan jalur data kecil dan templat spreadsheet. Belum diuji: pengguna dengan catatan lengkap, dan P-P01 di langkah 3–4.
-- **Tautan PR/Issue:** [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31).
+- **Tautan PR/Issue:** [PR #75](https://github.com/azral1962/kipp-triune-academic-commons/pull/75).
