@@ -144,4 +144,4 @@ Identifikasi **tiga *red flags* pembacaan kritis** dalam pernyataan tersebut!
   - Issue: <https://github.com/azral1962/kipp-triune-academic-commons/issues/43>
   - Pull Request: <https://github.com/azral1962/kipp-triune-academic-commons/pull/40>
 
-> **Status DRAFT:** berkas telah melalui *peer review* lintas tim dan uji dua pengguna; menunggu pemeriksaan akhir koordinator untuk *merge*.
+> **Status DRAFT:** berkas telah melalui *peer review* lintas tim (Tim 05), uji dua pengguna eksternal, dan telah ter-merge ke `main` melalui PR #40; status tetap `draft` menunggu penetapan status `reviewed` oleh koordinator.

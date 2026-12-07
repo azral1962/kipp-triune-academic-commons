@@ -80,9 +80,9 @@ Studi kasus mengintegrasikan enam artefak Knowledge, Skill, dan Prompt yang dike
 
 | ID artefak | Artefak | Tim | Peran dalam studi kasus | PR atau status |
 |---|---|---|---|---|
-| K-R01 | Struktur paper dan pembacaan kritis | 03 | Memberikan dasar pemahaman struktur paper, evaluasi bukti, rancangan penelitian, korelasi, dan kausalitas. | #40 (menggantikan #10) |
-| S-R01 | Membaca dan meringkas paper berbantuan AI | 03 | Menyediakan prosedur pembacaan, verifikasi, dan penyusunan ringkasan paper. | #13 |
-| P-R01 | Critical Paper Reader | 03 | Membantu identifikasi rancangan penelitian, klaim, bukti, hasil, dan keterbatasan setiap paper. | #12 |
+| [K-R01](../01-knowledge/02-01-01-k-r01.qmd) | Struktur paper dan pembacaan kritis | 03 | Memberikan dasar pemahaman struktur paper, evaluasi bukti, rancangan penelitian, korelasi, dan kausalitas. | #40 (menggantikan #10, ter-merge) |
+| [S-R01](../02-skills/02-02-01-s-r01.qmd) | Membaca dan meringkas paper berbantuan AI | 03 | Menyediakan prosedur pembacaan, verifikasi, dan penyusunan ringkasan paper. | #13 (ter-merge) |
+| [P-R01](../03-ai-prompts/02-03-01-p-r01.qmd) | Critical Paper Reader | 03 | Membantu identifikasi rancangan penelitian, klaim, bukti, hasil, dan keterbatasan setiap paper. | #12 (ter-merge) |
 | K-R02 | Strategi penelusuran dan validasi sumber | 04 | Membantu pencarian paper, pemeriksaan identitas publikasi, DOI, akses teks penuh, dan kesesuaian informasi bibliografi. | Branch Tim 04 `tim-04/02-01-02-k-r02-penelusuran-sumber`; belum diajukan ke repositori pengampu. |
 | S-R02 | Matriks literatur dan identifikasi research gap | 04 | Menyediakan prosedur untuk mengorganisasikan tujuan, desain, sampel, instrumen, temuan, keterbatasan, dan celah penelitian. | PR #1 di fork Tim 04; belum diajukan ke repositori pengampu. |
 | P-R02 | Literature Comparison and Synthesis | 04 | Membantu membandingkan temuan lintas paper, menemukan pola dan perbedaan, serta menyusun sintesis dengan batasan bukti yang eksplisit. | Branch Tim 04 `tim-04/02-03-02-p-r02-sintesis`; belum diajukan ke repositori pengampu. |
@@ -481,7 +481,7 @@ Dokumen akhir menempatkan lima paper Tim 03 sebagai sumber bukti mengenai video 
 - **Bukti uji yang tersedia:** tiga wawancara kebutuhan Tim 04 (R1 sampai R3), dokumentasi Uji 1 sampai 3 dan dua baseline P-R01, matriks Kelompok A dengan lokasi bukti, serta uji berbasis skenario U01 sampai U03. Uji dengan mahasiswa di luar tim belum dilakukan.
 - **Hasil cek sumber:** Kelompok A diperiksa Kezia Josephine Manik pada 5 Desember 2026. Angka kunci Adel dan Alani serta Asai dkk. dicocokkan pada 7 Desember 2026. Pemeriksa kedua untuk kesepuluh paper belum ditetapkan.
 - **Temuan dan revisi:** versi integrasi mengganti wawancara simulasi dengan tiga wawancara Tim 04, memperluas korpus menjadi sepuluh paper dalam dua kelompok, menambahkan kolom lokasi bukti dan status PR, serta mengembalikan judul bagian wajib repositori. Masukan reviewer independen belum tersedia.
-- **Tautan PR/Issue:** K-R01 (#40, menggantikan #10), P-R01 (#12), S-R01 (#13), dan C-R01 (#14). Issue K-R01 yang terkait adalah #43. Artefak Tim 04 belum memiliki PR di repositori pengampu.
+- **Tautan PR/Issue:** K-R01 (#40 / Issue #43, menggantikan #10, ter-merge), P-R01 (#12, ter-merge), S-R01 (#13, ter-merge), C-R01 (#14, ter-merge), dan Learning Path 02 (#66 & #68, ter-merge). Dari sisi Tim 04, P-R02 (beserta draf K-R02) telah ter-merge melalui PR #67, sedangkan S-R02 masih menunggu pengajuan PR ke repositori pengampu.
 
 **Refleksi kolektif seluruh anggota Tim 03 dan Tim 04:** belum diisi karena perlu disusun bersama setelah peer review dan uji pengguna selesai.
 

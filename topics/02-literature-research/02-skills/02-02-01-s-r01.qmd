@@ -361,9 +361,9 @@ Tutorial ini merupakan bagian dari *Learning Path AI for Literature Research* ya
 
 | Artefak | Keterkaitan dengan modul Skill |
 |---|---|
-| 02.01.01 — Struktur paper dan pembacaan kritis | Menyediakan dasar konseptual mengenai struktur paper, pembacaan bertahap, evaluasi bukti, korelasi, dan kausalitas. |
-| 02.03.01 — Critical Paper Reader | Menyediakan instruksi AI yang digunakan dalam proses identifikasi klaim, bukti, hasil, dan keterbatasan penelitian. |
-| 02.04.01 — Sintesis lima paper yang terverifikasi | Menggunakan ringkasan dan tabel verifikasi sebagai masukan untuk membandingkan metode, hasil, serta keterbatasan antarpaper. |
+| [02.01.01 — Struktur paper dan pembacaan kritis](../01-knowledge/02-01-01-k-r01.qmd) | Menyediakan dasar konseptual mengenai struktur paper, pembacaan bertahap, evaluasi bukti, korelasi, dan kausalitas. |
+| [02.03.01 — Critical Paper Reader](../03-ai-prompts/02-03-01-p-r01.qmd) | Menyediakan instruksi AI yang digunakan dalam proses identifikasi klaim, bukti, hasil, dan keterbatasan penelitian. |
+| [02.04.01 — Sintesis sepuluh paper yang terverifikasi](../04-case-studies/02-04-01-c-r01.qmd) | Menggunakan ringkasan dan tabel verifikasi sebagai masukan untuk membandingkan metode, hasil, serta keterbatasan lintas paper dalam studi kasus gabungan Tim 03+04. |
 | Research Agent Package | Mengintegrasikan prosedur pembacaan, penggunaan AI, verifikasi, dan penyusunan ringkasan dalam satu alur penelitian literatur. |
 
 Penerapan tutorial dalam siklus PUDAL dapat dijelaskan sebagai berikut.
@@ -412,7 +412,7 @@ Tutorial ini hanya menggunakan sumber akses terbuka (arXiv) tanpa data pribadi m
   - *Data uji pengguna U01–U03 (masih berupa skenario dari draf awal Kezia):* Tiga profil skenario (estimasi 19–27 menit) mengidentifikasi kendala istilah statistik dan panjang keluaran AI. Pengujian lapangan nyata oleh pengguna eksternal (di luar penyusun) dan uji ulang pascarevisi **belum dilakukan**.
 - **Hasil cek sumber:** Verifikasi langsung oleh Ammar Zharif Fakhrudin (7 Desember 2026) terhadap file PDF `2608.11973v2.pdf` (Guo dkk., 2026) mencakup angka pertumbuhan publikasi CS (Hal. 1), volume 300–500 paper/hari dan $k = 5$ (Hal. 3), Tabel 1 LitSearch (Hal. 4), Tabel 2 15 pengguna (Hal. 4), deteksi halusinasi DeepSeek-Reasoner pada 1.000 pasangan paper–blog (Hal. 4), evaluasi 3 manusia / 90 digest (Hal. 4), serta pemeriksaan status preprint ACM (Hal. 1 & 5). Adapun paper lain yang sempat digunakan pada draf awal (Yan dkk., 2024; Xie dkk., 2023) tidak diklaim sebagai hasil verifikasi Ammar dan telah digantikan oleh paper yang dibaca langsung.
 - **Temuan dan revisi:** Revisi awal oleh Kezia menambahkan tabel istilah statistik dan urutan prioritas verifikasi pada langkah 5. Pembaruan oleh Ammar pada 7 Desember 2026 mengganti contoh penerapan dan latihan mandiri menjadi paper *Sci-Surf* (`arXiv:2608.11973v2`) yang diverifikasi langsung, menambahkan istilah statistik terkait evaluasi *retrieval*/kesepakatan penilai (Recall@k, Cohen's $\kappa$, poin persentase vs. perubahan relatif), serta menandai secara eksplisit bahwa data U01–U03 masih berupa skenario yang menunggu uji lapangan. **[TODO – Keisha]** Komentar dan rekomendasi hasil peer review dari tim lain.
-- **Tautan PR/Issue:** S-R01 (#13). Artefak terkait adalah K-R01 (#40), P-R01 (#12), dan C-R01 (#14).
+- **Tautan PR/Issue:** S-R01 (#13, ter-merge). Artefak terkait Tim 03 adalah K-R01 (#40 / Issue #43, ter-merge), P-R01 (#12, ter-merge), C-R01 (#14, ter-merge), dan Learning Path 02 (#66 & #68, ter-merge).
 
 **Refleksi (Kezia Josephine Manik — catatan draf awal 5–6 Desember 2026):** Menerapkan langkah 1–7 memperlihatkan bahwa kesulitan terbesar pemula bukan membaca paper, melainkan memutuskan bagian mana dari keluaran AI yang harus diperiksa lebih dulu. Dua kendala yang muncul, yaitu istilah statistik yang belum dijelaskan dan keluaran yang panjang, mendorong penambahan tabel istilah dan urutan prioritas verifikasi. Pada paper yang diuji juga ditemukan ketidakkonsistensi pelaporan, sehingga pengecekan ke sumber asli tidak bisa dilewati.
 
