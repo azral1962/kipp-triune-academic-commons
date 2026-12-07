@@ -1,5 +1,6 @@
 ---
 title: "Metakognisi, belajar aktif, dan uji pemahaman"
+author: "Muhammad Orkhan"
 id: "K-L02"
 index_code: "01.01.02"
 type: "knowledge"
@@ -7,37 +8,86 @@ theme: "learning"
 owner: "Tim 02"
 priority: P0
 status: draft
-ai_usage: "Belum diisi; wajib dijelaskan sebelum review"
+ai_usage: "Codex membantu menyusun draf, contoh sintetis, dan latihan. Draf menunggu peninjauan oleh penulis."
 ---
 
 ## Sasaran pembelajaran
-[ISI: peserta mampu menjelaskan **metakognisi, belajar aktif, dan uji pemahaman** dan memeriksa contoh.]
+
+Modul ini untuk mahasiswa yang belajar Teorema Bayes secara mandiri dan ingin memeriksa pemahamannya. Prasyaratnya adalah bisa membaca pecahan dan persentase serta mengenal notasi peluang bersyarat $P(A\mid B)$. Siapkan kertas untuk mencatat alasan dan kalkulator jika diperlukan.
+
+Setelah mencoba modul ini, mahasiswa dapat membedakan dua arah peluang bersyarat, menjelaskan kelompok yang menjadi penyebut, dan memilih bagian yang perlu dipelajari ulang berdasarkan jawaban dan tingkat keyakinannya.
 
 ## Masalah dan relevansi
-[ISI: kesulitan akademik nyata yang dialami pengguna.]
+
+Saat belajar sendiri, rumus Bayes bisa terasa familiar setelah dibaca berulang kali. Kalau kuis buatan sendiri atau dari AI hanya meminta rumus dan angka akhir, mahasiswa bisa melewatkan kesalahan yang sama: memakai kelompok yang keliru sebagai penyebut. Menuliskan alasan sebelum melihat kunci membantu menunjukkan di mana penalarannya meleset.
 
 ## Konsep inti
-[ISI: definisi, istilah, batasan, contoh, serta miskonsepsi.]
+
+- **Metakognisi** adalah menyadari dan memantau cara kita berpikir, lalu menggunakan hasilnya untuk mengatur belajar. Contohnya, catat seberapa yakin kamu pada jawabanmu dan pilih bagian yang akan kamu latih lagi setelah melihat kunci.
+- **Belajar aktif** dalam modul ini berarti mencoba mengingat konsep, menggambar tabel, dan menjelaskan alasan dengan kata-kata sendiri sebelum membuka pembahasan.
+- **Uji pemahaman** meminta kamu menggunakan konsep pada situasi yang berubah. Jawaban dan alasannya dinilai bersama. Skor menunjukkan kinerja pada soal yang diuji. Tingkat keyakinan membantu memilih bagian untuk ditinjau ulang.
+
+Pada $P(A\mid B)$, kejadian $B$ menentukan kelompok yang sedang diamati. Jika $P(A)$ dan $P(B)$ positif, Teorema Bayes menghubungkan dua arah peluang bersyarat melalui
+
+$$
+P(A\mid B)=\frac{P(B\mid A)P(A)}{P(B)}.
+$$
+
+Di sini, $P(A)$ adalah peluang awal, $P(B\mid A)$ adalah peluang melihat bukti $B$ jika $A$ terjadi, dan $P(A\mid B)$ adalah peluang $A$ setelah bukti $B$ diketahui. Menukar posisi $A$ dan $B$ mengubah kelompok pembanding.
 
 ## Peta konsep atau visual
-[ISI: diagram hasil karya dan caption, bila relevan.]
+
+**Tentukan sasaran → Jawab dan catat keyakinan → Periksa alasan → Perbaiki strategi → Coba soal baru**
+
+Ulangi siklus ini ketika alasanmu masih salah atau ketika jawabanmu benar tetapi kamu belum bisa menjelaskan penyebutnya.
 
 ## Contoh penerapan
-[ISI: contoh konkret, langkah demi langkah.]
+
+Anggap ada 100 komponen. Sebanyak 10 komponen cacat. Alat inspeksi menandai 80% komponen cacat dan 20% komponen baik. Jika satu komponen diambil acak dari kelompok yang ditandai, berapa peluang komponen itu cacat?
+
+1. **Tentukan arah peluang.** Misalkan $C$ berarti cacat dan $T$ berarti ditandai. Soal meminta $P(C\mid T)$. Tulis jawaban awal dan catat keyakinanmu sebagai rendah, sedang, atau tinggi sebelum melanjutkan.
+2. **Ubah persentase menjadi jumlah.** Delapan dari 10 komponen cacat ditandai, dan 18 dari 90 komponen baik juga ditandai.
+
+   | Kondisi komponen | Ditandai | Tidak ditandai | Total |
+   | --- | ---: | ---: | ---: |
+   | Cacat | 8 | 2 | 10 |
+   | Baik | 18 | 72 | 90 |
+   | Total | 26 | 74 | 100 |
+
+3. **Hitung dan jelaskan penyebutnya.** Dari 26 komponen yang ditandai, 8 cacat. Jadi $P(C\mid T)=8/26\approx30{,}77\%$. Dengan rumus Bayes, hasilnya sama karena $P(T)=8/100+18/100=26/100$ dan $P(T\mid C)P(C)=(8/10)(10/100)=8/100$.
+4. **Cari letak kesalahan.** Jika jawaban awalmu 80%, periksa kelompok pembandingnya. Angka 80% memakai 10 komponen cacat sebagai penyebut dan menjawab $P(T\mid C)$. Untuk pertanyaan awal, lingkari kolom *Ditandai* lalu hitung kembali bagian yang cacat.
 
 ## Latihan dan uji pemahaman
-[ISI: 2 pertanyaan dengan kunci/indikator benar.]
+
+Kerjakan tanpa melihat kunci. Untuk setiap soal, tulis jawaban, alasan, dan tingkat keyakinanmu.
+
+1. Pada tabel contoh, seorang teman menjawab $8/100$ untuk peluang komponen cacat **jika diketahui ditandai**. Peluang apa yang sebenarnya dihitung temanmu? Perbaiki jawabannya dan jelaskan penyebutnya.
+2. Pada kelompok baru, 20 dari 100 komponen cacat. Alat tetap menandai 80% komponen cacat dan 20% komponen baik. Hitung peluang komponen cacat jika diketahui ditandai. Jelaskan mengapa hasilnya berubah walaupun cara kerja alat tetap sama.
+
+<details>
+<summary>Kunci dan kriteria penilaian</summary>
+
+1. $8/100$ adalah peluang komponen **cacat sekaligus ditandai** saat dipilih dari seluruh kelompok. Karena komponen diketahui ditandai, penyebutnya 26. Maka peluang yang diminta adalah $8/26$.
+2. Alat menandai 16 dari 20 komponen cacat dan 16 dari 80 komponen baik. Peluangnya $16/(16+16)=50\%$. Proporsi awal komponen cacat naik dari 10% ke 20%, sehingga bagian komponen cacat di antara yang ditandai ikut naik.
+
+Beri 1 poin per jawaban hitungan yang benar dan 1 poin per alasan yang benar (maksimal 4 poin). Tandai kesalahan yang terlihat pada alasan, misalnya memakai seluruh populasi sebagai penyebut, membalik arah peluang, atau mengabaikan perubahan proporsi awal. Jika yakin tinggi tetapi alasan salah, jelaskan kembali kelompok pembanding dengan tabel sebelum mencoba soal baru.
+
+</details>
+
+Untuk [studi kasus C-L01](../04-case-studies/01-04-01-c-l01.qmd), pakai soal pre-test dan post-test yang setara tetapi berbeda angka atau konteks. Terapkan kriteria penilaian yang sama pada kedua tes. Bandingkan skor dan jumlah jawaban yang masih menunjukkan tiap miskonsepsi.
 
 ## Referensi terverifikasi
-[ISI: sumber asli dengan tautan/DOI dan bagian yang mendukung.]
+
+Topik Teorema Bayes mengikuti pilihan Tim 01 dan Tim 02 yang mengacu pada Bab 19 buku PUDAL dosen. Berikut sumber yang digunakan untuk memeriksa konsep pada draf ini.
+
+- Flavell, J. H. (1979). *Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry*. Model pemantauan kognitif menjadi dasar untuk mencatat keyakinan dan memilih strategi belajar. [Artikel dan DOI](https://doi.org/10.1037/0003-066X.34.10.906)
+- Roediger, H. L., III, dan Karpicke, J. D. (2006). *Test-enhanced learning: Taking memory tests improves long-term retention*. Eksperimennya mendukung penggunaan latihan mengingat tanpa membuka catatan untuk retensi materi bacaan. [Artikel penelitian](https://psychnet.wustl.edu/memory/wp-content/uploads/2018/04/Roediger-Karpicke-2006_PsychSci.pdf)
+- MIT OpenCourseWare, *Mathematics for Computer Science*, Lecture 19, bagian 4. Bagian ini menjelaskan arah peluang bersyarat, rumus Bayes, dan peran peluang awal. [Catatan kuliah](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/mit6_1200j_s24_lec19.pdf#page=5)
 
 ## Catatan penggunaan AI dan etika
-[ISI: peran AI, model/alur jika diketahui, pengecekan manusia, data yang tidak dibagikan.]
+
+Codex membantu menyusun draf, contoh, dan latihan. Semua angka inspeksi dibuat untuk latihan. Jika memakai AI saat belajar, tulis jawaban sendiri dulu lalu minta petunjuk pada langkah yang meragukan. Periksa petunjuk dengan tabel atau rumus. Gunakan soal sintetis atau jawaban yang sudah dianonimkan saat meminta bantuan AI.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+Peer review lintas tim dan uji pengguna masih menunggu pelaksanaan. Saat uji pengguna, amati bagaimana mahasiswa memilih penyebut, menjelaskan efek perubahan proporsi awal, dan menyesuaikan tingkat keyakinan setelah membaca kunci. Catat temuan, revisi, dan tautan review pada bagian ini setelah pengujian.
