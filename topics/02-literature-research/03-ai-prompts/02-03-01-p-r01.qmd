@@ -190,7 +190,7 @@ Pengujian memakai dua paper akses terbuka. Paper pertama adalah Yan dkk. (2024),
 | Cara memberi paper | Uji 1 dan Uji 2 dengan PDF lengkap terlampir. Uji 3 hanya abstrak yang ditempel. Setiap uji memakai chat baru |
 | Skenario yang dijalankan | Uji 1, Uji 2, Uji 3, baseline B1, dan baseline B2 |
 | Pelaksana | Kezia Josephine Manik |
-| Status validasi | Angka dan klaim dicocokkan ke teks paper pada 5 Desember 2026 dengan bantuan Claude. Prompt v0.2 telah diuji pada tiga skenario dan dua baseline, diperiksa secara independen oleh Erin, memperoleh peer review eksternal dengan hasil Baik, serta menjalani uji pengguna eksternal. |
+| Status validasi | Angka dan klaim dicocokkan ke teks paper pada 5 Desember 2026 dengan bantuan Claude. Prompt v0.2 telah diuji pada tiga skenario dan dua baseline, diperiksa secara independen oleh Erin, memperoleh peer review eksternal dengan hasil Baik, serta diuji pada tiga profil pengguna berbasis skenario (U01 sampai U03), bukan uji pengguna lapangan. |
 
 Catatan tentang versi sebelumnya. Uji awal pada prompt v0.1 (tujuh aturan) dijalankan oleh Claude dalam sesi yang sama dengan penulisan prompt. Hasil itu tidak dipakai lagi karena tidak independen dan memakai teks prompt yang berbeda. Seluruh hasil di bawah berasal dari prompt v0.2.
 
@@ -448,7 +448,7 @@ AI tidak digunakan sebagai sumber akademik utama. Seluruh informasi penelitian, 
 2. Hasil tidak membuktikan bahwa prompt selalu lebih akurat daripada baseline. Pada beberapa aspek, baseline juga menemukan ketidakkonsistenan dan menolak klaim kausal.
 3. Uji 3 menunjukkan fungsi penting prompt ketika input hanya abstrak: keluaran membatasi cakupan, tidak mengasumsikan status peserta sebagai mahasiswa, dan menolak permintaan kesimpulan kausal.
 4. B2 menunjukkan satu ketidaktepatan penting terkait ukuran sampel EEG, sehingga angka hasil neural harus dikaitkan dengan jumlah peserta analisis yang sesuai.
-5. Bukti saat ini berasal dari satu model, satu rangkaian dokumentasi pengujian, dan belum mencakup uji pengguna eksternal atau peer review formal. Karena itu, kesimpulan dibatasi pada manfaat struktur dan dukungan verifikasi dalam skenario yang diuji.
+5. Bukti saat ini berasal dari satu model, satu rangkaian dokumentasi pengujian, dan belum mencakup uji pengguna lapangan. Karena itu, kesimpulan dibatasi pada manfaat struktur dan dukungan verifikasi dalam skenario yang diuji.
 
 ### Checklist pemeriksaan Erin
 
@@ -549,7 +549,7 @@ Meskipun demikian, pengujian yang tersedia masih memiliki ruang untuk dikembangk
 **Ringkasan evaluasi Erin:** Pemeriksaan mendukung kesesuaian sejumlah angka dan temuan utama dalam dokumentasi Uji 1–3 dan baseline B1–B2 dengan paper yang dirujuk. Kekuatan prompt yang paling jelas pada catatan ini adalah struktur ketertelusuran, daftar verifikasi, dan penanganan input terbatas. Kesimpulan tetap bersifat terbatas karena pemeriksaan tidak mencakup peer review formal atau uji pengguna eksternal.
 
 **Temuan dan revisi:** Peer review artefak *Critical Paper Reader* telah dilakukan oleh Tirta Wening P. H. dari tim eksternal. Reviewer memberikan penilaian **Baik** dan menyatakan artefak layak dikembangkan lebih lanjut. Hasil review mengapresiasi struktur analisis yang sistematis, ketertelusuran informasi, kehati-hatian dalam interpretasi kausal, pengenalan keterbatasan input, serta dukungan terhadap verifikasi mandiri pengguna. Uji pengguna eksternal juga telah dilakukan dan menunjukkan bahwa prompt dapat membantu pengguna dalam membaca paper. Hasil ini memperkuat indikasi manfaat artefak di luar skenario pengujian oleh penyusun, meskipun dokumentasi umpan balik pengguna masih dapat diperinci. Berdasarkan evaluasi independen Erin, peer review, dan uji pengguna eksternal, revisi difokuskan pada:
-1. Memperjelas status validasi artefak dengan mencatat bahwa peer review dan uji pengguna eksternal telah dilakukan.
+1. Memperjelas status validasi artefak dengan mencatat bahwa peer review lintas tim telah dilakukan dan uji pengguna masih berupa skenario (U01 sampai U03).
 2. Memperkuat dokumentasi hasil evaluasi K1–K6 dengan temuan dan batas pemeriksaan pada setiap skenario.
 3. Mempertahankan batas klaim bahwa keunggulan prompt terutama terlihat pada struktur analisis, ketertelusuran informasi, dan dukungan verifikasi manusia, bukan pada peningkatan akurasi secara umum.
 4. Mencatat tindak lanjut berupa perluasan variasi paper, pengujian konsistensi keluaran, dan pelengkapan pemeriksaan nomor halaman, gambar, serta materi suplemen.
