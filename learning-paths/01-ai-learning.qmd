@@ -130,8 +130,35 @@ Setiap soal tes bernilai 0–2, total 10. Rincian deskriptor dan kunci jawaban t
 - Jumlah penguji kecil, sehingga hasil tidak dapat digeneralisasi.
 - Alur ini memakai satu konsep contoh. Untuk konsep lain, instrumen pre/post-test perlu disusun ulang mengikuti pola yang sama.
 
+## Sumber
+
+Sumber di bawah ini dipakai untuk konsep, rancangan alur, dan pengukuran di Learning Path ini. Rinciannya, termasuk bagian yang didukung tiap sumber, ada di artefak yang disebut. DOI sudah dibuka dan dicocokkan dengan halaman aslinya oleh penulis artefak terkait.
+
+**Kerangka kerja**
+
+- Buku PUDAL — Triune Academic Commons (versi gabungan), buku ajar mata kuliah II2100. Dasar siklus PUDAL, TAIDA, dan konsep Bayes (Bab 19). <https://azral1962.github.io/Buku_PUDAL_Triune_Academic_Commons_Gabungan/> (tanpa DOI)
+
+**Prinsip belajar (Understand: K-L01, K-L02)**
+
+- Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255. <https://doi.org/10.1111/j.1467-9280.2006.01693.x> — dasar pre-test/post-test tanpa AI dan latihan mengingat.
+- Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest, 14*(1), 4–58. <https://doi.org/10.1177/1529100612453266> — teknik belajar berutilitas tinggi (*practice testing*).
+- Flavell, J. H. (1979). Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry. *American Psychologist, 34*(10), 906–911. <https://doi.org/10.1037/0003-066X.34.10.906> — dasar mencatat tingkat keyakinan dan membedakan merasa paham dengan benar-benar paham.
+- Rozenblit, L., & Keil, F. (2002). The misunderstood limits of folk science: An illusion of explanatory depth. *Cognitive Science, 26*(5), 521–562. <https://doi.org/10.1207/s15516709cog2605_1> — dasar "rasa paham semu" dan uji penjelasan ulang.
+
+**AI sebagai tutor (Act: P-L01)**
+
+- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. <https://doi.org/10.1073/pnas.2422633122> — dasar AI sebagai tutor yang bertanya, bukan pemberi jawaban. *Batas:* subjek siswa SMA.
+
+**Konsep contoh dan tabel 2×2 (Act: S-L01)**
+
+- Gigerenzer, G., & Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. *Psychological Review, 102*(4), 684–704. <https://doi.org/10.1037/0033-295X.102.4.684> — dasar tabel populasi (frekuensi alami) untuk menghitung posterior.
+
+**Pengukuran (Learn: C-L01)**
+
+- Hake, R. R. (1998). Interactive-engagement versus traditional methods: A six-thousand-student survey of mechanics test data for introductory physics courses. *American Journal of Physics, 66*(1), 64–74. <https://doi.org/10.1119/1.18809> — rumus *normalized gain*. Batas g ≥ 0,5 adalah target yang ditetapkan tim.
+
 ## Tim penyusun
 
 Disusun oleh **Rosianna Maria Aviv Silalahi** (Leader Tim 01) dan **Winda Naila Nur Aisyah** (Leader Tim 02), berdasarkan artefak Tim 01 (Farrel, Agastya, Banu, Tirta, Athaillah) dan Tim 02 (Orkhan, Cecilia, Daffa, Virdhi).
 
-**Catatan penggunaan AI:** Claude (Anthropic) dipakai untuk membantu menyusun struktur alur, tabel PUDAL, dan rubrik, serta memperbarui bagian bukti penggunaan dengan hasil sesi uji C-L01. Konsep, urutan artefak, data uji, dan keputusan akhir berasal dari tim. Diperiksa oleh Rosianna pada 7 Desember 2026: angka hasil dicocokkan dengan tabel data di C-L01, tautan dicek, dan bagian keterbatasan diperbarui sesuai hasil sesi uji.
+**Catatan penggunaan AI:** Claude (Anthropic) dipakai untuk membantu menyusun struktur alur, tabel PUDAL, dan rubrik, serta memperbarui bagian bukti penggunaan dengan hasil sesi uji C-L01. Daftar sumber disusun dari referensi terverifikasi di K-L01, K-L02, S-L01, dan C-L01, bukan dari ingatan AI. Konsep, urutan artefak, data uji, dan keputusan akhir berasal dari tim. Diperiksa oleh Rosianna pada 7 Desember 2026: angka hasil dicocokkan dengan tabel data di C-L01, tautan dicek, dan bagian keterbatasan diperbarui sesuai hasil sesi uji.

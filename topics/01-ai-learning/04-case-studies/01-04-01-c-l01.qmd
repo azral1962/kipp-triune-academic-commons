@@ -10,7 +10,7 @@ status: draft
 ai_usage: "AI (Claude, Anthropic) membantu menyusun draf kerangka kasus, instrumen pre/post-test, kunci jawaban, dan rubrik, serta merapikan redaksi dan memeriksa konsistensi angka pada isian tim; pemilihan konsep, data sesi uji, wawancara, penilaian, dan keputusan akhir dilakukan oleh tim. Diperiksa oleh Rosianna dan Winda pada 7 Desember 2026: kunci jawaban dan angka hasil dihitung ulang, redaksi disesuaikan dengan kejadian sebenarnya."
 ---
 
-> **Status DRAFT — sesi uji sudah dilaksanakan 6 Desember 2026, menunggu peer review.** Bagian bertanda *[ISI]* hanya diisi dengan data nyata. Hasil yang belum diperoleh tidak boleh diisi dengan contoh rekaan.
+> **Status DRAFT — sesi uji sudah dilaksanakan 6 Desember 2026; temuan review dan refleksi tim sudah dicatat.** Bagian bertanda *[ISI]* hanya diisi dengan data nyata. Hasil yang belum diperoleh tidak boleh diisi dengan contoh rekaan.
 
 ## Tim penyusun dan pembagian tugas
 
@@ -19,11 +19,11 @@ Case study ini dikerjakan bersama anggota peran Case Study (C) dan Leader (L/C) 
 | Nama | Tim | Peran | Tugas di C-L01 | Status |
 | --- | --- | --- | --- | --- |
 | Rosianna Maria Aviv Silalahi | 01 | L/C | Menyesuaikan Form A/B (dari Bab 19 buku PUDAL) ke bahasa awam dan memeriksa kunci; mengisi "Masalah nyata dan siapa pengguna", "Target dan ukuran keberhasilan", "Tim penyusun", dan "Artefak yang digunakan"; menilai jawaban peserta bersama Winda; mewawancarai responden bersama Tirta dan Athaillah; mengumpulkan isian dari Tirta (pilot), Virdhi (TAIDA), dan Athaillah (data), lalu menyusun, memeriksa konsistensi angka, dan merapikannya ke dalam berkas kasus; membuka PR | Selesai |
-| Winda Naila Nur Aisyah | 02 | L/C | Memfinalkan "Alternatif dan keputusan" dan "Catatan penggunaan AI dan etika"; memegang PR (meminta review, membalas komentar, merapikan revisi); mengisi "Peer review, uji pengguna, dan refleksi"; penilai kedua | TODO |
+| Winda Naila Nur Aisyah | 02 | L/C | Memfinalkan "Alternatif dan keputusan" dan "Catatan penggunaan AI dan etika"; memegang PR (meminta review, membalas komentar, merapikan revisi); mengisi "Peer review, uji pengguna, dan refleksi"; penilai kedua | Selesai |
 | Tirta Wening Putri Harsono | 01 | C | Mencari 3–5 peserta uji di luar tim yang belum belajar probstat dan meminta persetujuan; pilot Form A; fasilitator sesi uji | Selesai |
 | Virdhi Yastana Buma | 02 | C | Menjalankan sesi uji bersama Tirta (P-L01 saat belajar, P-L02 untuk cek miskonsepsi); mengisi "TAIDA, nilai, dan dampak" | Selesai |
 | Athaillah Akmalu Ramadhan | 01 | C | Lembar data dan pencatatan sesi; mengolah hasil pre vs post (tabel per peserta + rata-rata, tanpa nama); mengisi "Proses pengujian dan data" dan "Evaluasi dan tindak lanjut" | Selesai |
-| Seluruh anggota C dan L/C | 01+02 | C, L/C | **Refleksi** setelah review dari tim lain | TODO |
+| Seluruh anggota C dan L/C | 01+02 | C, L/C | **Refleksi** setelah review dari tim lain | Selesai |
 
 Artefak lain yang ditautkan dari case study ini dikerjakan oleh:
 
@@ -200,6 +200,8 @@ TAIDA dipakai untuk merancang cara Learning Path ini dikomunikasikan kepada peng
 
 **Dampak yang diharapkan dan cara mengukurnya.** Dampak dinilai dengan membandingkan Form A dan Form B memakai indikator pada bagian *Target dan ukuran keberhasilan*: skor rubrik ≥ 8, normalized gain ≥ 0,5, soal transfer S5 tanpa AI bernilai 2, kesalahan chatbot (S4) dikenali, dan jawaban "yakin tetapi salah" berkurang. Kesimpulan dampak hanya ditarik dari data yang benar-benar terkumpul pada bagian *Proses pengujian dan data*.
 
+**Dampak yang teramati dan kualitas relasi tim–penguji (sesi uji 6 Desember 2026).** Pada awalnya peserta kesulitan membedakan peluang tes positif ketika seseorang sakit dengan peluang seseorang benar-benar sakit ketika hasil tesnya positif. Setelah menggunakan tabel 2×2 dan Socratic AI Tutor, peserta mulai menyusun informasi berdasarkan jumlah populasi, membedakan positif benar dan positif palsu, serta menyelesaikan soal penerapan secara lebih mandiri. Rata-rata skor naik dari 3 menjadi 7,5 dan skor soal transfer (S5) dari 0,25 menjadi 1,5, tetapi pemahaman belum merata: S4 tetap rendah dan hanya 2 dari 4 peserta memenuhi seluruh kriteria. Suasana sesi kondusif dan tidak terlalu formal; tim berperan sebagai fasilitator dan pengamat sehingga peserta dapat mengerjakan soal secara mandiri tanpa tekanan.
+
 ## Evaluasi dan tindak lanjut
 
 **Siklus PUDAL yang dijalankan:** Hanya 2 dari 4 peserta saja yang memenuhi semua kriteria. Soal 4 memakan waktu yang cukup banyak sehingga para peserta tidak sempat mengerjakannya secara maksimal.
@@ -221,15 +223,19 @@ TAIDA dipakai untuk merancang cara Learning Path ini dikomunikasikan kepada peng
 
 ## Peer review, uji pengguna, dan refleksi
 
-- Reviewer dari tim lain: [ISI]
+- Reviewer dari tim lain: PR #61 di-merge pada 7 Desember 2026 sebelum ada review formal dari tim lain. Review Tim 02 diterima pada artefak terkait: Learning Path oleh MOorrRRrr di [PR #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63) dan K-L01 oleh vescentongit di [PR #23](https://github.com/azral1962/kipp-triune-academic-commons/pull/23).
 - Bukti uji: data per peserta di tabel *Proses pengujian dan data* (U01–U04, sesi uji 6 Desember 2026) dan catatan pilot P01–P05.
-- Temuan dan revisi: [ISI]
+- Temuan dan revisi (ditindaklanjuti di PR lanjutan setelah merge):
+  1. Komentar Winda di PR #61: baris refleksi Rosianna dan Winda menyatu. Revisi: dipisah menjadi butir sendiri, dan refleksi Winda ditambahkan.
+  2. Review MOorrRRrr di PR #63: Learning Path belum memiliki daftar sumber. Revisi: bagian *Sumber* (8 sumber dengan DOI) ditambahkan ke Learning Path.
+  3. Pemeriksaan ulang oleh Rosianna: paragraf dampak yang teramati di bagian TAIDA terhapus saat penyuntingan bagian tersebut. Revisi: paragraf dikembalikan di bawah *Dampak yang diharapkan*.
 - Tautan PR: https://github.com/azral1962/kipp-triune-academic-commons/pull/61
 - Artefak terkait: [Learning Path #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63), [index dan Agent Package #64](https://github.com/azral1962/kipp-triune-academic-commons/pull/64).
 
 ### Refleksi
 
-- **Rosianna (L/C, Tim 01):** saya menyusun instrumen Form A/B, mengoordinasikan Tim 01–02, menilai jawaban peserta bersama Winda, serta menyusun berkas kasus, Learning Path, dan Agent Package dari isian anggota. Pelajaran terbesar saya: temuan pilot tentang soal 4 seharusnya langsung ditindaklanjuti, karena masalah yang sama muncul lagi di sesi uji. Jika mengulang, saya akan menyepakati jadwal dan pembagian tugas lebih awal agar ada waktu untuk merevisi instrumen sebelum sesi uji.- **Winda (L/C, Tim 02):** [ISI – Winda]
-- **Tirta (C, Tim 01):** [ISI – Tirta]
-- **Athaillah (C, Tim 01):** [ISI – Athaillah]
+- **Rosianna (L/C, Tim 01):** saya menyusun instrumen Form A/B, mengoordinasikan Tim 01–02, menilai jawaban peserta bersama Winda, serta menyusun berkas kasus, Learning Path, dan Agent Package dari isian anggota. Pelajaran terbesar saya: temuan pilot tentang soal 4 seharusnya langsung ditindaklanjuti, karena masalah yang sama muncul lagi di sesi uji. Jika mengulang, saya akan menyepakati jadwal dan pembagian tugas lebih awal agar ada waktu untuk merevisi instrumen sebelum sesi uji.
+- **Winda (L/C, Tim 02):** saya memegang PR C-L01, menjadi penilai kedua bersama Rosianna, ikut menyusun Learning Path, dan mengoordinasikan review serta slide showcase Tim 02. Pelajaran terbesar saya: skor yang naik belum tentu berarti pengguna sudah mandiri. Rata-rata skor naik dari 3 ke 7,5, tetapi belum ada peserta yang mendapat nilai penuh pada soal menemukan kesalahan chatbot. Jika mengulang, saya akan menambah latihan mengkritik jawaban AI di sesi belajar sebelum post-test.
+- **Tirta (C, Tim 01):** saya bertugas melakukan uji coba instrumen Form A, mencatat masukan terkait soal dan durasi pengerjaan, serta merekrut peserta pengujian dari luar tim. Pelajaran terbesar saya: uji coba instrumen penting untuk menemukan soal yang kurang jelas atau membutuhkan waktu pengerjaan lebih lama sebelum digunakan dalam pengujian utama. Jika mengulang, saya akan melakukan uji coba lebih awal agar masih tersedia waktu untuk mengevaluasi dan merevisi instrumen sebelum sesi pengujian.
+- **Athaillah (C, Tim 01):** saya bertugas mengelola data dan dokumentasi pengujian, mulai dari menyiapkan lembar data, mencatat jalannya sesi uji, hingga mengisi tabel hasil pengujian. Pelajaran terbesar saya: dokumentasi yang lengkap dan konsisten diperlukan agar hasil pengujian dapat ditelusuri dan digunakan sebagai dasar evaluasi artefak. Jika mengulang, saya akan menyiapkan format pencatatan yang lebih terstruktur sejak awal dan memastikan seluruh data pengujian terdokumentasi dengan lengkap.
 - **Virdhi (C, Tim 02):** saya bertugas menyusun bagian TAIDA, nilai, dan dampak, yaitu merumuskan bagaimana Learning Path ini menarik perhatian pengguna hingga mendorong mereka bertindak. Pelajaran terbesar saya: TAIDA tidak hanya berguna untuk presentasi, tetapi juga untuk merancang alur belajar. Yang akan saya perbaiki: berkoordinasi lintas kelompok lebih awal agar pembagian tugas jelas sejak minggu pertama.
