@@ -35,6 +35,6 @@ Disusun oleh Tim 01 bersama Tim 02. Penyaji: Rosianna (Tim 01) dan Winda (Tim 02
 
 | Bagian | Penyaji |
 |---|---|
-| Target, Attention, Interest | [ISI – disepakati Rosianna dan Winda] |
-| Desire, Kegagalan dan perbaikan, Action | [ISI – disepakati Rosianna dan Winda] |
+| Target, Attention, Interest | Rosianna |
+| Desire, Kegagalan dan perbaikan, Action | Winda |
 | Menjawab pertanyaan | Penyaji sesuai topik pertanyaan |
