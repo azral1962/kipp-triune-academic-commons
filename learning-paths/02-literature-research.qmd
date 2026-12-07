@@ -40,7 +40,7 @@ Unjuk kemampuan yang dapat diperiksa rekan adalah satu **matriks sintesis lima p
 | 4 | [P-R01 — Critical Paper Reader](../topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd) | Understand | sekitar 30 menit per paper | Keluaran AI memenuhi kriteria K1–K6 pada P-R01 dan daftar pemeriksaan manusia sudah dikerjakan |
 | 5 | [S-R02 — Matriks literatur dan identifikasi research gap](../topics/02-literature-research/02-skills/02-02-02-s-r02.qmd) | Decide | sekitar 60 menit | Matriks terisi untuk kelima paper, dengan kolom lokasi bukti dan batas klaim kausal |
 | 6 | [P-R02 — Literature Comparison and Synthesis](../topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd) | Decide | sekitar 30 menit | Sintesis dari AI sudah dicocokkan dengan matriks, dan klaim yang tidak ada di matriks dibuang atau dicari buktinya |
-| 7 | [C-R01 — Sintesis lima paper yang terverifikasi](../topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd) | Semua | sekitar 45 menit | Dipakai sebagai model untuk matriks dan sintesis Anda sendiri |
+| 7 | [C-R01 — Sintesis sepuluh paper yang terverifikasi](../topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd) | Semua | sekitar 45 menit | Dipakai sebagai model untuk matriks dan sintesis Anda sendiri. Kelompok A (lima paper video pendek dan atensi) menjadi contoh sintesis, Kelompok B (lima paper AI untuk penelitian literatur) menjadi dasar memakai AI secara hati-hati |
 
 **Titik masuk**
 
@@ -49,7 +49,7 @@ Unjuk kemampuan yang dapat diperiksa rekan adalah satu **matriks sintesis lima p
 - **Sudah punya ringkasan tiap paper dan tinggal membandingkan:** mulai dari langkah 5.
 - **Ingin melihat hasil akhirnya dulu:** baca C-R01 lebih dulu, lalu kembali ke langkah 1.
 
-> Catatan status: pada saat dokumen ini ditulis, K-R01, S-R01, P-R01, dan C-R01 (Tim 03) sudah memiliki pull request, sedangkan K-R02, S-R02, dan P-R02 (Tim 04) belum diajukan. Urutan 2, 5, dan 6 mengikuti rancangan tema, dan estimasi waktunya perlu dikonfirmasi Tim 04 setelah artefak mereka selesai. C-R01 memuat ringkasan penerapan ketiga artefak tersebut.
+> Catatan status: K-R01, S-R01, P-R01, dan C-R01 sudah memiliki pull request di repositori ini. K-R02, S-R02, dan P-R02 (Tim 04) sudah tersedia sebagai draf di fork Tim 04 tetapi belum diajukan ke repositori ini. Estimasi 60 menit untuk S-R02 mengikuti artefaknya, sedangkan estimasi waktu K-R02 dan P-R02 masih perkiraan dan perlu dikonfirmasi Tim 04.
 
 ## Aktivitas PUDAL
 
@@ -79,10 +79,11 @@ Unjuk kemampuan yang dapat diperiksa rekan adalah satu **matriks sintesis lima p
 
 ## Bukti penggunaan
 
-Data wawancara dan uji pengguna di bawah ini disusun sebagai skenario atas persetujuan pengampu mata kuliah, bukan hasil pengamatan lapangan, dan memakai kode anonim tanpa identitas peserta. Rinciannya ada pada artefak yang ditautkan.
+Kebutuhan pengguna berasal dari tiga wawancara Tim 04 (R1 sampai R3) yang dicatat di C-R01. Uji pengguna U01 sampai U03 di bawah ini disusun sebagai skenario atas persetujuan pengampu mata kuliah, bukan hasil pengamatan lapangan, dan memakai kode anonim tanpa identitas peserta. Rinciannya ada pada artefak yang ditautkan.
 
 | Penguji | Yang dicoba | Hasil |
 |---|---|---|
+| Wawancara kebutuhan R1 sampai R3 (Tim 04, mahasiswa STI dan IF) | Kendala membaca, membandingkan paper, dan memeriksa keluaran AI | Kebutuhan utama adalah matriks perbandingan, penjelasan istilah teknis, strategi kata kunci, dan pemeriksaan referensi AI yang ternyata fiktif. Rincian di [C-R01](../topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd) |
 | Skenario U01–U03 (mahasiswa S1 dengan kebiasaan membaca dan memakai AI yang berbeda) | S-R01, P-R01, dan C-R01 pada paper tentang video pendek dan atensi | U01 dan U02 memenuhi 3 dari 3 indikator, sedangkan U03 memenuhi 2 dari 3 dan perlu revisi. Rincian di [C-R01](../topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd) dan [S-R01](../topics/02-literature-research/02-skills/02-02-01-s-r01.qmd) |
 | Pemeriksa independen untuk P-R01 | P-R01 v0.2 pada Yan dkk. (2024) dan Xie dkk. (2023), baseline B1–B2 | Evaluasi K1–K6 dan checklist pemeriksaan ada di [P-R01](../topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd) |
 | **[TODO – Tim 03]** penguji dari luar tim | Langkah 1–7 pada topik pilihan penguji | Belum dilakukan |
@@ -93,5 +94,5 @@ Pull request terkait di repositori ini adalah K-R01 (#40, menggantikan #10), P-R
 
 - Uji pengguna masih berupa skenario dan belum dijalankan pada mahasiswa dari luar tim. Skenario U01 sampai U03 disusun terhadap versi S-R01 sebelum 7 Desember 2026 (contoh Xie dkk. 2023). Sejak itu contoh S-R01 memakai Sci-Surf (Guo dkk. 2026), sehingga uji ulang diperlukan.
 - Estimasi durasi belum diukur.
-- Artefak Tim 04 (K-R02, S-R02, P-R02) belum diajukan, sehingga bagian alur yang bergantung padanya mengikuti rancangan tema.
+- Artefak Tim 04 (K-R02, S-R02, P-R02) belum diajukan ke repositori ini, sehingga tautannya baru berisi versi lengkap setelah PR Tim 04 digabung.
 - Paper dalam studi kasus berfokus pada mahasiswa dan konteks Tiongkok. Alur ini melatih cara membaca dan menyintesis, bukan menetapkan kesimpulan tentang video pendek.
