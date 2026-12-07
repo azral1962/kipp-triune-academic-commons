@@ -10,6 +10,9 @@ status: draft
 ai_usage: "Claude (Anthropic, model Sonnet 5.5, 5 Des 2026) membantu menyusun kerangka dan draf teks. Penulis memeriksa semua sumber ke halaman aslinya dan menghitung ulang angka contoh Bayes secara manual. Tidak ada data pribadi yang dibagikan ke AI."
 ---
 
+## Target pembaca
+Mahasiswa S1 tingkat 1–2 yang memakai chatbot AI untuk belajar mandiri, termasuk yang belum pernah belajar probabilitas dan statistika. Tidak dibutuhkan kemampuan pemrograman; cukup memahami pecahan dan persentase untuk contoh Bayes.
+
 ## Sasaran pembelajaran
 Setelah mempelajari halaman ini, peserta mampu:
 
@@ -100,7 +103,7 @@ Peluang sakit jika positif = 9 / 108 ≈ **8,3%**.
 - *AI pemberi jawaban:* "Jawabannya sekitar 8,3% karena ... (rumus Bayes lengkap)." Kita membaca dan mengangguk, tapi belum pernah menyusun tabelnya sendiri.
 - *AI tutor:* "Dari 1.000 orang, berapa yang kamu perkirakan benar-benar sakit?" → kita menjawab → "Dari yang sakit itu, berapa yang hasilnya positif?" → ... → "Sekarang, di antara semua yang positif, berapa persen yang sakit? Kelompok mana yang jadi penyebutnya?" Kitalah yang menghitung angka akhirnya.
 
-Transkrip asli percakapan dengan AI tutor (prompt P-L01, Claude Sonnet 5.5, 6 Desember 2026) tersedia di [S-L01](../02-skills/01-02-01-s-l01.qmd). Halaman ini sengaja tidak menyalinnya agar contoh tidak dobel; ilustrasi di atas hanya menggambarkan perbedaan alurnya.
+Transkrip asli percakapan dengan AI tutor (prompt P-L01, Claude Sonnet 5.5, 6 Desember 2026) tersedia di [S-L01](../02-skills/01-02-01-s-l01.qmd) ([tautan langsung ke transkrip di GitHub](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/01-ai-learning/02-skills/01-02-01-s-l01.qmd), ditambahkan melalui [PR #46](https://github.com/azral1962/kipp-triune-academic-commons/pull/46)). Halaman ini sengaja tidak menyalinnya agar contoh tidak dobel; ilustrasi di atas hanya menggambarkan perbedaan alurnya.
 
 ## Latihan dan uji pemahaman
 
@@ -147,9 +150,14 @@ Format: sumber, lalu bagian yang mendukung. Tanda ✔ berarti DOI sudah dibuka d
 - **Data yang tidak dibagikan:** tidak ada data pribadi, identitas penguji, atau dokumen berhak cipta yang dimasukkan ke AI.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI – nama reviewer Tim 02 dan tanggal review di PR #23]
-- Bukti uji: halaman ini dipakai sebagai acuan konsep pada sesi belajar uji [C-L01](../04-case-studies/01-04-01-c-l01.qmd) pada 6 Desember 2026 (4 peserta di luar Tim 01–02; rata-rata skor 3 → 7,5 dari 10).
-- Temuan dan revisi: [ISI – poin dari reviewer dan perubahan yang dilakukan]
+- Reviewer dari tim lain: vescentongit (Tim 02), review pada 6 dan 7 Desember 2026 di [PR #23](https://github.com/azral1962/kipp-triune-academic-commons/pull/23).
+- Bukti uji: halaman ini dipakai sebagai acuan konsep pada sesi belajar uji [C-L01](../04-case-studies/01-04-01-c-l01.qmd) pada 6 Desember 2026 (4 peserta di luar Tim 01–02; rata-rata skor 3 → 7,5 dari 10; [tabel hasil per peserta](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd), ditambahkan melalui [PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)).
+- Temuan dan revisi:
+  1. Review 6 Desember: kunci latihan sebaiknya disembunyikan agar pembaca menjawab dulu. Revisi: kunci dilipat dan pembaca diminta menulis jawaban lebih dulu (sebelum merge #23).
+  2. Review 7 Desember: target pembaca belum ditulis eksplisit. Revisi: ditambah bagian *Target pembaca*.
+  3. Review 7 Desember: tautan relatif ke transkrip S-L01 tidak tampil di snapshot PR. Revisi: ditambah tautan langsung ke berkas S-L01 di GitHub dan ke PR #46.
+  4. Review 7 Desember: bukti skor 3 → 7,5 perlu tautan langsung ke tabel C-L01. Revisi: ditambah tautan langsung ke tabel hasil C-L01 dan ke PR #61.
+  5. Review 7 Desember: bagian peer review masih kosong. Revisi: diisi dengan reviewer, tanggal, temuan, dan revisi (tindak lanjut setelah #23 di-merge).
 - Tautan PR: <https://github.com/azral1962/kipp-triune-academic-commons/pull/23>
 
-> **Status DRAFT:** isi dan referensi sudah lengkap dan dicek ke sumber aslinya. Halaman ini sudah dipakai sebagai acuan pada sesi uji C-L01 (6 Desember 2026); menunggu peer review Tim 02.
+> **Status DRAFT:** isi dan referensi sudah lengkap dan dicek ke sumber aslinya. Halaman ini sudah dipakai sebagai acuan pada sesi uji C-L01 (6 Desember 2026); review Tim 02 (vescentongit) sudah ditindaklanjuti.
