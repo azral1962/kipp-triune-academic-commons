@@ -109,12 +109,12 @@ Peserta mengumpulkan satu paket berisi:
 | Bukti | Status | Tautan |
 | --- | --- | --- |
 | Case study C-W01: satu draf direvisi tiga kali (v0.1 → v0.2 → v1.0) dengan 9 perbaikan tercatat | Selesai uji lintas-subtim (disusun Tim 05, ditinjau Tim 06) & diperbarui | [PR #39](https://github.com/azral1962/kipp-triune-academic-commons/pull/39) |
-| Simulasi uji alur (*walkthrough*) ringkas oleh pengguna luar (`U01` mencakup Sesi 1–3 beserta `P-W01` dan `P-W02`) | Selesai (6 Desember 2026) | Catatan uji di bawah |
-| Hasil review rubrik terhadap paket tugas penguji | Skor `U01`: **19/20** — dinilai oleh tim penyusun (Tim 06) (Struktur 4, Integritas 4, Revisi 3, Penggunaan AI 4, Kepemilikan 4) | Memenuhi batas lulus (≥ 14) |
+| Simulasi uji alur (*walkthrough*) ringkas oleh pengguna luar (`U01` mencakup Sesi 1–3 beserta `P-W01` dan `P-W02`) | Selesai (6 Desember 2026) | Catatan uji `U01` di bawah |
+| Hasil review rubrik terhadap paket tugas penguji `U01` | Skor `U01`: **19/20** — dinilai oleh tim penyusun (Tim 06) (Struktur 4, Integritas 4, Revisi 3, Penggunaan AI 4, Kepemilikan 4) | Memenuhi batas lulus (≥ 14) |
 | Simulasi uji alur ringkas oleh pengguna luar (`U02`, Tim 04; Sesi 3 dengan `P-W02`) | Selesai (6 Desember 2026) | Catatan uji `U02` di bawah |
-| Skor rubrik `U02` | Menunggu penilaian Tim 06 | – |
-| Peer review independen oleh tim berbeda (Tim 10) | Selesai (6 Desember 2026) & ditindaklanjuti | PR #57 |
-| Revisi alur berdasarkan masukan penguji (`U01`) dan reviewer (Tim 10) | Ditindaklanjuti (penyelarasan klaim simulasi, penilai rubrik, pemisahan indikator sitasi, & label prompt) | Diterapkan pada alur ini & `P-W02` |
+| Hasil review rubrik terhadap paket tugas penguji `U02` | Skor `U02`: **18/20** — dinilai oleh tim penyusun (Tim 06) (Struktur 4, Integritas 3, Revisi 3, Penggunaan AI 4, Kepemilikan 4) | Memenuhi batas lulus (≥ 14) |
+| Peer review independen oleh tim berbeda (Tim 10) | Selesai (6 Desember 2026) & disetujui (**Approve**) | PR #57 |
+| Revisi alur berdasarkan masukan penguji (`U01`, `U02`) dan evaluasi pratinjau | Ditindaklanjuti (penyelarasan klaim simulasi, penilai rubrik, pemisahan indikator sitasi, & label prompt) | Diterapkan pada alur ini & `P-W02` |
 
 **Format catatan uji:** kode anonim penguji (luar Tim 05 & 06) · sesi yang dijalankan · berapa lama · bagian yang membingungkan · skor rubrik · saran perbaikan.
 
@@ -127,11 +127,11 @@ Peserta mengumpulkan satu paket berisi:
 
 **Catatan uji pengguna (`U02` — penguji di luar Tim 05 & 06, Tim 04):**
 
-- **Sesi & durasi:** Menjalankan Sesi 3 saja (merevisi 1 paragraf dengan `P-W02`, Critical Writing Reviewer) selama **±15 menit** pada topik dampak scrolling TikTok yang ditulis sendiri oleh penguji. Sesi 1, Sesi 2, dan pemeriksaan sitasi tidak dijalankan.
+- **Sesi & durasi:** Menjalankan Sesi 3 saja (merevisi 1 paragraf dengan `P-W02`, Critical Writing Reviewer) selama **±15 menit** pada topik dampak *scrolling* TikTok yang ditulis sendiri oleh penguji. Sesi 1, Sesi 2, dan pemeriksaan sitasi tidak dijalankan.
 - **Hasil praktik & uji pemahaman:** Setelah dievaluasi AI, penguji memperbaiki alur sebab-akibat, memperjelas contoh, dan membuat batasan argumen lebih spesifik (durasi, tujuan penggunaan, dan pengendalian diri). Penguji mampu menyebut argumen utama dan alasan revisinya.
-- **Skor rubrik:** menunggu penilaian Tim 06 dengan rubrik yang sama seperti `U01`. Catatan untuk penilai: pemeriksaan sitasi belum dikerjakan dan paragraf tidak memakai sumber ilmiah.
-- **Bagian yang membingungkan:** pembedaan bukti dan penjelasan; penguji belum tahu kapan memakai pengalaman pribadi dan kapan memakai sumber penelitian.
-- **Saran perbaikan dari penguji (belum diterapkan):** contoh perbedaan klaim, bukti, penjelasan, dan batasan; contoh paragraf sebelum dan sesudah revisi; panduan singkat memeriksa sumber dan sitasi; penegasan bahwa hasil evaluasi AI tetap perlu diperiksa sendiri.
+- **Skor rubrik:** **18/20**, dinilai oleh **tim penyusun (Tim 06)** menggunakan rubrik yang sama seperti `U01` (Struktur dan argumen: 4, Integritas sumber: 3 — pemeriksaan sitasi belum dikerjakan karena paragraf awal tidak memakai sumber ilmiah, Proses revisi: 3, Penggunaan AI: 4, Kepemilikan tulisan: 4).
+- **Bagian yang membingungkan:** Pembedaan bukti dan penjelasan; penguji belum tahu kapan memakai pengalaman pribadi dan kapan memakai sumber penelitian.
+- **Saran perbaikan dari penguji (dicatat untuk iterasi berikutnya):** Penambahan contoh perbedaan klaim, bukti, penjelasan, dan batasan; contoh paragraf sebelum dan sesudah revisi; panduan singkat memeriksa sumber dan sitasi; serta penegasan bahwa hasil evaluasi AI tetap perlu diperiksa sendiri.
 
 ### Keterbatasan
 
@@ -143,4 +143,4 @@ Peserta mengumpulkan satu paket berisi:
 
 Disusun oleh **Grasella** (Leader Tim 05) dan **Rijal Kholis Al-Ausath** (Leader Tim 06), berdasarkan artefak Tim 05 (Faiq, Nathanael, Michelle, Dimas) dan Tim 06 (Rizqi, Omerio, Davindra).
 
-**Catatan penggunaan AI:** AI generatif (ChatGPT/Gemini) dipakai untuk membantu menyusun kerangka alur, tabel PUDAL, rubrik, dan merangkum catatan uji pengguna. Seluruh urutan artefak, tautan berkas, kriteria rubrik, serta tindak lanjut hasil uji `U01` dan *peer review* Tim 10 diperiksa dan disunting langsung oleh manusia agar selaras dengan `ARTIFACT_REGISTER.csv` dan `C-W01`.
+**Catatan penggunaan AI:** AI generatif (ChatGPT/Gemini) dipakai untuk membantu menyusun kerangka alur, tabel PUDAL, rubrik, dan merangkum catatan uji pengguna. Seluruh urutan artefak, tautan berkas, kriteria rubrik, serta tindak lanjut hasil uji `U01`, `U02`, dan *peer review* Tim 10 diperiksa dan disunting langsung oleh manusia agar selaras dengan `ARTIFACT_REGISTER.csv` dan `C-W01`.
