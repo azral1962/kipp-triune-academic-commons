@@ -38,19 +38,21 @@ Bukti kompetensi: satu problem statement, satu rantai 5 Whys dengan bukti di set
 **Masukan yang dibutuhkan**
 
 1. Keluhan awal dalam satu kalimat.
-2. Catatan kendala minimal dua minggu, minimal 20 catatan. Satu catatan berisi satu kejadian: "tanggal, apa yang terjadi, tugas apa".
+2. Catatan kendala minimal dua minggu, minimal 20 catatan (atau jalur data kecil di bawah untuk percobaan pertama). Satu catatan berisi satu kejadian: "tanggal, apa yang terjadi, tugas apa".
 3. Untuk masalah waktu: daftar tugas dengan jam perkiraan dan jam nyata.
+
+**Jalur data kecil (percobaan pertama).** Belum punya catatan dua minggu? Mulai dari 8–10 kendala yang Anda ingat, satu kejadian per baris, dan beri tanda "dari ingatan". Tabel Pareto dari data ini hanya melatih bentuk dan urutan langkah, belum menjadi bukti. Analisis yang sebenarnya tetap memakai minimal 20 catatan yang ditulis saat kejadian.
 
 **Data aman:** tulis kejadian, bukan identitas. "Pengampu belum menjawab pertanyaan" boleh. Nama dosen, nilai, atau kondisi kesehatan rinci tidak perlu dicatat.
 
 ## Prosedur praktikum
 
-Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama**. Datanya adalah data R01–R03 dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd) (wawancara lewat chat pada 3 Desember 2026, catatan kendala harian, dan pengukuran putaran 1–2) untuk mendemonstrasikan siklus PUDAL.
+Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama**. Contoh hasil tiap langkah ada di bagian **Contoh masukan dan hasil** di bawah; bukalah sambil mengerjakan. Datanya adalah data R01–R03 dari [C-P01](../04-case-studies/06-04-01-c-p01.qmd) (wawancara lewat chat pada 3 Desember 2026, catatan kendala harian, dan pengukuran putaran 1–2) untuk mendemonstrasikan siklus PUDAL.
 
 1. **Kumpulkan data kendala.** Selama dua minggu, catat setiap kejadian yang membuat pekerjaan tertunda atau menumpuk, satu baris per kejadian.
-   *Hasil yang diharapkan:* tabel minimal 20 baris. Pada contoh: 40 catatan (R01 = 14, R02 = 13, R03 = 13).
+   *Hasil yang diharapkan:* tabel minimal 20 baris (atau 8–10 baris bertanda "dari ingatan" pada jalur data kecil). Pada contoh: 40 catatan (R01 = 14, R02 = 13, R03 = 13).
 
-2. **Tulis problem statement** dengan pola K-P01 (siapa, apa, kapan, dampak, bukti) tanpa menyebut solusi.
+2. **Tulis problem statement** dengan pola K-P01 (siapa, apa, kapan, dampak, bukti) tanpa menyebut solusi dan tanpa menebak penyebab: kata "karena" belum dipakai di langkah ini, sebab penyebab baru dicari di langkah 3–5. Isi bagian bukti dengan angka dari catatan Anda (jumlah kejadian, jam, jumlah tugas); pada jalur data kecil, tandai angkanya "dari ingatan".
    *Hasil yang diharapkan:* satu kalimat yang lolos lima kriteria K-P01.
    *Contoh:* "Mahasiswa tingkat 1–2 dengan 3–4 tugas besar bertenggat dalam tujuh hari yang sama mulai mengerjakan rata-rata enam hari sebelum tenggat, sehingga sekitar 38 jam kerja menumpuk di satu minggu dan mereka tidur kurang dari 6 jam selama rata-rata lima malam (data R01–R03 di C-P01)."
 
@@ -70,6 +72,34 @@ Prosedur ini memakai skenario Tema 06: **tumpukan tenggat tugas besar dari beber
    *Hasil yang diharapkan:* paragraf simpulan yang menjadi masukan tahap Decide ([K-P02](../01-knowledge/06-01-02-k-p02.qmd), [S-P02](06-02-02-s-p02.qmd), dan [P-P02](../03-ai-prompts/06-03-02-p-p02.qmd) milik Tim 12).
 
 ## Contoh masukan dan hasil
+
+### Langkah 1 dan 5 — Format catatan dan pengodean
+
+Templat spreadsheet siap pakai: [unduh templat](../../../assets/s-p01/06-02-01-s-p01-templat.xlsx). Isinya sheet catatan, kode penyebab, dan Pareto yang terhitung otomatis.
+
+Satu kejadian per baris. Kolom terakhir diisi setelah diagram Ishikawa selesai (langkah 4), dengan satu kode utama per catatan. Tiga baris berikut hanya kalimat contoh untuk memperlihatkan format; bukan data R01–R03.
+
+| Tanggal | Apa yang terjadi | Tugas | Kode penyebab |
+|---|---|---|---|
+| (tanggal kejadian) | Mengira selesai 2 jam, ternyata 4 jam | Tugas A | K1 (perkiraan waktu) |
+| (tanggal kejadian) | Instruksi baru ditanyakan sehari sebelum tenggat | Tugas B | K2 (informasi) |
+| (tanggal kejadian) | Rapat organisasi bentrok dengan jam mengerjakan | Tugas A | K3 (jadwal bentrok) |
+
+**Tulis kejadian, bukan kategori atau dugaan penyebab.** Tabel berikut juga kalimat contoh, bukan data penelitian.
+
+| Terlalu umum (kategori atau dugaan) | Cukup spesifik (kejadian) |
+|---|---|
+| Koordinasi kelompok kurang baik | Tugas kelompok baru selesai H-1 karena menunggu bagian anggota lain |
+| Kurang bisa mengatur waktu | Mengira selesai 2 jam, ternyata 4 jam |
+| Instruksi tidak jelas | Baru bertanya soal format laporan sehari sebelum tenggat |
+
+**Cara memilih satu kode.** Kalau satu catatan terasa punya dua sebab, tanyakan: "Kalau sebab ini hilang, apakah kejadiannya tidak akan terjadi?" Pilih sebab yang jawabannya "ya", lalu tulis alasan singkat di kolom tambahan.
+
+| Catatan | Dua kandidat | Kode dipilih | Alasan |
+|---|---|---|---|
+| Tugas kelompok baru selesai H-1 karena menunggu anggota lain, dan jadwal organisasi bentrok | K3 (koordinasi), K4 (jadwal bentrok) | K3 | Kejadian tetap terlambat walau jadwal organisasi kosong, selama bagian anggota lain belum masuk |
+
+Aturan pengodean: setiap catatan hanya satu kode utama, dengan alasan singkat di kolom tambahan. Setelah semua baris berkode, hitung frekuensi tiap kode dengan `COUNTIF` (pakai titik koma sebagai pemisah jika spreadsheet berbahasa Indonesia), lalu lanjutkan seperti di Langkah 5–6.
 
 ### Langkah 3 — 5 Whys
 
@@ -205,6 +235,11 @@ Simpulan ini menjadi masukan tahap Decide di [C-P01](../04-case-studies/06-04-01
 | Diagram Ishikawa penuh penyebab generik dari AI | Usulan AI diterima tanpa dicocokkan dengan data | Coret atau tandai "?" setiap penyebab yang tidak muncul di catatan kendala |
 | Satu catatan masuk dua penyebab, sehingga total Pareto melebihi jumlah catatan | Kode penyebab tumpang tindih | Tetapkan satu kode utama per catatan, lalu tulis aturan pengodean |
 | Kategori "Lainnya" menjadi yang terbesar | Kategori terlalu sempit | Pecah "Lainnya" menjadi penyebab baru di diagram Ishikawa |
+| Tidak tahu kapan berhenti bertanya "mengapa", atau jawabannya bercabang | Satu masalah punya beberapa penyebab sejajar | Berhenti saat jawaban berupa perilaku atau kondisi yang bisa Anda ubah dan ada buktinya. Bila bercabang, tulis tiap cabang di baris sendiri, lalu bawa semuanya ke Ishikawa (langkah 4) |
+| Ragu apakah "capek" atau "instruksi kurang jelas" termasuk penyebab | Yang tertulis baru keluhan, belum ditelusuri | Tulis di catatan, lalu telusuri satu tingkat: apa yang bisa diamati sebelum itu (jam tidur, jam mulai mengerjakan, jumlah tugas hari itu)? Masukkan ke Ishikawa hanya jika catatan mendukungnya |
+| Satu penyebab terasa cocok di dua kategori Ishikawa | Penyebab dirumuskan terlalu luas | Tulis di kategori yang paling dekat dengan sumbernya dan catat alasannya. Pada langkah 5, satu catatan tetap hanya diberi satu kode |
+| Problem statement memuat "karena ..." dan tidak ada angka | Penyebab ditebak sebelum ada data | Hapus bagian "karena", ganti dengan angka dari catatan |
+| Frekuensi Pareto tidak bisa diisi | Kejadian hanya ditulis sekali dari ingatan, tanpa catatan per kejadian | Pakai jalur data kecil untuk berlatih, lalu mulai mencatat dua minggu untuk analisis sebenarnya |
 | Persen kumulatif baris terakhir bukan 100% | Ada catatan yang belum diberi kode, atau total dihitung dari kolom yang salah | Pastikan setiap catatan punya tepat satu kode, lalu bagi dengan jumlah baris catatan |
 
 **Cara memeriksa hasil AI:** bandingkan setiap klaim AI dengan catatan kendala Anda. Jika AI menyebut penyebab yang tidak ada di data, misalnya "kurang motivasi", perlakukan sebagai hipotesis baru yang perlu dicatat dan diuji, bukan sebagai temuan.
@@ -245,7 +280,11 @@ Simpulan ini menjadi masukan tahap Decide di [C-P01](../04-case-studies/06-04-01
 ## Peer review, uji pengguna, dan refleksi
 
 - **Reviewer dari tim lain:** Owen (Tim 12), review di [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31) pada 6 Desember 2026.
-- **Bukti uji:** **[TODO – Tim 11]** uji pengguna dari luar tim: minimal satu mahasiswa di luar tim menjalankan langkah 1, 2, dan 5 dengan data kecil, lalu bagian yang membingungkan dicatat di sini. Diisi hanya setelah uji benar-benar dilakukan.
+- **Bukti uji:** 2 uji pengguna di luar tim sudah dilakukan lewat Zoom (uji 1 dan uji 2 pada 7 Desember 2026). Penguji A mahasiswa teknik tingkat 2 dan penguji B mahasiswa manajemen tingkat 2, keduanya dari jurusan lain dan tanpa nama. Masing-masing menjalankan langkah 1, 2, dan 5 dengan masalahnya sendiri (tugas yang dikerjakan mepet tenggat) dan data kecil dari ingatan, sementara penulis hanya mengamati tanpa membantu. Penguji A memakai versi sebelum revisi, penguji B memakai versi sesudah revisi dari temuan penguji A. Catatan sesi berupa ringkasan yang dirapikan dengan bantuan AI dari percakapan Zoom, bukan transkrip kata demi kata.
+  - **Penguji A (versi lama):** langkah 1 memakai 8 kendala dari ingatan karena tidak punya 20 catatan; langkah 2 menghasilkan problem statement yang memuat dugaan penyebab dan kurang bukti; langkah 5 tidak selesai karena tidak punya catatan per kejadian dan belum tahu cara mengubahnya menjadi kode. Langkah 3 dan 4 hanya dibaca, dan P-P01 tidak dipakai.
+  - **Penguji B (versi revisi):** menemukan dan memakai jalur data kecil; menahan diri menulis "karena kurang bisa mengatur waktu" setelah membaca aturan langkah 2; mengerjakan 5 Whys dan Ishikawa sendiri tanpa P-P01, tidak memaksakan satu jawaban saat rantai 5 Whys bercabang, dan memahami bahwa "belum ada bukti" boleh ditulis; menemukan format tabel pengodean. Hal yang masih membingungkan: menulis kejadian dengan spesifik (sempat menulis kategori), memilih satu kode untuk catatan yang punya dua sebab, dan ia ingin templat spreadsheet siap pakai. Langkah 5 tidak selesai karena kodenya ragu dan datanya dari ingatan, sehingga ia belum merasa bisa menarik kesimpulan.
+  - **Penilaian:** keduanya menilai alurnya berguna dan akan memakainya lagi jika ada catatan yang lebih lengkap dan contoh yang lebih bertahap. Tiga perbaikan dari uji A terlihat terpakai pada uji B, tetapi tidak ada penguji yang menyelesaikan tabel Pareto.
+  - **Batas uji:** dua orang, satu masalah masing-masing, dua jurusan, bukan bukti efektivitas umum. Perbaikan dari uji B belum diuji ulang pada orang lain, dan P-P01 belum diuji oleh pengguna luar tim.
 - **Temuan dan revisi:**
 
 | Temuan | Tanggapan | Revisi |
@@ -254,7 +293,16 @@ Simpulan ini menjadi masukan tahap Decide di [C-P01](../04-case-studies/06-04-01
 | Usulan label "kasus ilustrasi" pada data R01–R03 | Perlu penjelasan | Label tidak ditambahkan karena R01–R03 adalah data wawancara 3 Desember 2026 lewat chat; label ilustratif yang lama dihapus dari berkas ini |
 | Sisa kode U01–U02 di catatan etika | Diperbaiki | Kode dihapus; yang tersisa hanya R01–R03 |
 | "Keempat tugas" tidak sesuai data (rata-rata 3,7 tugas) | Diperbaiki | Diubah menjadi "3–4 tugas besar"; kalimat yang terpotong dilengkapi |
-| Belum ada uji pengguna dari luar tim | Belum bisa | Uji belum dijalankan; baris bukti uji di atas tetap TODO |
+| Penguji A bingung antara "minimal 20 catatan" dan data kecil yang dipakai saat uji, serta tidak punya catatan kejadian | Diterima | Ditambahkan "Jalur data kecil" di bagian Masukan, dengan syarat penandaan "dari ingatan" dan peringatan bahwa hasilnya belum bukti |
+| Problem statement penguji memuat dugaan penyebab dan kurang bukti | Diterima | Langkah 2 melarang menebak penyebab dan meminta angka dari catatan; baris baru di troubleshooting |
+| Tidak tahu kapan berhenti di 5 Whys saat jawaban bercabang | Diterima | Baris baru di troubleshooting: aturan berhenti dan cara menulis cabang |
+| Sulit membedakan penyebab dari keluhan ("capek") di Ishikawa | Diterima | Baris baru di troubleshooting: telusuri satu tingkat, masukkan hanya jika ada catatan |
+| Langkah 5 tidak selesai; penguji ingin contoh dari catatan mentah dan templat | Diterima | Subbagian "Langkah 1 dan 5 — Format catatan dan pengodean" dan kalimat penunjuk ke contoh di awal prosedur |
+| Penguji B sempat menulis kategori ("koordinasi kurang baik") sebagai kejadian | Diterima | Tabel "terlalu umum / cukup spesifik" di subbagian Format catatan dan pengodean |
+| Penguji B ragu memilih satu kode untuk catatan yang punya dua sebab; ingin contoh pemilihan kode yang bertahap | Diterima | Aturan "kalau sebab ini hilang..." dan tabel contoh pemilihan kode beserta alasannya |
+| Penguji B bertanya apakah satu penyebab boleh masuk dua kategori Ishikawa | Diterima | Baris baru di troubleshooting |
+| Penguji A dan B sama-sama ingin templat spreadsheet siap pakai | Diterima | Dibuat templat spreadsheet (catatan, kode penyebab, dan Pareto otomatis), ditautkan di subbagian Format catatan dan pengodean |
+| Uji pengguna dari luar tim | Selesai 2 dari 2 | Lihat Bukti uji; perbaikan dari uji B belum diuji ulang, dan P-P01 belum diuji oleh pengguna luar tim |
 
-- **Refleksi:** diisi setelah review lintas tim.
+- **Refleksi:** Review Owen mengingatkan bahwa data contoh harus konsisten di seluruh berkas. Uji pengguna menunjukkan tutorial terlalu bergantung pada catatan dua minggu yang belum dimiliki pengguna baru, sehingga ditambahkan jalur data kecil dan templat spreadsheet. Belum diuji: pengguna dengan catatan lengkap, dan P-P01 di langkah 3–4.
 - **Tautan PR/Issue:** [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31).
