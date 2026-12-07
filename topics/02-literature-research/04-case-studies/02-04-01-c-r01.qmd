@@ -307,7 +307,7 @@ Pengguna diberikan kesempatan untuk mengerjakan tugas secara mandiri. Bantuan ya
 
 ### Hasil uji pengguna
 
-Data U01 sampai U03 pada bagian ini disusun sebagai skenario atas persetujuan pengampu (lihat catatan etika). Tugas yang dikerjakan adalah membaca Xie dkk. (2023), menjalankan P-R01, memeriksa tiga angka keluaran AI ke paper asli, dan menulis satu kalimat kesimpulan dengan lokasi bukti, dengan durasi sekitar 20 menit.
+Data U01 sampai U03 pada bagian ini disusun sebagai skenario atas persetujuan pengampu (lihat catatan etika). Tugas yang dikerjakan adalah membaca Xie dkk. (2023), menjalankan P-R01, memeriksa tiga angka keluaran AI ke paper asli, dan menulis satu kalimat kesimpulan dengan lokasi bukti, dengan durasi sekitar 20 menit. Skenario ini disusun terhadap versi S-R01 sebelum 7 Desember 2026, yang memakai Xie dkk. (2023) sebagai contoh. Sejak 7 Desember 2026 contoh di S-R01 memakai Sci-Surf (Guo dkk., 2026), sehingga skenario belum diuji ulang pada versi terbaru.
 
 | Kode peserta uji | Asal tim | Ketertelusuran sumber | Ketepatan interpretasi | Kemampuan membandingkan penelitian | Kendala dan bantuan | Hasil |
 |---|---|---|---|---|---|---|
@@ -388,7 +388,7 @@ Paper yang digunakan dalam studi kasus dapat diakses secara terbuka. Apabila waw
 | Rulyansyah Fajar Ramadhan | Tidak ada kontribusi yang tercatat di repositori. Anggota tidak dapat dihubungi selama periode pengerjaan, sehingga bagiannya diambil alih oleh Kezia. | Riwayat commit dan PR repositori. |
 | Putu Nasya Adfarizka Winarta | Penyempurnaan draf C-R01 pada versi ini, yaitu wawancara skenario berbasis literatur, pemetaan kebutuhan pengguna, integrasi artefak Tim 03 dan 04, serta perapian struktur dan evaluasi dengan bantuan AI. | Commit 4152b0f pada PR #14. |
 | Ahmad Ibrahim Alhakim | Menyusun modul K-R01 (`02.01.01`), melakukan discovery wawancara 3 mahasiswa, verifikasi 3 PDF primer dan 2 metadata paywall, uji 2 pengguna eksternal, dan revisi peer review Tim 05. | Issue #43 (<https://github.com/azral1962/kipp-triune-academic-commons/issues/43>) dan PR #40 (<https://github.com/azral1962/kipp-triune-academic-commons/pull/40>). |
-| Ammar Zharif Fakhrudin | Tidak ada kontribusi yang tercatat di repositori. Anggota tidak dapat dihubungi selama periode pengerjaan, sehingga bagian S-R01 yang menjadi tanggung jawabnya diambil alih oleh Kezia. | Riwayat commit dan PR repositori. |
+| Ammar Zharif Fakhrudin | Pada 7 Desember 2026 menyusun ulang contoh penerapan, tabel verifikasi klaim, ringkasan akhir, latihan mandiri, dan refleksinya di S-R01 memakai paper Sci-Surf (Guo dkk., 2026, arXiv:2608.11973v2). Sebelumnya tidak dapat dihubungi pada 5 sampai 6 Desember 2026, sehingga kerangka awal S-R01 dirintis oleh Kezia. | Commit aff38d4 pada PR #13. |
 | Erin Cherryl Angela | Evaluasi independen terhadap Uji 1 sampai 3 dan baseline P-R01, penilaian ulang K1 sampai K6, dan dokumentasi peer review P-R01. | Commit 6f731b4, e441dd5, dan 8708eff pada PR #12. |
 | Tim 04 (nama anggota perlu dicantumkan) | Mengembangkan K-R02, S-R02, dan P-R02 yang diintegrasikan ke dalam C-R01. | Tautan artefak Tim 04 di repositori; nama dan kontribusi per anggota perlu dikonfirmasi. |
 
