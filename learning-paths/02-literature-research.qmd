@@ -91,7 +91,7 @@ Pull request terkait di repositori ini adalah K-R01 (#40, menggantikan #10), P-R
 
 **Batasan**
 
-- Uji pengguna masih berupa skenario dan belum dijalankan pada mahasiswa dari luar tim.
+- Uji pengguna masih berupa skenario dan belum dijalankan pada mahasiswa dari luar tim. Skenario U01 sampai U03 disusun terhadap versi S-R01 sebelum 7 Desember 2026 (contoh Xie dkk. 2023). Sejak itu contoh S-R01 memakai Sci-Surf (Guo dkk. 2026), sehingga uji ulang diperlukan.
 - Estimasi durasi belum diukur.
 - Artefak Tim 04 (K-R02, S-R02, P-R02) belum diajukan, sehingga bagian alur yang bergantung padanya mengikuti rancangan tema.
 - Paper dalam studi kasus berfokus pada mahasiswa dan konteks Tiongkok. Alur ini melatih cara membaca dan menyintesis, bukan menetapkan kesimpulan tentang video pendek.
