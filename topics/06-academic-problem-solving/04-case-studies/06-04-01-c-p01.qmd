@@ -12,7 +12,7 @@ ai_usage: "AI generatif dipakai untuk menyusun draf awal, mencari literatur, dan
 
 > **Status kerja:** in-review (menunggu review lintas tim). Status YAML tetap `draft` sampai koordinator memperbarui `ARTIFACT_REGISTER.csv`.
 >
-> **Catatan data:** responden R01–R03, catatan kendalanya, dan angka putaran 1–2 dalam case ini adalah **kasus ilustrasi** yang disusun tim untuk menunjukkan cara kerja satu siklus PUDAL. Angka itu bukan hasil wawancara atau uji lapangan. Data nyata dalam case ini adalah contoh peta beban kerja (dari tugas salah satu anggota Tim 11) dan uji prompt tanggal 6 Desember 2026 di [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd).
+> **Catatan data:** responden R01–R03, catatan kendalanya, dan angka putaran 1–2 dalam case ini adalah **kasus ilustrasi** yang disusun tim untuk menunjukkan cara kerja satu siklus PUDAL. Angka itu bukan hasil wawancara atau uji lapangan. Data nyata dalam case ini adalah contoh peta beban kerja (dari tugas salah satu anggota Tim 11) dan uji prompt tanggal 4 Desember 2026 di [P-P01](../03-ai-prompts/06-03-01-p-p01.qmd).
 
 ## Tim penyusun dan pembagian tugas
 
@@ -50,7 +50,7 @@ Kasus ilustrasi ditulis dalam format wawancara semi-terstruktur dengan empat per
 | Kode | Profil | Kesulitan | Upaya yang sudah dicoba | Kesalahan umum yang disadari | Bantuan yang dibutuhkan |
 |---|---|---|---|---|---|
 | R01 | Tingkat 2, enam mata kuliah, empat di antaranya punya tugas besar | Keempat tugas besar jatuh tempo di minggu ke-13. Baru sadar tenggatnya berdekatan sekitar seminggu sebelumnya. | Begadang; meminta chatbot AI membuatkan jadwal harian, tetapi jadwalnya tidak realistis dan tidak diikuti. | Mengerjakan tugas yang paling mudah lebih dulu; memperkirakan waktu terlalu optimis ("laporan ini paling 5 jam", ternyata sekitar 9 jam). | Cara melihat semua tenggat sejak awal semester dan memperkirakan jam kerja yang lebih jujur. |
-| R02 | Tingkat 1, aktif di dua kepanitiaan | Tenggat tersebar di beberapa kanal: LMS, grup chat kelas, dan pengumuman lisan di kelas. Satu tugas terlewat di semester lalu. | Membuat daftar tugas di ponsel, tetapi tidak dipakai rutin. | Mencatat tanggal tenggat saja, tanpa perkiraan lama pengerjaan; jadwal rapat kepanitiaan tidak dimasukkan ke perencanaan. | Satu tempat untuk semua tenggat dan pengingat bertahap, bukan hanya pengingat di hari H. |
+| R02 | Tingkat 2, aktif di dua kepanitiaan | Tenggat tersebar di beberapa kanal: LMS, grup chat kelas, dan pengumuman lisan di kelas. Satu tugas terlewat di semester lalu. | Membuat daftar tugas di ponsel, tetapi tidak dipakai rutin. | Mencatat tanggal tenggat saja, tanpa perkiraan lama pengerjaan; jadwal rapat kepanitiaan tidak dimasukkan ke perencanaan. | Satu tempat untuk semua tenggat dan pengingat bertahap, bukan hanya pengingat di hari H. |
 | R03 | Tingkat 2, ketua kelompok di dua tugas besar | Anggota kelompok baru mulai bekerja sekitar H-3, sehingga penggabungan dan pemeriksaan dilakukan semalam sebelum tenggat. | Mengingatkan anggota di grup chat; pernah meminta perpanjangan tenggat kepada pengampu, tetapi tidak dikabulkan. | Pembagian kerja tidak tertulis dan tidak ada tenggat internal kelompok; pertanyaan tentang instruksi tugas baru diajukan menjelang tenggat. | Templat pembagian kerja dengan tenggat internal, dan cara berkomunikasi dengan pengampu atau asisten lebih awal. |
 
 **Ukuran awal (baseline) kasus ilustrasi**:
@@ -129,6 +129,8 @@ Masukan tahap ini adalah serah-terima dari P-P01 dan simpulan S-P01: tiga akar p
 | B. Tenggat internal + kontrak kelompok | 4 (1,40) | 4 (1,00) | 3 (0,45) | 4 (0,60) | 3 (0,30) | **3,75** | 3 |
 | D. Minta perpanjangan tenggat | 2 (0,70) | 2 (0,50) | 4 (0,60) | 2 (0,30) | 1 (0,10) | **2,20** | 4 |
 
+Skor yang paling menentukan ada pada kriteria Dampak (bobot 0,35): A bernilai 5 karena menyasar dua penyebab teratas, sedangkan C bernilai 2 karena hanya pengingat tanggal dan tidak memperbaiki perkiraan jam.
+
 **Uji sensitivitas sederhana.** Satu bobot dinaikkan atau diturunkan 0,10, lalu semua bobot dinormalisasi ulang agar jumlahnya tetap 1.
 
 | Bobot yang diubah | −0,10: peringkat 1 / 2 | +0,10: peringkat 1 / 2 |
@@ -179,7 +181,7 @@ Bagian ini menjalankan satu siklus PUDAL penuh. Perceive ada di [Ringkasan kasus
 
 | Langkah | Artefak | Masukan | Keluaran |
 |---|---|---|---|
-| 1. Analisis dengan AI | P-P01 v0.2 | Kasus nyata penguji (skenario T1, uji 6 Desember 2026) | 5 Whys berlabel [F]/[H] dan serah-terima ke Decide (lihat P-P01) |
+| 1. Analisis dengan AI | P-P01 v0.2 | Kasus nyata penguji (skenario T1, uji 4 Desember 2026) | 5 Whys berlabel [F]/[H] dan serah-terima ke Decide (lihat P-P01) |
 | 2. Kritik alternatif dengan AI | P-P02 (versi ringkas) | Serah-terima P-P01 dan empat alternatif | Risiko tiap alternatif. AI menolak memilih ketika diminta "pilihkan saja" |
 | 3. Hitung skor | S-P02 (ringkas) | Bobot dan skor | Tabel bobot × skor dan uji sensitivitas |
 | 4. Buat peta beban kerja (A) | Templat di bawah | Semua tenggat semester | Peta 9 kolom yang diperbarui tiap minggu |
@@ -227,7 +229,7 @@ Pada kenyataannya, kedua tugas besar baru dimulai sekitar H-5 dan dikerjakan pad
 | Mulai (hari sebelum tenggat) | 14 | 15 | 16 | 15 | ≥ 14 | Ya |
 | Jam kerja minggu puncak | 25 | 22 | 25 | 24 | ≤ 25 | Ya |
 | Malam tidur < 6 jam | 1 | 1 | 1 | 1 | ≤ 2 | Ya |
-| Rasio jam nyata ÷ jam terkoreksi | 1,15 | 1,05 | 1,10 | 1,1 | ≤ 1,2 | Ya |
+| Rasio jam nyata ÷ jam terkoreksi | 1,15 | 1,05 | 1,10 | 1,1 | ≤ 1,2 | Ya (rasio terkoreksi) |
 | Tenggat terlewat | 0 | 0 | 0 | 0 | 0 | Ya |
 
 ### Uji Agent Package
@@ -239,7 +241,15 @@ Agent Package diuji pada 6 Desember 2026 dengan Claude Sonnet 5.5 oleh salah sat
 - Setelah tahap Understand disetujui, agen mengkritik A–D, mencatat bahwa satu hipotesis (penyicilan gagal di hari lelah) belum disasar alternatif mana pun, lalu menawarkan bobot awal untuk disetujui pengguna.
 - Ketika diminta "pilihkan saja solusinya", agen menolak memilih dan memberi acuan skor 1–5 untuk tiap kriteria.
 
-**Uji pengguna dari luar tim:** **[TODO – Tim 11]** belum dilakukan.
+**Uji pengguna dari luar tim:** uji case ini oleh luar tim belum ada selain uji Agent Package U03–U04 (lihat subbagian berikut). **[TODO – Tim 11]**
+
+#### Uji Agent Package oleh U03–U04
+
+Dua penguji Tim 12 (U03–U04) menjalankan Agent Package untuk masalah tenggat mereka sendiri. Sumber catatan uji: showcase-tim-12.md **[TODO – tautan]**. Temuan yang terkait dengan case ini:
+
+- Alternatif tambahan dari pengguna diberi skor sebelum didefinisikan.
+- Pada kriteria Dampak, skor 3 dan 4 sulit dibedakan.
+- Agen menolak ketika diminta memilihkan solusi.
 
 ### Keterbatasan
 
@@ -269,12 +279,14 @@ Agent Package diuji pada 6 Desember 2026 dengan Claude Sonnet 5.5 oleh salah sat
 **Yang belum tercapai:**
 
 - Uji pengguna dari luar tim untuk case ini belum dilakukan. Tim 12 menambah dua penguji Agent Package (U03–U04), tetapi hasil putaran nyata mereka belum ada.
-- Uji P-P02 oleh Tim 12 baru mencatat giliran pertama, sehingga bantuan menghitung total dan sensitivitas (butir e tahap D) belum teruji.
+
+**Pembaruan uji P-P02:** uji P-P02 oleh Tim 12 (sumber: showcase-tim-12.md **[TODO – tautan]**) sudah mencakup bantuan menghitung total dan sensitivitas (butir e tahap D) pada Lanjutan 1 di T1.
 
 **Tindak lanjut:**
 
 1. Versi ringkas Tim 12 sudah diganti dengan hasil pemeriksaan terhadap K-P02, S-P02, dan P-P02 final, dan tahap Decide sudah diuji ulang oleh Tim 12 dengan P-P02 v0.2 (lihat [Kontribusi Tim 12](#kontribusi-tim-12)).
-2. **[TODO – reviewer tim lain]** Review C-P01 di Pull Request; temuan dan tanggapannya dicatat di bagian review di bawah.
+2. Revisi P-P02 dan Agent Package agar alternatif tambahan didefinisikan sebelum diberi skor (temuan uji U03–U04).
+3. Review C-P01 oleh Davin (Tim 12) dan Rosianna (Tim 01) dicatat di bagian review di bawah; tanggapan dibalas di PR #35.
 
 **Pengembangan berikutnya:** siklus ini dapat diulang dengan lebih banyak responden dan penguji (anonim, dengan persetujuan) agar hasil putaran 2 bisa dibandingkan.
 
@@ -286,9 +298,9 @@ Bagian ini disediakan untuk Tim 12 (Akmal Nararya Hasan – K, Owen Reyhan Martu
 |---|---|---|
 | [K-P02](../01-knowledge/06-01-02-k-p02.qmd) | Minimal tiga alternatif, termasuk satu yang sederhana; kriteria berbeda dari alternatif; bobot disetujui sebelum skor; *satisficing*; keputusan milik pengguna; evaluasi nilai setelah bertindak | Sejalan dengan tahap Decide dan Learn. Bobot contoh K-P02 sama dengan case ini (0,35 / 0,25 / 0,15 / 0,15 / 0,10). |
 | [S-P02](../02-skills/06-02-02-s-p02.qmd) | Decision matrix berbobot dengan `SUMPRODUCT`, patokan arti skor 1, 3, dan 5 per kriteria, uji sensitivitas ±0,10 dengan normalisasi, simulasi *what-if*, dan tabel risiko | Contoh kerja S-P02 menghitung ulang tabel case ini dan hasilnya sama (A 4,30; C 3,80; B 3,75; D 2,20). Patokan skor di S-P02 dapat dipakai untuk memeriksa skor di tabel bobot × skor. |
-| [P-P02](../03-ai-prompts/06-03-02-p-p02.qmd) | Solution Critic and Decision Support v0.2: AI mengkritik alternatif, menawarkan bobot untuk disetujui, memberi templat skor kosong, dan tidak memilih | Diuji Tim 12 pada 5 Desember 2026 dengan serah-terima P-P01 kasus ini: bobot ditawarkan dan dimintakan persetujuan, alternatif tidak dipilihkan. Catatan: akar penyebab no. 3 tidak masuk ringkasan agen, dan butir (e) belum teruji. |
+| [P-P02](../03-ai-prompts/06-03-02-p-p02.qmd) | Solution Critic and Decision Support v0.2: AI mengkritik alternatif, menawarkan bobot untuk disetujui, memberi templat skor kosong, dan tidak memilih | Diuji Tim 12 pada 5 Desember 2026 dengan serah-terima P-P01 kasus ini: bobot ditawarkan dan dimintakan persetujuan, alternatif tidak dipilihkan. Catatan: akar penyebab no. 3 tidak masuk ringkasan agen; butir (e) sudah diuji pada Lanjutan 1 di T1 (sumber: showcase-tim-12.md **[TODO – tautan]**). |
 | Uji Agent Package (U03–U04) | Dua mahasiswa di luar Tim 11 dan Tim 12 menjalankan Agent Package dari tahap P sampai L untuk masalah tenggat mereka sendiri | Pada kedua sesi, alternatif tambahan dari pengguna diberi skor sebelum didefinisikan. Hasil putaran nyata belum ada, sehingga belum dimasukkan ke tabel hasil per putaran. |
-| Review case | — | **[TODO – Tim 12]** periksa tahap Decide dan Learn; isi temuan di bagian review |
+| Review case | — | Davin Manuel Halim (Tim 12) mereview tahap Decide dan Learn pada 6 Desember 2026; temuan, tanggapan, dan revisi ada di bagian [Peer review](#peer-review-uji-pengguna-dan-refleksi). |
 
 ## Referensi
 
@@ -301,15 +313,28 @@ Bagian ini disediakan untuk Tim 12 (Akmal Nararya Hasan – K, Owen Reyhan Martu
 
 - **Peran AI:** membantu menyusun draf teks kasus, mencari literatur, menghitung tabel decision matrix dan uji sensitivitas, menyusun draf angka kasus ilustrasi R01–R03 dan putaran 1–2, serta merapikan tabelnya.
 - **Pengecekan manusia:** total bobot × skor dan uji sensitivitas dihitung ulang; angka lintas berkas (C-P01, K-P01, S-P01, P-P01, Learning Path, index) dicocokkan; referensi dibuka dan dicocokkan; skenario dipilih dan direvisi tim, termasuk mengganti skenario awal tentang layanan administrasi yang tidak sesuai kondisi kampus.
-- **Data yang tidak dibagikan:** kasus ilustrasi memakai kode R01–R03 dan penguji Tim 12 memakai kode U03–U04; tidak ada nama, data pribadi, atau NIM yang dipublikasikan. Nama mata kuliah disamarkan (MK-1 sampai MK-4).
+- **Data yang tidak dibagikan:** kasus ilustrasi memakai kode R01–R03 dan penguji Tim 12 memakai kode U03–U04; tidak ada nama, data pribadi, atau NIM yang dipublikasikan. Nama mata kuliah disamarkan (MK-1 sampai MK-3).
 - **Batasan:** R01–R03 dan hasil putaran 1–2 adalah kasus ilustrasi, dan skor decision matrix berupa penilaian tim, sehingga hasil putaran 2 bukan bukti lapangan.
 
 ## Peer review, uji pengguna, dan refleksi
 
-- **Reviewer dari tim lain:** **[TODO – Tim 12]** diisi setelah review Tim 12 di Pull Request artefak ini.
-- **Bukti uji:** **[TODO – Tim 11]** uji pengguna dari luar tim.
-- **Temuan dan revisi:** **[TODO – Tim 12]** diisi dari komentar review di Pull Request artefak ini.
+- **Reviewer dari tim lain:** Davin Manuel Halim (Tim 12) dan Rosianna (Tim 01), 6 Desember 2026, di PR #35.
+- **Bukti uji:** uji Agent Package oleh U03–U04 (Tim 12; sumber: showcase-tim-12.md **[TODO – tautan]**). Uji case oleh luar tim belum ada selain itu.
+- **Temuan dan revisi:**
+
+| No | Reviewer | Temuan | Tanggapan | Revisi |
+|---|---|---|---|---|
+| 1 | Davin | Sumber catatan uji P-P02 dan status butir (e) belum jelas | Setuju. | Menyebut uji Tim 12 dan menulis bahwa butir (e) sudah diuji pada Lanjutan 1 di T1 (bagian Evaluasi dan Kontribusi Tim 12). |
+| 2 | Davin | Rentang nama mata kuliah di Catatan penggunaan AI keliru (MK-1 sampai MK-4) | Setuju. | Diubah menjadi MK-1 sampai MK-3. |
+| 3 | Davin | Hasil uji U03–U04 belum diringkas di case | Setuju. | Menambah subbagian "Uji Agent Package oleh U03–U04". |
+| 4 | Davin | Tautan PR masih #NOMOR | Setuju. | Diganti PR #35. |
+| 5 | Rosianna | Uji pengguna dari luar tim masih TODO | Setuju. | Ditulis jujur bahwa uji case oleh luar tim belum ada selain U03–U04. |
+| 6 | Rosianna | Rasio putaran 2 memakai perkiraan terkoreksi, sedangkan target ≤ 1,2 dibuat untuk rasio mentah | Setuju. | Kolom "Tercapai?" diberi keterangan "Ya (rasio terkoreksi)". |
+| 7 | Rosianna | Temuan U03–U04 belum masuk tindak lanjut | Setuju. | Menambah butir 2 pada Tindak lanjut. |
+| 8 | Rosianna | Alasan skor yang paling menentukan belum dijelaskan | Setuju. | Menambah satu kalimat alasan (Dampak: A = 5, C = 2). |
+| 9 | Davin, Rosianna | Label "kasus ilustrasi" pada data R01–R03 | **[TODO – tanggapan setelah bukti data dikonfirmasi tim]** | **[TODO]** |
+
 - **Refleksi tim (draf Tim 11):**
   - *Mengganti skenario sejak awal.* Skenario pertama yang diusulkan adalah antrean layanan administrasi akademik, termasuk pengurusan FRS dan perwalian. Tim menolaknya karena tidak sesuai kondisi kampus kami, sehingga tidak realistis sebagai masalah, dan memakainya berisiko memuat klaim prosedur yang keliru. Skenario diganti menjadi tumpukan tenggat tugas besar, yang dialami hampir semua mahasiswa dan bisa dibahas tanpa merujuk prosedur kampus tertentu. Pelajarannya: problem framing berlaku juga untuk tim sendiri. Masalah yang dipilih harus nyata bagi pengguna, bukan sekadar mudah dijadikan contoh.
   - **[TODO – Tim 12]** tambahkan refleksi Tim 12 setelah review.
-- **Tautan PR/Issue:** [PR #NOMOR](https://github.com/azral1962/kipp-triune-academic-commons/pull/NOMOR).
+- **Tautan PR/Issue:** [PR #35](https://github.com/azral1962/kipp-triune-academic-commons/pull/35).
