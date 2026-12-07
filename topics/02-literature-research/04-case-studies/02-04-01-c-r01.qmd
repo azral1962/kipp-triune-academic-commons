@@ -481,7 +481,7 @@ Dokumen akhir menempatkan lima paper Tim 03 sebagai sumber bukti mengenai video 
 - **Bukti uji yang tersedia:** tiga wawancara kebutuhan Tim 04 (R1 sampai R3), dokumentasi Uji 1 sampai 3 dan dua baseline P-R01, matriks Kelompok A dengan lokasi bukti, serta uji berbasis skenario U01 sampai U03. Uji dengan mahasiswa di luar tim belum dilakukan.
 - **Hasil cek sumber:** Kelompok A diperiksa Kezia Josephine Manik pada 5 Desember 2026. Angka kunci Adel dan Alani serta Asai dkk. dicocokkan pada 7 Desember 2026. Pemeriksa kedua untuk kesepuluh paper belum ditetapkan.
 - **Temuan dan revisi:** versi integrasi mengganti wawancara simulasi dengan tiga wawancara Tim 04, memperluas korpus menjadi sepuluh paper dalam dua kelompok, menambahkan kolom lokasi bukti dan status PR, serta mengembalikan judul bagian wajib repositori. Masukan reviewer independen belum tersedia.
-- **Tautan PR/Issue:** K-R01 (#40 / Issue #43, menggantikan #10, ter-merge), P-R01 (#12, ter-merge), S-R01 (#13, ter-merge), C-R01 (#14, ter-merge), dan Learning Path 02 (#66 & #68, ter-merge). Dari sisi Tim 04, P-R02 (beserta draf K-R02) telah ter-merge melalui PR #67, sedangkan S-R02 masih menunggu pengajuan PR ke repositori pengampu.
+- **Tautan PR/Issue:** K-R01 (#40 / Issue #43, menggantikan #10, ter-merge), P-R01 (#12, ter-merge), S-R01 (#13, ter-merge), C-R01 (#14, ter-merge; tindak lanjut *second verification* & uji UR4 oleh Rulyansyah F.R. pada Issue #73 / PR #74), dan Learning Path 02 (#66 & #68, ter-merge). Dari sisi Tim 04, P-R02 (beserta draf K-R02) telah ter-merge melalui PR #67, sedangkan S-R02 telah diajukan melalui PR #69 (terbuka).
 
 **Refleksi kolektif seluruh anggota Tim 03 dan Tim 04:** belum diisi karena perlu disusun bersama setelah peer review dan uji pengguna selesai.
 
