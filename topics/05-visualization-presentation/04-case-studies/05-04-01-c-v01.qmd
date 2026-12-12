@@ -156,6 +156,17 @@ Panah berarti "menghasilkan" (dari data ke hasil ke kesimpulan). Diagram ini men
 
 Sumber data: Freeman dkk. (2014), PNAS, open access. Lisensi visual: dibuat Tim 09 untuk Triune Academic Commons. Status: v1.1 (angka terverifikasi manusia; kalimat Dasar Data dikoreksi 7 Desember 2026), bukan bukti faktual baru; semua angka berasal dari paper.
 
+### Cara membaca angka di infografik
+
+::: {.callout-note title="Ditambahkan 12 Desember 2026 setelah masukan pembaca di luar tim"}
+Empat istilah di infografik membingungkan pembaca awam (lihat Tabel jejak perbaikan no. 6). Penjelasannya:
+
+- **+0,47 SD.** SD (simpangan baku) menunjukkan seberapa menyebar nilai ujian dalam satu kelas. "+0,47 SD" berarti rata-rata nilai ujian di kelas active learning lebih tinggi hampir setengah dari sebaran itu dibandingkan kelas ceramah. Penulis memperkirakan kenaikan ini setara **sekitar 6%** nilai ujian. Angka 6% adalah perkiraan penulis, bukan hasil ukur, dan tidak boleh dihitung ulang dari SD.
+- **1,5× lebih mungkin gagal.** Mahasiswa di kelas ceramah 1,5 kali lebih mungkin gagal dibandingkan mahasiswa di kelas active learning. Angka *odds ratio* 1,95 di Tabel verifikasi adalah statistik asal yang dipakai penulis; untuk pembaca awam cukup memakai 1,5×. Keduanya bukan dua hasil yang berbeda.
+- **Turun 12 poin persen dan naik 55%.** Keduanya menggambarkan selisih yang sama dengan dua cara: tingkat gagal 33,8% (ceramah) dikurangi 21,8% (active learning) adalah **12 poin persen**; 33,8 dibagi 21,8 sekitar **1,55**, artinya tingkat gagal di kelas ceramah sekitar 55% lebih tinggi. Angka ini tidak bertentangan.
+- **Batasan.** Data berasal dari kelas STEM tingkat sarjana (225 studi dalam meta-analisis). Hasilnya tidak berarti active learning pasti lebih efektif di semua mata kuliah atau kondisi.
+:::
+
 ## Presentasi lima menit
 
 Presentasi 7 slide (alur TAIDA, naskah di catatan pembicara): [PPTX](../../../visuals/05-visualization-presentation/presentasi-freeman-v0.1.pptx) dan [PDF](../../../visuals/05-visualization-presentation/presentasi-freeman-v0.1.pdf).
@@ -228,13 +239,14 @@ Setiap angka di infografik harus muncul di tabel ini. Kolom "Dicek manusia" diis
 | 3 | v0.2 | Verifikasi manual seluruh 12 angka ke paper asli dan penyesuaian lokasi rujukan (angka 29.300 mahasiswa berada di Discussion) serta penyusunan layout final v1.0 di Canva | Pengecekan langsung ke naskah PMC4060654 (Abstract, Results, Discussion, Fig. 1–2) | Memperbarui lokasi rujukan angka #11 ke Discussion dan merapikan layout menjadi infografik v1.0 | Seluruh 12 angka dan 2 batasan studi terverifikasi akurat sebelum uji pembaca |
 | 4 | v1.0 | U02 awalnya mengira +0,47 SD dan "sekitar 6%" bermakna sama | Uji pembaca dan T4 oleh U02, 6 Desember 2026 | Infografik tidak diubah karena keduanya sudah diberi label berbeda dan U02 menjawab benar setelah membaca labelnya. Saran U02 dicatat untuk P-V01: minta pengguna mengklasifikasikan setiap angka dan larang konversi SD menjadi persen | Label "perkiraan penulis" terbukti perlu dipertahankan |
 | 5 | v1.0 | Kalimat "Besarnya efek berbeda secara signifikan antarbidang STEM" di bagian Dasar Data bertentangan dengan Results (tidak ada variasi signifikan antar disiplin). Kesalahan koreksi no. 1 muncul kembali saat layout ulang di Canva | Pengecekan ulang kalimat v1.0 oleh Azka dengan bantuan AI, 7 Desember 2026. Lima pertanyaan uji pembaca tidak menanyakan butir ini, jadi U01 dan U02 tidak menangkapnya | Diganti menjadi "Besar efek tidak berbeda signifikan antarbidang STEM" dan diunggah sebagai v1.1 (7 Desember 2026); kalimat dicocokkan ulang ke Results. Angka dan bagian lain tidak berubah | Klaim keliru tidak sampai ke pembaca berikutnya; pengecekan kalimat perlu diulang setiap kali layout diubah |
+| 6 | v1.1 | Pembaca di luar STEI bingung dengan istilah statistik: P01 (Teknik Industri 2025) belum paham arti +0,47 SD dan bingung ada dua angka 1,5× dan odds ratio 1,95; P02 (MG 2025) mengira "turun 12 poin persen" dan "naik 55%" bertentangan, dan menilai tulisan batasan terlalu kecil. Kebingungan soal SD juga dialami U02 (no. 4) | Respons tertulis P01 dan P02 lewat pesan, 12 Desember 2026, setelah diminta Azka membaca infografik v1.1 | Ditambahkan bagian *Cara membaca angka* di bawah infografik (12 Desember 2026). Gambar infografik v1.1 belum diubah; saran memperbesar tulisan informasi penting dan batasan dicatat untuk v1.2 | Pembaca yang membuka case ini mendapat penjelasan istilah dan batasan; infografik yang dibagikan tanpa halaman ini masih memuat istilah yang sama |
 
 ### Keterbatasan pengujian
 
 - Kasus ini memakai satu paper, jadi belum menunjukkan apakah alur yang sama berhasil untuk paper dengan data yang lebih rumit.
 - Draf infografik v0.1–v0.2 disusun dengan bantuan AI. Yang diuji adalah apakah **proses verifikasi** menangkap kesalahan, bukan kemampuan mendesain tanpa AI.
 - Lokasi angka dicatat per bagian paper (Abstract, Results, Discussion, Fig.), belum per halaman cetak.
-- Uji pembaca hanya melibatkan dua penguji dari prodi dan angkatan yang sama (STEI-K 2025), jadi hasilnya belum mewakili pembaca dari bidang lain.
+- Uji pembaca terstruktur (lima pertanyaan) hanya melibatkan dua penguji dari prodi dan angkatan yang sama (STEI-K 2025). Respons P01 dan P02 dari prodi lain (12 Desember 2026) berupa komentar bebas, bukan uji lima pertanyaan, sehingga cakupan pembaca dari bidang lain masih terbatas.
 - Gambar infografik yang dilampirkan Sarah berlabel Draf v0.2, sedangkan jawaban penguji menyebut "selisih 12 poin persen" yang hanya tertulis di v1.0. Versi yang dibaca penguji masih perlu dikonfirmasi Sarah. Keempat angka yang ditanyakan (33,8%, 21,8%, +0,47 SD, sekitar 6%) dan kedua batasan studi sama di kedua versi.
 - Pertanyaan uji pembaca tidak mencakup kalimat Dasar Data, sehingga kesalahan no. 5 di Tabel jejak perbaikan tidak tertangkap oleh uji.
 
