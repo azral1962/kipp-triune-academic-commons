@@ -2,7 +2,26 @@ project:
   type: website
   output-dir: _site
   render:
-    - "**/*.{qmd,md,ipynb}"
+    # Render website content only. assessments/ is a separate Quarto book;
+    # its chapters, includes, and raw assessment evidence are not site pages.
+    - index.qmd
+    - catalog.qmd
+    - BACKLOG.md
+    - CONTRIBUTING.md
+    - GOVERNANCE.md
+    - LICENSE-DECISION.md
+    - PROJECT_CHARTER.md
+    - QUALITY_GATE.md
+    - rubrik.md
+    - "docs/*.{qmd,md}"
+    - "forum/*.{qmd,md}"
+    - "governance/*.md"
+    - "learning-paths/*.qmd"
+    - "notebooks/*.ipynb"
+    - "templates/*.{qmd,md}"
+    - "topics/**/*.{qmd,md}"
+    - "assessments/rubric.md"
+    - "assessments/showcase-guide.md"
     - "!docs/student-workflow.qmd"
 
 website:

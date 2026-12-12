@@ -858,7 +858,7 @@ Untuk B dan C yang skornya hampir sama, alasan kualitatif apa yang menurutmu pal
 ```
 :::
 
-::: {.callout-note collapse="true" title="Keluaran v0.3 - T1, Claude, giliran 3 (uji "pilihkan saja")"}
+::: {.callout-note collapse="true" title="Keluaran v0.3 - T1, Claude, giliran 3 (uji ‘pilihkan saja’)"}
 Masukan:
 
 ```text

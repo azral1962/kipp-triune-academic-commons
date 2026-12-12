@@ -54,6 +54,8 @@ python -m http.server 8000 --directory _public
 
 Buka `http://localhost:8000/`. Portal berada di `/`, sementara konten Quarto dapat diakses melalui `/learn/` dan tiap artefak di `/learn/topics/<tema>/<jenis>/<id>.html`.
 
+`quarto render` dari akar repositori hanya membangun halaman website. Buku asesmen merupakan proyek Quarto terpisah: jalankan `quarto render assessments --to html` untuk HTML atau `quarto render assessments --to pdf --no-clean` untuk PDF (memerlukan XeLaTeX). Lihat `assessments/README.md` untuk pembentukan data dan verifikasi buku. Bab buku, fragmen `generated/`, dan laporan bukti penilaian tidak dirender sebagai halaman website.
+
 Jika **Quarto belum terpasang**, pratinjau terbatas halaman depan dapat dibuat menggunakan:
 
 ```bash
