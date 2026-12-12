@@ -1,0 +1,1696 @@
+{
+  "source_sha256": "980b5ccd1f6c1e344bb4ad3214f1f9c93f82944746b39cb301dd013121af98c7",
+  "rows": [
+    {
+      "nim": "18222009",
+      "name": "Daffa Ramadhan Elengi",
+      "scores": [
+        4,
+        4,
+        2,
+        4,
+        3,
+        3,
+        2,
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": 22,
+      "row": 8
+    },
+    {
+      "nim": "18225001",
+      "name": "Kezia Josephine Manik",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 56,
+      "row": 9
+    },
+    {
+      "nim": "18225003",
+      "name": "Erin Cherryl Angela",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 54,
+      "row": 10
+    },
+    {
+      "nim": "18225007",
+      "name": "Ammar Zharif Fakhrudin",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": 20,
+      "row": 11
+    },
+    {
+      "nim": "18225011",
+      "name": "Azka Atha'Us Salam",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        4,
+        2
+      ],
+      "total": 50,
+      "row": 12
+    },
+    {
+      "nim": "18225013",
+      "name": "Ahmad Ibrahim Alhakim",
+      "scores": [
+        4,
+        2,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        2,
+        2
+      ],
+      "total": 38,
+      "row": 13
+    },
+    {
+      "nim": "18225015",
+      "name": "Nathanael Louis Cahyono",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 56,
+      "row": 14
+    },
+    {
+      "nim": "18225017",
+      "name": "Muhammad Aquilla Arizqy",
+      "scores": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        3,
+        2,
+        3,
+        2,
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": 27,
+      "row": 15
+    },
+    {
+      "nim": "18225021",
+      "name": "Ihsan Fadhlih Akbar",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 56,
+      "row": 16
+    },
+    {
+      "nim": "18225025",
+      "name": "Rulyansyah Fajar Ramadhan",
+      "scores": [
+        2,
+        4,
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "total": 34,
+      "row": 17
+    },
+    {
+      "nim": "18225029",
+      "name": "Fakhri Athallah Dwi Andeo",
+      "scores": [
+        3,
+        4,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        2,
+        2,
+        4
+      ],
+      "total": 46,
+      "row": 18
+    },
+    {
+      "nim": "18225033",
+      "name": "Faiq Fadhlul Bahri",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        "BT",
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 52,
+      "row": 19
+    },
+    {
+      "nim": "18225035",
+      "name": "Akmal Nararya Hasan",
+      "scores": [
+        2,
+        4,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4
+      ],
+      "total": 48,
+      "row": 20
+    },
+    {
+      "nim": "18225039",
+      "name": "Obert Chandra",
+      "scores": [
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 52,
+      "row": 21
+    },
+    {
+      "nim": "18225041",
+      "name": "Azka Fathiyya Haryadi",
+      "scores": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "total": 29,
+      "row": 22
+    },
+    {
+      "nim": "18225043",
+      "name": "Muhammad Daffa Aprilianto",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 56,
+      "row": 23
+    },
+    {
+      "nim": "18225047",
+      "name": "Rijal Kholis Al-Ausath",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 56,
+      "row": 24
+    },
+    {
+      "nim": "18225049",
+      "name": "Cecilia Maura Ciptami P",
+      "scores": [
+        4,
+        3,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        "BT"
+      ],
+      "total": 36,
+      "row": 25
+    },
+    {
+      "nim": "18225051",
+      "name": "Jevon Cleverivello Aritonang",
+      "scores": [
+        4,
+        4,
+        2,
+        2,
+        2,
+        "BT",
+        "BT",
+        "BT",
+        2,
+        2,
+        2,
+        3,
+        2,
+        "BT"
+      ],
+      "total": 25,
+      "row": 26
+    },
+    {
+      "nim": "18225053",
+      "name": "Muhammad Razka Adhitya",
+      "scores": [
+        2,
+        3,
+        2,
+        2,
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": 9,
+      "row": 27
+    },
+    {
+      "nim": "18225055",
+      "name": "Dimas Nurizki Falah",
+      "scores": [
+        4,
+        4,
+        4,
+        "BT",
+        "BT",
+        4,
+        4,
+        4,
+        2,
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": 26,
+      "row": 28
+    },
+    {
+      "nim": "18225057",
+      "name": "Tio Christian Doly Silitonga",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        "BT"
+      ],
+      "total": 47,
+      "row": 29
+    },
+    {
+      "nim": "18225059",
+      "name": "Keisha Nazla Ananta Putri",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        2
+      ],
+      "total": 46,
+      "row": 30
+    },
+    {
+      "nim": "18225061",
+      "name": "Olsen Danilson Sitohang",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 56,
+      "row": 31
+    },
+    {
+      "nim": "18225063",
+      "name": "Eka Suci Ramadhani",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        "BT"
+      ],
+      "total": 51,
+      "row": 32
+    },
+    {
+      "nim": "18225065",
+      "name": "Sarah Christine R. Tambunan",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "total": 40,
+      "row": 33
+    },
+    {
+      "nim": "18225067",
+      "name": "Davin Manuel Halim",
+      "scores": [
+        4,
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "total": 36,
+      "row": 34
+    },
+    {
+      "nim": "18225069",
+      "name": "Winda Naila Nur Aisyah",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        4
+      ],
+      "total": 52,
+      "row": 35
+    },
+    {
+      "nim": "18225071",
+      "name": "Michelle Nataneilla",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2
+      ],
+      "total": 54,
+      "row": 36
+    },
+    {
+      "nim": "18225075",
+      "name": "Davindra Rasya Nugroho",
+      "scores": [
+        3,
+        3,
+        3,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "total": 34,
+      "row": 37
+    },
+    {
+      "nim": "18225077",
+      "name": "Aqila Zahra Athaya",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        4,
+        2
+      ],
+      "total": 44,
+      "row": 38
+    },
+    {
+      "nim": "18225081",
+      "name": "Owen Reyhan Martua Pasaribu",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        4,
+        2,
+        2,
+        2
+      ],
+      "total": 30,
+      "row": 39
+    },
+    {
+      "nim": "18225085",
+      "name": "Muhammad Faisal Ramadhan",
+      "scores": [
+        3,
+        3,
+        2,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        "BT"
+      ],
+      "total": 42,
+      "row": 40
+    },
+    {
+      "nim": "18225087",
+      "name": "Muhammad Nabil Aizar Ramadhan",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 52,
+      "row": 41
+    },
+    {
+      "nim": "18225091",
+      "name": "Muhammad Orkhan",
+      "scores": [
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        4
+      ],
+      "total": 35,
+      "row": 42
+    },
+    {
+      "nim": "18225093",
+      "name": "Agastya Tristan Dhaniswara",
+      "scores": [
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        3,
+        4,
+        2
+      ],
+      "total": 45,
+      "row": 43
+    },
+    {
+      "nim": "18225095",
+      "name": "Tirta Wening Putri Harsono",
+      "scores": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        4,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 42,
+      "row": 44
+    },
+    {
+      "nim": "18225097",
+      "name": "Fayza Kamilia",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 50,
+      "row": 45
+    },
+    {
+      "nim": "18225099",
+      "name": "Lana Dzakira Cahyadi",
+      "scores": [
+        2,
+        2,
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": 4,
+      "row": 46
+    },
+    {
+      "nim": "18225101",
+      "name": "Natasha Aurellia",
+      "scores": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        2,
+        2,
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": 23,
+      "row": 47
+    },
+    {
+      "nim": "18225103",
+      "name": "Muhammad Rizqi Azhar",
+      "scores": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        4,
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "total": 36,
+      "row": 48
+    },
+    {
+      "nim": "18225107",
+      "name": "Muhammad Kafka Ghaisan Yusuf",
+      "scores": [
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        2,
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "total": 40,
+      "row": 49
+    },
+    {
+      "nim": "18225113",
+      "name": "Naufal Rasya",
+      "scores": [
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        "BT",
+        2,
+        2,
+        2
+      ],
+      "total": 30,
+      "row": 50
+    },
+    {
+      "nim": "18225117",
+      "name": "Omerio Orlando Manalu",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 56,
+      "row": 51
+    },
+    {
+      "nim": "07381119",
+      "name": "Ali Baba",
+      "scores": [
+        2,
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        3,
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": 5,
+      "row": 52
+    },
+    {
+      "nim": "73811190",
+      "name": "Armein Z. R. Langi",
+      "scores": [
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": "BT",
+      "row": 53
+    },
+    {
+      "nim": "18222041",
+      "name": "Kezia Caren Cahyadi",
+      "scores": [
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": "BT",
+      "row": 54
+    },
+    {
+      "nim": "18223103",
+      "name": "Muhammad Dhafin Faidhulhaq",
+      "scores": [
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": "BT",
+      "row": 55
+    },
+    {
+      "nim": "18225005",
+      "name": "Virdhi Yastana Buma",
+      "scores": [
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": "BT",
+      "row": 56
+    },
+    {
+      "nim": "18225019",
+      "name": "Fathir Mulya Gibran",
+      "scores": [
+        4,
+        4,
+        4,
+        3,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "total": 37,
+      "row": 57
+    },
+    {
+      "nim": "18225023",
+      "name": "Maximillian Jose Andreas A",
+      "scores": [
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "total": 36,
+      "row": 58
+    },
+    {
+      "nim": "18225027",
+      "name": "Pelangi Putri Sanyoto",
+      "scores": [
+        4,
+        2,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        2,
+        2,
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": 28,
+      "row": 59
+    },
+    {
+      "nim": "18225037",
+      "name": "Ragawa Bhramastya Aquila S",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 56,
+      "row": 60
+    },
+    {
+      "nim": "18225045",
+      "name": "Tristan Anthony Wijaya",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 56,
+      "row": 61
+    },
+    {
+      "nim": "18225073",
+      "name": "Sabrina Aurelyn Sibarani",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "total": 40,
+      "row": 62
+    },
+    {
+      "nim": "18225079",
+      "name": "Grasella",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        3,
+        2
+      ],
+      "total": 51,
+      "row": 63
+    },
+    {
+      "nim": "18225083",
+      "name": "Rosianna Maria Aviv Silalahi",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 56,
+      "row": 64
+    },
+    {
+      "nim": "18225089",
+      "name": "Ariya Nanda Harimawan",
+      "scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        "BT"
+      ],
+      "total": 26,
+      "row": 65
+    },
+    {
+      "nim": "18225105",
+      "name": "Athaillah Akmalu Ramadhan",
+      "scores": [
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": "BT",
+      "row": 66
+    },
+    {
+      "nim": "18225109",
+      "name": "Banu Agil Triyanto",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 52,
+      "row": 67
+    },
+    {
+      "nim": "18225115",
+      "name": "Muhammad Rafi Fadillah",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 56,
+      "row": 68
+    },
+    {
+      "nim": "18225119",
+      "name": "Mouristio R. A. K. L. Praing",
+      "scores": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "total": 49,
+      "row": 69
+    },
+    {
+      "nim": "18225123",
+      "name": "Leroy Keane Muhammad Del Oro A",
+      "scores": [
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": "BT",
+      "row": 70
+    },
+    {
+      "nim": "18225121",
+      "name": "Farrel Garuda Haryono",
+      "scores": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        4,
+        2,
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT",
+        "BT"
+      ],
+      "total": 17,
+      "row": 71
+    },
+    {
+      "nim": "18225111",
+      "name": "Putu Nasya Adfarizka Winarta",
+      "scores": [
+        4,
+        3,
+        2,
+        3,
+        4,
+        3,
+        3,
+        4,
+        2,
+        4,
+        4,
+        2,
+        4,
+        4
+      ],
+      "total": 46,
+      "row": 72
+    }
+  ],
+  "changes": [
+    {
+      "nim": "18225003",
+      "name": "Erin Cherryl Angela",
+      "week": "A09",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "nim": "18225003",
+      "name": "Erin Cherryl Angela",
+      "week": "A12",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "nim": "18225011",
+      "name": "Azka Atha'Us Salam",
+      "week": "A10",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "nim": "18225059",
+      "name": "Keisha Nazla Ananta Putri",
+      "week": "A14",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "nim": "18225087",
+      "name": "Muhammad Nabil Aizar Ramadhan",
+      "week": "A09",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "nim": "18225091",
+      "name": "Muhammad Orkhan",
+      "week": "A01",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "nim": "18225091",
+      "name": "Muhammad Orkhan",
+      "week": "A06",
+      "before": 3,
+      "after": 2
+    },
+    {
+      "nim": "18225091",
+      "name": "Muhammad Orkhan",
+      "week": "A11",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "nim": "18225091",
+      "name": "Muhammad Orkhan",
+      "week": "A12",
+      "before": 3,
+      "after": 2
+    },
+    {
+      "nim": "18225095",
+      "name": "Tirta Wening Putri Harsono",
+      "week": "A05",
+      "before": 3,
+      "after": 2
+    },
+    {
+      "nim": "18225095",
+      "name": "Tirta Wening Putri Harsono",
+      "week": "A06",
+      "before": "BT",
+      "after": 3
+    },
+    {
+      "nim": "18225095",
+      "name": "Tirta Wening Putri Harsono",
+      "week": "A07",
+      "before": "BT",
+      "after": 4
+    },
+    {
+      "nim": "18225095",
+      "name": "Tirta Wening Putri Harsono",
+      "week": "A09",
+      "before": "BT",
+      "after": 2
+    },
+    {
+      "nim": "18225095",
+      "name": "Tirta Wening Putri Harsono",
+      "week": "A10",
+      "before": "BT",
+      "after": 2
+    },
+    {
+      "nim": "18225095",
+      "name": "Tirta Wening Putri Harsono",
+      "week": "A11",
+      "before": "BT",
+      "after": 3
+    },
+    {
+      "nim": "18225095",
+      "name": "Tirta Wening Putri Harsono",
+      "week": "A12",
+      "before": "BT",
+      "after": 4
+    },
+    {
+      "nim": "18225095",
+      "name": "Tirta Wening Putri Harsono",
+      "week": "A13",
+      "before": "BT",
+      "after": 4
+    },
+    {
+      "nim": "18225095",
+      "name": "Tirta Wening Putri Harsono",
+      "week": "A14",
+      "before": "BT",
+      "after": 4
+    },
+    {
+      "nim": "18225095",
+      "name": "Tirta Wening Putri Harsono",
+      "week": "A15",
+      "before": "BT",
+      "after": 4
+    },
+    {
+      "nim": "18225103",
+      "name": "Muhammad Rizqi Azhar",
+      "week": "A06",
+      "before": "BT",
+      "after": 4
+    },
+    {
+      "nim": "18225103",
+      "name": "Muhammad Rizqi Azhar",
+      "week": "A07",
+      "before": "BT",
+      "after": 2
+    },
+    {
+      "nim": "18225103",
+      "name": "Muhammad Rizqi Azhar",
+      "week": "A09",
+      "before": "BT",
+      "after": 4
+    },
+    {
+      "nim": "18225103",
+      "name": "Muhammad Rizqi Azhar",
+      "week": "A10",
+      "before": "BT",
+      "after": 2
+    },
+    {
+      "nim": "18225103",
+      "name": "Muhammad Rizqi Azhar",
+      "week": "A11",
+      "before": "BT",
+      "after": 2
+    },
+    {
+      "nim": "18225103",
+      "name": "Muhammad Rizqi Azhar",
+      "week": "A12",
+      "before": "BT",
+      "after": 2
+    },
+    {
+      "nim": "18225103",
+      "name": "Muhammad Rizqi Azhar",
+      "week": "A13",
+      "before": "BT",
+      "after": 2
+    },
+    {
+      "nim": "18225103",
+      "name": "Muhammad Rizqi Azhar",
+      "week": "A14",
+      "before": "BT",
+      "after": 2
+    },
+    {
+      "nim": "18225103",
+      "name": "Muhammad Rizqi Azhar",
+      "week": "A15",
+      "before": "BT",
+      "after": 2
+    },
+    {
+      "nim": "18225019",
+      "name": "Fathir Mulya Gibran",
+      "week": "A06",
+      "before": 3,
+      "after": 2
+    },
+    {
+      "nim": "18225045",
+      "name": "Tristan Anthony Wijaya",
+      "week": "A03",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "nim": "18225045",
+      "name": "Tristan Anthony Wijaya",
+      "week": "A04",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "nim": "18225045",
+      "name": "Tristan Anthony Wijaya",
+      "week": "A05",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "nim": "18225045",
+      "name": "Tristan Anthony Wijaya",
+      "week": "A15",
+      "before": "BT",
+      "after": 4
+    },
+    {
+      "nim": "18225079",
+      "name": "Grasella",
+      "week": "A09",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "nim": "18225079",
+      "name": "Grasella",
+      "week": "A11",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "nim": "18225079",
+      "name": "Grasella",
+      "week": "A12",
+      "before": 2,
+      "after": 4
+    },
+    {
+      "nim": "18225119",
+      "name": "Mouristio R. A. K. L. Praing",
+      "week": "A10",
+      "before": 2,
+      "after": 4
+    }
+  ]
+}

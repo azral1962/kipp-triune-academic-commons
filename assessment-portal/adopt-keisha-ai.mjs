@@ -20,7 +20,7 @@ for(let k=0;k<5;k++){
  const entry={sheet:'Sheet-3',cell:`O${r}`,url:a.url,label:`Buka laporan ${a.sesi}`},old=links.find(x=>x.sheet===entry.sheet&&x.cell===entry.cell);if(old)Object.assign(old,entry);else links.push(entry);
 }
 s.getRange(`O${main}`).values=[[d.decision_type?`12 Des 2026: ${d.decision_type}; makalah tetap BT. Lihat detail sesi dan audit adopsi.`:'12 Des 2026: lima skor usulan AI dalam laporan diadopsi dosen; makalah tetap BT. Lihat detail sesi dan audit adopsi.']];
-s.getRange('B82').values=[['Riwayat: pemeriksaan ulang 28 repo pada 11 Des 2026. Pada 12 Des, dosen mengadopsi skor AI Keisha dan Rijal serta penilaian ulang Ihsan, Olsen, Grasella, dan Maximillian. Jejak per dimensi, BT dan sumber tercatat di bawah.']];s.getRange('B82:P82').format.rowHeight=40;
+s.getRange('B82').values=[['Riwayat: pemeriksaan ulang dan adopsi dosen pada 11–12 Desember 2026. Nilai, BT, alasan per dimensi, dan versi sumber tercatat pada rincian setiap mahasiswa di bawah.']];s.getRange('B82:P82').format.rowHeight=40;
 wb.recalculate();
 const expected=d.sessions.map(x=>x.scores.every(v=>typeof v==='number')?x.scores.reduce((a,b)=>a+b,0):'BT');for(let k=0;k<5;k++){const n=s.getRange(`K${detail+k}`).values[0][0];if(n!==expected[k])throw Error('Score total mismatch');}
 if(s.getRange(`M${main}`).values[0][0]!=='BT')throw Error('Makalah must keep administrative UTS BT');

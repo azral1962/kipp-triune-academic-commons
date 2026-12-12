@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "date": "2026-12-12",
+  "sheets": [
+    "Sheet-1",
+    "Sheet-2",
+    "Sheet-3",
+    "Sheet-4"
+  ],
+  "CSV_rows_preserved": 65,
+  "numeric_CPMK": [
+    58,
+    52,
+    57,
+    60
+  ],
+  "final_grades": 49,
+  "BT_students": 14,
+  "letter_counts": {
+    "AB": 21,
+    "A": 12,
+    "BC": 4,
+    "B": 12,
+    "BT": 14
+  },
+  "native_links": 449,
+  "formula_errors": 0,
+  "four_CPMK_required_for_final": true,
+  "latest_change": {
+    "passed": true,
+    "nim": "18225045",
+    "source": "Usulan AI diadopsi dosen 12 Desember 2026",
+    "nilai_sesi": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "CPMK2_4": 4.0,
+    "CPMK4_UTS_4": 4.0,
+    "CPMK4_UTS_sesi_terukur": 4,
+    "CPMK4_semester_4": 3.66875,
+    "nilai_akhir": 92.37413194444444,
+    "huruf": "A",
+    "UTS_administratif": "BT — makalah belum bernilai",
+    "other_students_unchanged": true,
+    "weekly_and_UAS_unchanged": true,
+    "formula_errors": 0,
+    "letter_counts": {
+      "AB": 21,
+      "A": 12,
+      "BC": 4,
+      "B": 12,
+      "BT": 14
+    }
+  },
+  "full_reconciliation": "assessments/data/manifest.json; generated directly from current workbook with all 63 student calculations reconciled"
+}

@@ -24,6 +24,8 @@ ID=read(IDPATH)if IDPATH.exists()else None
 ODPATH=R/'assessment-uts/adopt-ai-18225061/adoption.json'
 OD=read(ODPATH)if ODPATH.exists()else None
 ADMAP={a['nim']:a for a in [AD,RD,ID,OD]if a}
+for adoption_path in sorted((R/'assessment-uts').glob('adopt-ai-*/adoption.json')):
+ a=read(adoption_path); ADMAP[a['nim']]=a
 snapshot_date=AD['date']if AD else'2026-12-11'
 rows=list(csv.DictReader((R/'peserta.csv').open(encoding='utf-8-sig',newline='')))
 numeric=lambda x:isinstance(x,(int,float))and not isinstance(x,bool)
@@ -104,6 +106,7 @@ if AD:inputs.append(ADPATH)
 if RD:inputs.append(RDPATH)
 if ID:inputs.append(IDPATH)
 if OD:inputs.append(ODPATH)
+inputs.extend(p for p in sorted((R/'assessment-uts').glob('adopt-ai-*/adoption.json')) if p not in inputs)
 manifest={'snapshot_date':snapshot_date,'timezone':'Asia/Jakarta','status':'Penilaian berbantuan AI; usulan AI Keisha dan Rijal serta penilaian ulang independen Ihsan serta Olsen diadopsi dosen 12 Desember 2026; kasus lain mengikuti status moderasi sebelumnya','workbook':'rekap-nilai-akhir-kipp.xlsx','source_files':[{'path':p.relative_to(R).as_posix(),'sha256':sha(p),'bytes':p.stat().st_size}for p in inputs],'reconciliation':{'passed':True,'students':63,'rows_preserved':65,'workbook_formula_errors':0,'all_student_results_reconciled':True,'source_workbooks_modified':False},'statistics':stats}
 write(DATA/'snapshot.json',json.dumps({'manifest':manifest,'records':records,'project_sources':list(source_by.values()),'artifacts':PROJECT['artifacts']},ensure_ascii=False,indent=2))
 write(DATA/'formulas.json',json.dumps(formulas,ensure_ascii=False,indent=2));write(DATA/'manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2))
@@ -233,6 +236,7 @@ Sesi2b paling kuat dalam perubahan pendekatan setelah usulan Elsa. Pada sesi2a, 
 '''+table(['Sesi','D1','D2','D3','D4','D5','D6','Nilai /100'],[[s['sesi']]+[fmt(x)for x in s['scores']]+[fmt(sum(s['scores'])/24*100)]for s in OD['sessions']])+f"\nCPMK2 **{fmt(ar['cpmk'][1]*25)}/100**; CPMK4 dari UTS **{fmt(ar['uts']['score4']*25)}/100**. CPMK4 semester = 50% UTS + 50% UAS = **{fmt(ar['cpmk'][3]*25)}/100**. Dengan CPMK1 dan CPMK3 masing-masing 100, nilai akhir **{fmt(ar['final100'])}/100 ({ar['letter']})**. Makalah serta nilai administratif UTS tetap BT. Bukti berupa simulasi tertulis. [Keputusan dan alasan per dimensi](../data/adopsi-ai-18225061.json).\n"
  include('adopsi-olsen',adoption.replace('{#sec-adopsi-olsen}','{#sec-adopsi-olsen-bab}').replace('(../data/','(data/'))
  t+='\n'+adoption
+t+='\n## Pemeriksaan ulang UTS-1 Tio — 12 Desember 2026\n\n'+('Tautan main yang diberikan dosen untuk NIM 18225057 diperiksa ulang. Blob `8f121bbce503` masih sama dengan pemeriksaan sebelumnya. Berkas berakhir di tengah baris Action pada tabel TAIDA; transkrip dialog diri, respons, revisi pesan, uji ulang dan refleksi yang dirujuk U001–U004 belum ditampilkan. Skor parsial **3, 2, 2, BT, BT, 2** dipertahankan. **CPMK2 dan nilai akhir tetap BT, bukan nol.** Ini adalah hasil pemeriksaan kelengkapan bukti, bukan pemberian skor nol. [Berkas yang diperiksa](https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UTS/hasil_1_18225057.qmd).\n')
 write(APP/'f-audit.qmd',t)
 
 include('manifest',table(['Sumber','Awal SHA256 (16 karakter)'],[[esc(x['path']).replace('/','/ '),f"`{x['sha256'][:16]}`"]for x in manifest['source_files']]))

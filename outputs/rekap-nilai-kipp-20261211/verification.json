@@ -1,60 +1,60 @@
 {
   "passed": true,
-  "date": "2026-12-12",
-  "sheets": [
-    "Sheet-1",
-    "Sheet-2",
-    "Sheet-3",
-    "Sheet-4"
-  ],
-  "CSV_rows_preserved": 65,
-  "numeric_CPMK": [
-    58,
-    52,
-    57,
-    60
-  ],
-  "final_grades": 49,
-  "BT_students": 14,
-  "letter_counts": {
-    "AB": 21,
-    "A": 11,
-    "BC": 4,
-    "B": 13,
-    "BT": 14
-  },
-  "native_links": 449,
+  "all_63_students_reconciled": true,
+  "only_six_students_updated": true,
+  "weekly_and_UAS_unchanged": true,
+  "book_unchanged": true,
+  "book_updated": false,
   "formula_errors": 0,
-  "four_CPMK_required_for_final": true,
-  "latest_change": {
-    "passed": true,
-    "nim": "18225023",
-    "source": "Usulan AI diadopsi dosen 12 Desember 2026",
-    "nilai_sesi": [
-      75.0,
-      75.0,
-      79.16666666666666,
-      75.0,
-      87.5
-    ],
-    "CPMK2_4": 3.0,
-    "CPMK4_UTS_4": 3.1666666666666665,
-    "CPMK4_UTS_sesi_terukur": 4,
-    "CPMK4_semester_4": 3.270833333333333,
-    "nilai_akhir": 75.99826388888889,
-    "huruf": "B",
-    "UTS_administratif": "BT — makalah belum bernilai",
-    "other_students_unchanged": true,
-    "weekly_and_UAS_unchanged": true,
-    "formula_errors": 0,
-    "letter_counts": {
-      "AB": 21,
-      "A": 11,
-      "BC": 4,
-      "B": 13,
-      "BT": 14
+  "native_links": 460,
+  "results": [
+    {
+      "nim": "18225013",
+      "nama": "Ahmad Ibrahim Alhakim",
+      "CPMK2_100": 87.5,
+      "CPMK4_100": 76.30208333333333,
+      "nilai_akhir": 74.28385416666666,
+      "huruf": "B"
+    },
+    {
+      "nim": "18225033",
+      "nama": "Faiq Fadhlul Bahri",
+      "CPMK2_100": 75.0,
+      "CPMK4_100": 71.875,
+      "nilai_akhir": 86.71875,
+      "huruf": "AB"
+    },
+    {
+      "nim": "18225057",
+      "nama": "Tio Christian Doly Silitonga",
+      "CPMK2_100": "BT",
+      "CPMK4_100": 75.88541666666666,
+      "nilai_akhir": "BT",
+      "huruf": "BT"
+    },
+    {
+      "nim": "18225065",
+      "nama": "Sarah Christine R. Tambunan",
+      "CPMK2_100": 75.0,
+      "CPMK4_100": 81.66666666666667,
+      "nilai_akhir": 79.44444444444446,
+      "huruf": "B"
+    },
+    {
+      "nim": "18225081",
+      "nama": "Owen Reyhan Martua Pasaribu",
+      "CPMK2_100": 95.83333333333334,
+      "CPMK4_100": 88.17708333333334,
+      "nilai_akhir": 92.87760416666667,
+      "huruf": "A"
+    },
+    {
+      "nim": "18225045",
+      "nama": "Tristan Anthony Wijaya",
+      "CPMK2_100": 100.0,
+      "CPMK4_100": 91.71875,
+      "nilai_akhir": 92.37413194444444,
+      "huruf": "A"
     }
-  },
-  "full_reconciliation": "Latest adoption independently reconciled against previous workbook; see assessment-uts/adopt-ai-18225023/verification.json. Book snapshot intentionally unchanged.",
-  "book_updated": false
+  ]
 }

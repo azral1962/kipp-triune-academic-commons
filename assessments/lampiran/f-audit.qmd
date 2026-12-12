@@ -124,11 +124,11 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UTS/hasil_1_18225013.qmd>) | `cd4200c32d44` |
-| uts-2a | BT | BT |
-| uts-2b | BT | BT |
-| uts-3a | BT | BT |
-| uts-3b | [Bukti](<https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UTS/hasil_3b.qmd>) | `cd4200c32d44` |
+| uts-1 | [Bukti](<https://github.com/Rawrwrwr/Hikumikum/blob/f965a87e717e6d79d832c5ea6527b989b840a61f/portfolio/UTS/hasil_1_18225013.qmd>) | `f965a87e717e` |
+| uts-2a | [Bukti](<https://github.com/Rawrwrwr/Hikumikum/blob/f965a87e717e6d79d832c5ea6527b989b840a61f/portfolio/UTS/hasil_2a_18225013.qmd>) | `f965a87e717e` |
+| uts-2b | [Bukti](<https://github.com/Rawrwrwr/Hikumikum/blob/f965a87e717e6d79d832c5ea6527b989b840a61f/portfolio/UTS/hasil_2b_18225013.qmd>) | `f965a87e717e` |
+| uts-3a | [Bukti](<https://github.com/Rawrwrwr/Hikumikum/blob/f965a87e717e6d79d832c5ea6527b989b840a61f/portfolio/UTS/hasil_3a_18225013.qmd>) | `f965a87e717e` |
+| uts-3b | [Bukti](<https://github.com/Rawrwrwr/Hikumikum/blob/f965a87e717e6d79d832c5ea6527b989b840a61f/portfolio/UTS/hasil_3b_18225013.qmd>) | `f965a87e717e` |
 | paper | [Bukti](<https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UAS/paper.qmd>) | `cd4200c32d44` |
 | slide | [Bukti](<https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UAS/slides.qmd>) | `cd4200c32d44` |
 
@@ -196,11 +196,11 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/811adb03cd9438a2015c182af73e71bb6ce00e6a/portfolio/UTS/hasil_1.qmd>) | `811adb03cd94` |
-| uts-2a | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/811adb03cd9438a2015c182af73e71bb6ce00e6a/portfolio/UTS/hasil_2a.qmd>) | `811adb03cd94` |
-| uts-2b | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/811adb03cd9438a2015c182af73e71bb6ce00e6a/portfolio/UTS/hasil_2b.qmd>) | `811adb03cd94` |
-| uts-3a | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/811adb03cd9438a2015c182af73e71bb6ce00e6a/portfolio/UTS/hasil_3a.qmd>) | `811adb03cd94` |
-| uts-3b | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/811adb03cd9438a2015c182af73e71bb6ce00e6a/portfolio/UTS/hasil_3b.qmd>) | `811adb03cd94` |
+| uts-1 | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_1.qmd>) | `097ffecd1aac` |
+| uts-2a | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_2a.qmd>) | `097ffecd1aac` |
+| uts-2b | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_2b.qmd>) | `097ffecd1aac` |
+| uts-3a | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_3a.qmd>) | `097ffecd1aac` |
+| uts-3b | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_3b.qmd>) | `097ffecd1aac` |
 | paper | BT | BT |
 | slide | BT | BT |
 
@@ -316,11 +316,11 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/YooFromLV/kipp-students/blob/b25c41c02f41d1107b264cdbf3a41f40f84c2f49/portfolio/UTS/hasil_1_18225057.qmd>) | `b25c41c02f41` |
-| uts-2a | BT | BT |
-| uts-2b | BT | BT |
-| uts-3a | BT | BT |
-| uts-3b | BT | BT |
+| uts-1 | [Bukti](<https://github.com/YooFromLV/kipp-students/blob/a46821497124ec6bdf907187c4d581bf96d10309/portfolio/UTS/hasil_1_18225057.qmd>) | `a46821497124` |
+| uts-2a | [Bukti](<https://github.com/YooFromLV/kipp-students/blob/a46821497124ec6bdf907187c4d581bf96d10309/portfolio/UTS/hasil_2a_18225057.qmd>) | `a46821497124` |
+| uts-2b | [Bukti](<https://github.com/YooFromLV/kipp-students/blob/a46821497124ec6bdf907187c4d581bf96d10309/portfolio/UTS/hasil_2b_18225057.qmd>) | `a46821497124` |
+| uts-3a | [Bukti](<https://github.com/YooFromLV/kipp-students/blob/a46821497124ec6bdf907187c4d581bf96d10309/portfolio/UTS/hasil_3a_18225057.qmd>) | `a46821497124` |
+| uts-3b | [Bukti](<https://github.com/YooFromLV/kipp-students/blob/a46821497124ec6bdf907187c4d581bf96d10309/portfolio/UTS/hasil_3b_18225057.qmd>) | `a46821497124` |
 | paper | [Bukti](<https://github.com/YooFromLV/kipp-students/blob/b25c41c02f41d1107b264cdbf3a41f40f84c2f49/portfolio/UAS/bukti/paper.qmd>) | `b25c41c02f41` |
 | slide | [Bukti](<https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/bukti/PPT.qmd>) | BT |
 
@@ -364,11 +364,11 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/course/UTS/hasil_1_18225065.qmd>) | `f2a2f22f503b` |
-| uts-2a | BT | BT |
-| uts-2b | BT | BT |
-| uts-3a | BT | BT |
-| uts-3b | BT | BT |
+| uts-1 | [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UTS/hasil_1_18225065.qmd>) | `f2a2f22f503b` |
+| uts-2a | [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UTS/hasil_2a__18225065.qmd>) | `f2a2f22f503b` |
+| uts-2b | [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UTS/hasil_2b_18225065.qmd>) | `f2a2f22f503b` |
+| uts-3a | [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UTS/hasil_3a_18225065.qmd>) | `f2a2f22f503b` |
+| uts-3b | [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UTS/hasil_3b_18225065.qmd>) | `f2a2f22f503b` |
 | paper | [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UAS/paper.qmd>) | `f2a2f22f503b` |
 | slide | BT | BT |
 
@@ -436,11 +436,11 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UTS/hasil_1.qmd>) | `a20e2a0ba8a4` |
-| uts-2a | [Bukti](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UTS/hasil_2a.qmd>) | `a20e2a0ba8a4` |
-| uts-2b | [Bukti](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UTS/hasil_2b.qmd>) | `a20e2a0ba8a4` |
-| uts-3a | [Bukti](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UTS/hasil_3a.qmd>) | `a20e2a0ba8a4` |
-| uts-3b | [Bukti](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UTS/hasil_3b.qmd>) | `a20e2a0ba8a4` |
+| uts-1 | [Bukti](<https://github.com/Owen2907/kipp-students/blob/b484271cc987342612e64f69278216aa767e91e6/portfolio/UTS/hasil_1.qmd>) | `b484271cc987` |
+| uts-2a | [Bukti](<https://github.com/Owen2907/kipp-students/blob/b484271cc987342612e64f69278216aa767e91e6/portfolio/UTS/hasil_2a.qmd>) | `b484271cc987` |
+| uts-2b | [Bukti](<https://github.com/Owen2907/kipp-students/blob/b484271cc987342612e64f69278216aa767e91e6/portfolio/UTS/hasil_2b.qmd>) | `b484271cc987` |
+| uts-3a | [Bukti](<https://github.com/Owen2907/kipp-students/blob/b484271cc987342612e64f69278216aa767e91e6/portfolio/UTS/hasil_3a.qmd>) | `b484271cc987` |
+| uts-3b | [Bukti](<https://github.com/Owen2907/kipp-students/blob/b484271cc987342612e64f69278216aa767e91e6/portfolio/UTS/hasil_3b.qmd>) | `b484271cc987` |
 | paper | [Bukti](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UAS/paper-taida-s-p02.qmd>) | `a20e2a0ba8a4` |
 | slide | [Bukti](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UAS/slide-s-p02.qmd>) | `a20e2a0ba8a4` |
 
@@ -640,11 +640,11 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UTS/hasil_1_18225023.qmd>) | `17740f4e73f7` |
-| uts-2a | BT | BT |
-| uts-2b | BT | BT |
-| uts-3a | BT | BT |
-| uts-3b | BT | BT |
+| uts-1 | [Bukti](<https://github.com/ilovecomputer-python/kipp-students/blob/9c69093747b54553693906e930a81c9b0461de62/portfolio/UTS/hasil_1_18225023.qmd>) | `9c69093747b5` |
+| uts-2a | [Bukti](<https://github.com/ilovecomputer-python/kipp-students/blob/9c69093747b54553693906e930a81c9b0461de62/portfolio/UTS/hasil_2a_18225023.qmd>) | `9c69093747b5` |
+| uts-2b | [Bukti](<https://github.com/ilovecomputer-python/kipp-students/blob/9c69093747b54553693906e930a81c9b0461de62/portfolio/UTS/hasil_2b_18225023.qmd>) | `9c69093747b5` |
+| uts-3a | [Bukti](<https://github.com/ilovecomputer-python/kipp-students/blob/9c69093747b54553693906e930a81c9b0461de62/portfolio/UTS/hasil_3a_18225023.qmd>) | `9c69093747b5` |
+| uts-3b | [Bukti](<https://github.com/ilovecomputer-python/kipp-students/blob/9c69093747b54553693906e930a81c9b0461de62/portfolio/UTS/hasil_3b_18225023.qmd>) | `9c69093747b5` |
 | paper | [Bukti](<https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UAS/paper.qmd>) | `17740f4e73f7` |
 | slide | [Bukti](<https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UAS/slides.qmd>) | `17740f4e73f7` |
 
@@ -676,11 +676,11 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UTS/hasil_1.qmd>) | `6d4e5e756f0e` |
-| uts-2a | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UTS/hasil_2a.qmd>) | `6d4e5e756f0e` |
-| uts-2b | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UTS/hasil_2b.qmd>) | `6d4e5e756f0e` |
-| uts-3a | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UTS/hasil_3a.qmd>) | `6d4e5e756f0e` |
-| uts-3b | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UTS/hasil_3b.qmd>) | `6d4e5e756f0e` |
+| uts-1 | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/0c30b62705850c33d35ec464bc87bd9d95eedfd1/portfolio/UTS/hasil_1.qmd>) | `0c30b6270585` |
+| uts-2a | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/0c30b62705850c33d35ec464bc87bd9d95eedfd1/portfolio/UTS/hasil_2a.qmd>) | `0c30b6270585` |
+| uts-2b | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/0c30b62705850c33d35ec464bc87bd9d95eedfd1/portfolio/UTS/hasil_2b.qmd>) | `0c30b6270585` |
+| uts-3a | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/0c30b62705850c33d35ec464bc87bd9d95eedfd1/portfolio/UTS/hasil_3a.qmd>) | `0c30b6270585` |
+| uts-3b | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/0c30b62705850c33d35ec464bc87bd9d95eedfd1/portfolio/UTS/hasil_3b.qmd>) | `0c30b6270585` |
 | paper | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UAS/bukti/paper/paper-pesan-taida.qmd>) | `6d4e5e756f0e` |
 | slide | [Bukti](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UAS/bukti/slide/slide-pesan-taida.qmd>) | `6d4e5e756f0e` |
 
@@ -700,11 +700,11 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/grasella07/kipp-students/blob/de2785d55c84a6a94b3a5e1bbe3052339f015b6f/portfolio/UTS/hasil_1_18225079.qmd>) | `de2785d55c84` |
-| uts-2a | BT | BT |
-| uts-2b | BT | BT |
-| uts-3a | BT | BT |
-| uts-3b | BT | BT |
+| uts-1 | [Bukti](<https://github.com/grasella07/kipp-students/blob/5030cf9735473d69f3cf463998a7624474fac3cc/portfolio/UTS/hasil_1_18225079.qmd>) | `5030cf973547` |
+| uts-2a | [Bukti](<https://github.com/grasella07/kipp-students/blob/5030cf9735473d69f3cf463998a7624474fac3cc/portfolio/UTS/hasil_2a_18225079.qmd>) | `5030cf973547` |
+| uts-2b | [Bukti](<https://github.com/grasella07/kipp-students/blob/5030cf9735473d69f3cf463998a7624474fac3cc/portfolio/UTS/hasil_2b_18225079.qmd>) | `5030cf973547` |
+| uts-3a | [Bukti](<https://github.com/grasella07/kipp-students/blob/5030cf9735473d69f3cf463998a7624474fac3cc/portfolio/UTS/hasil_3a_18225079.qmd>) | `5030cf973547` |
+| uts-3b | [Bukti](<https://github.com/grasella07/kipp-students/blob/5030cf9735473d69f3cf463998a7624474fac3cc/portfolio/UTS/hasil_3b_18225079.qmd>) | `5030cf973547` |
 | paper | [Bukti](<https://github.com/grasella07/kipp-students/blob/de2785d55c84a6a94b3a5e1bbe3052339f015b6f/portfolio/UAS/paper-taida-kontribusi.qmd>) | `de2785d55c84` |
 | slide | [Bukti](<https://github.com/grasella07/kipp-students/blob/de2785d55c84a6a94b3a5e1bbe3052339f015b6f/portfolio/UAS/slides-taida-kontribusi.qmd>) | `de2785d55c84` |
 
@@ -938,3 +938,7 @@ Sesi2b paling kuat dalam perubahan pendekatan setelah usulan Elsa. Pada sesi2a, 
 | uts-3b | 3 | 3 | 3 | 2 | 3 | 2 | 66,67 |
 
 CPMK2 **70,83/100**; CPMK4 dari UTS **67,71/100**. CPMK4 semester = 50% UTS + 50% UAS = **78,07/100**. Dengan CPMK1 dan CPMK3 masing-masing 100, nilai akhir **87,23/100 (AB)**. Makalah serta nilai administratif UTS tetap BT. Bukti berupa simulasi tertulis. [Keputusan dan alasan per dimensi](../data/adopsi-ai-18225061.json).
+
+## Pemeriksaan ulang UTS-1 Tio — 12 Desember 2026
+
+Tautan main yang diberikan dosen untuk NIM 18225057 diperiksa ulang. Blob `8f121bbce503` masih sama dengan pemeriksaan sebelumnya. Berkas berakhir di tengah baris Action pada tabel TAIDA; transkrip dialog diri, respons, revisi pesan, uji ulang dan refleksi yang dirujuk U001–U004 belum ditampilkan. Skor parsial **3, 2, 2, BT, BT, 2** dipertahankan. **CPMK2 dan nilai akhir tetap BT, bukan nol.** Ini adalah hasil pemeriksaan kelengkapan bukti, bukan pemberian skor nol. [Berkas yang diperiksa](https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UTS/hasil_1_18225057.qmd).

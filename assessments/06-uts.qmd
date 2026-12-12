@@ -44,6 +44,12 @@ Jejak per mahasiswa terdapat pada @sec-audit; enam skor, URL versi bukti dan ala
 
 ## Nilai administratif UTS
 
+### Pemeriksaan ulang Tio (18225057), 12 Desember 2026
+
+Tautan UTS-1 yang diberikan dosen diperiksa ulang. Blob `8f121bbce503` masih sama: berkas berakhir di tengah baris Action pada tabel TAIDA. Rujukan U001–U004 belum disertai transkrip dialog diri, respons, revisi pesan, uji ulang dan refleksi. Skor parsial sebelumnya **3, 2, 2, BT, BT, 2** dipertahankan. **CPMK2 serta nilai akhir tetap BT, bukan nol.** Empat sesi profesional tidak diubah. [Berkas UTS-1](https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UTS/hasil_1_18225057.qmd).
+
+### Kelengkapan komponen wajib
+
 Nilai administratif menggunakan **10% makalah + 18% untuk masing-masing lima sesi**, semua dalam /100. Nilai ini memerlukan semua komponen wajib. Snapshot belum memuat nilai resmi makalah, sehingga nilai administratif tetap BT, termasuk ketika beberapa kontribusi CPMK sudah dapat dihitung. Tautan makalah disertakan tanpa mengarang nilainya.
 
 Nilai administratif tersebut tidak dihitung ulang sebagai komponen tambahan nilai akhir semester yang sudah berbasis empat CPMK. Dua jalur ini dipisahkan agar bukti yang sama tidak mendapat bobot ganda.

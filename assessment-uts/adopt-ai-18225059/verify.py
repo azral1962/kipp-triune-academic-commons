@@ -25,15 +25,15 @@ for i,s in enumerate(d['sessions']):
  assert f['Sheet-3'].cell(rr,15).hyperlink.target==s['url']
 assert w['Sheet-3'][f'M{main}'].value=='BT'
 for c in ['F','H']:assert same(w['Sheet-1'][f'{c}{main}'].value,old['Sheet-1'][f'{c}{main}'].value)
-c2=sum(d['sessions'][0]['scores'])/6
+c2=sum(d['sessions'][0]['scores'])/6 if all(isinstance(x,(int,float))for x in d['sessions'][0]['scores'])else'BT'
 assert same(w['Sheet-1'][f'G{main}'].value,c2)
 available=[sum(s['scores'])/6 for s in d['sessions'][1:]if all(isinstance(x,(int,float))for x in s['scores'])]
 uts4=sum(available)/len(available)
 c4=(uts4+w['Sheet-4'][f'P{main}'].value)/2
 assert same(w['Sheet-1'][f'I{main}'].value,c4)
-expected=(w['Sheet-1'][f'F{main}'].value+c2+w['Sheet-1'][f'H{main}'].value+c4)/4*25
+expected=(w['Sheet-1'][f'F{main}'].value+c2+w['Sheet-1'][f'H{main}'].value+c4)/4*25 if isinstance(c2,(int,float))else'BT'
 assert same(w['Sheet-1'][f'L{main}'].value,expected)
-letter=next(s for cut,s in [(90,'A'),(80,'AB'),(70,'B'),(60,'BC'),(50,'C'),(40,'D'),(0,'E')]if expected>=cut)
+letter=next(s for cut,s in [(90,'A'),(80,'AB'),(70,'B'),(60,'BC'),(50,'C'),(40,'D'),(0,'E')]if expected>=cut)if isinstance(expected,(int,float))else'BT'
 assert w['Sheet-1'][f'M{main}'].value==letter
 errors=[(s.title,c.coordinate,c.value)for s in w for row in s for c in row if c.data_type=='e'];assert not errors
 counts=collections.Counter(w['Sheet-1'].cell(r,13).value for r in range(8,73)if w['Sheet-1'].cell(r,5).value=='Mahasiswa')

@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "source_rows": 65,
+  "changed_scores": 37,
+  "students_changed": 11,
+  "numeric_CPMK1_CPMK3": [
+    58,
+    57
+  ],
+  "grade_counts": {
+    "AB": 19,
+    "A": 14,
+    "B": 13,
+    "BT": 14,
+    "BC": 3
+  },
+  "final_changes": [
+    {
+      "nim": "18225003",
+      "name": "Erin Cherryl Angela",
+      "before": 80,
+      "after": 82.77777777777777,
+      "grade": "AB"
+    },
+    {
+      "nim": "18225011",
+      "name": "Azka Atha'Us Salam",
+      "before": 88.74348958333333,
+      "after": 90.13237847222221,
+      "grade": "A"
+    },
+    {
+      "nim": "18225087",
+      "name": "Muhammad Nabil Aizar Ramadhan",
+      "before": 86.62326388888889,
+      "after": 88.01215277777777,
+      "grade": "AB"
+    },
+    {
+      "nim": "18225091",
+      "name": "Muhammad Orkhan",
+      "before": 70.90277777777779,
+      "after": 70.20833333333334,
+      "grade": "B"
+    },
+    {
+      "nim": "18225103",
+      "name": "Muhammad Rizqi Azhar",
+      "before": 76.23697916666667,
+      "after": 76.5842013888889,
+      "grade": "B"
+    },
+    {
+      "nim": "18225019",
+      "name": "Fathir Mulya Gibran",
+      "before": 82.53038194444444,
+      "after": 81.8359375,
+      "grade": "AB"
+    },
+    {
+      "nim": "18225045",
+      "name": "Tristan Anthony Wijaya",
+      "before": 92.37413194444444,
+      "after": 97.9296875,
+      "grade": "A"
+    },
+    {
+      "nim": "18225079",
+      "name": "Grasella",
+      "before": 85.63585069444444,
+      "after": 89.80251736111111,
+      "grade": "AB"
+    }
+  ],
+  "formula_errors": 0,
+  "UTS_UAS_preserved": true
+}
