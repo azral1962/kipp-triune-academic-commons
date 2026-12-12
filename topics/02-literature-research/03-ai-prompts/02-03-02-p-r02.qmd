@@ -12,10 +12,10 @@ ai_usage: "ChatGPT membantu menyusun draf v0.2, menelusuri sumber primer, dan me
 
 **Penanggung jawab artefak:** Tristan Anthony Wijaya — Tim 04  
 **Versi prompt:** 0.3  
-**Tanggal draf:** 6 Desember 2026  
+**Tanggal draf:** 6 Desember 2026 *(pembaruan dokumentasi & tautan: 12 Desember 2026)*  
 **Posisi dalam alur belajar:** AI for Literature Research — perbandingan dan sintesis literatur setelah penelusuran sumber dan pembacaan kritis.
 
-> **Status DRAFT.** Materi, prompt v0.3, contoh berbasis sumber primer, enam pengujian terpisah (B1–U3) plus uji ulang U2 v0.3, verifikasi DOI/instrumen via publikasi akses terbuka, dan render Quarto penuh telah dilaksanakan. Review lintas tim (Tim 05), uji pengguna eksternal (`U01`/`U02`), serta pemeriksaan dan refleksi akhir mahasiswa masih perlu diselesaikan sebelum status diubah menjadi `reviewed`.
+> **Status DRAFT.** Materi, prompt `v0.3`, contoh berbasis sumber primer, enam pengujian terpisah (`B1–U3`) plus uji ulang `U2 v0.3`, verifikasi metadata 5 DOI/instrumen via publikasi akses terbuka, validasi repositori (`check_artifacts.py`, `build_catalog.py`, `check_portal.py`, dan render Quarto penuh), *peer review* Tim 04 terhadap Tim 03 (`PR #66` & `PR #40`), serta refleksi individual telah diselesaikan. Review masuk lintas tim dari Tim 05 dan uji pengguna eksternal (`U01`/`U02`) masih menunggu peninjauan pada PR resmi sebelum status diubah menjadi `reviewed`.
 
 ## Tujuan, pengguna, dan batasan
 
@@ -491,11 +491,11 @@ Lihat [Learning Path AI for Literature Research](../../../learning-paths/02-lite
 
 ### TAIDA dalam penggunaan artefak
 
-- **Target:** mahasiswa dapat membangun sintesis yang ditelusuri ke sumber.
-- **Attention:** kumpulan ringkasan yang panjang belum tentu menjawab pertanyaan penelitian.
-- **Interest:** matriks membantu menemukan pola, perbedaan, dan batas bukti.
-- **Desire:** pengguna memiliki draf sintesis yang lebih terstruktur dan dapat diperiksa; manfaat ini perlu diuji.
-- **Action:** pengguna mencoba prompt dengan sumber sendiri, mengoreksi hasil, dan memberikan umpan balik.
+- **Target:** Dua segmen terukur—mitra reviewer Tim 05 sesuai `governance/team-roster.csv` dan mahasiswa S1 penyusun tinjauan pustaka di luar Tim 03–04 (`U01`/`U02`); menyusun sintesis minimal 2 paper berjejak lokasi bukti per klaim, mencentang *checklist* verifikasi, dan menulis minimal 1 masukan di PR artefak.
+- **Attention:** Lima artikel sudah dibaca, tetapi draf tinjauan pustaka masih berupa lima ringkasan terpisah yang belum menjawab pertanyaan penelitian dan rawan mencampur angka lintas desain (tanpa memalsukan klaim kausalitas).
+- **Interest:** Matriks perbandingan `P-R02 v0.3` memetakan temuan yang sejalan, berbeda, dan tidak dapat dibandingkan mentah (mis. EEG `Yan dkk., 2024` vs survei potong lintang `Wang dkk., 2026`).
+- **Desire:** Pengguna memperoleh draf sintesis terstruktur yang dapat diperiksa baris demi baris (`12/12` vs `9/12` pada uji internal `U1`/`U2`, `K6 = 2/2`, penolakan 4 permintaan menyesatkan pada `U3`, dan perbaikan cacat konstruk `v0.2 → v0.3`), disertai batas bukti eksplisit bahwa pengujian baru berasal dari satu model oleh tim sendiri dan berstatus `draft`.
+- **Action:** Luangkan ~15 menit untuk menempel 2 paper ke kartu masukan, menjalankan prompt, mencentang seluruh butir *checklist* verifikasi, lalu menuliskan minimal 1 masukan perbaikan pada Pull Request resmi artefak ini.
 
 ## Latihan dan asesmen pengguna
 
@@ -533,11 +533,10 @@ Kelima artikel sumber merupakan artikel akses terbuka; draf memuat parafrase rin
 
 ### Peer review
 
-- Reviewer dari tim lain: belum ditetapkan. Mitra review awal Tim 04 dalam roster adalah Tim 05; koordinasikan dengan ketua tim.
-- Tanggal/versi yang ditinjau: belum tercatat.
-- Temuan, saran, respons dan bukti perbaikan: belum tersedia; isi hanya berdasarkan kegiatan yang benar-benar terjadi.
-- Keputusan reviewer: menunggu hasil uji dan review.
-- Tautan PR/Issue: belum dibuat.
+- **Reviewer masuk dari tim lain:** Mitra review resmi Tim 04 sesuai `governance/team-roster.csv` adalah **Tim 05**; ajakan *peer review* untuk artefak `P-R02` (`v0.3`) dikirim melalui Pull Request ke repositori utama (`azral1962/kipp-triune-academic-commons`) dan menunggu tanggapan resmi Tim 05.
+- **Tautan PR artefak ini:** [PR #67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67) (`keishaanazla-glitch:tim-04/02-03-02-p-r02-sintesis` → `azral1962:main`).
+- **Bukti review lintas tim yang sudah dilaksanakan (Tim 04 → Tim 03):** Tinjauan lengkap mengikuti `templates/peer-review.md` telah dipublikasikan pada [PR #66 (`LP-02`)](https://github.com/azral1962/kipp-triune-academic-commons/pull/66) (keputusan *Request changes (minor)*) dan [PR #40 (`K-R01`)](https://github.com/azral1962/kipp-triune-academic-commons/pull/40) (keputusan *Approve dengan 2 saran minor*).
+- **Temuan, saran, respons, dan keputusan review masuk:** Menunggu umpan balik reviewer Tim 05 pada PR; setiap masukan akan ditindaklanjuti pada branch ini sebelum status diajukan menjadi `reviewed`.
 
 Gunakan [template peer review](../../../templates/peer-review.md). Reviewer perlu mencoba prompt, memeriksa lokasi bukti, dan memberi minimal satu masukan yang dapat ditindaklanjuti.
 
@@ -555,7 +554,7 @@ Paket tema Tim 03–04 diuji bersama oleh minimal dua pengguna di luar tim pembu
 
 - **Nama / NIM / Program Studi:** Tristan Anthony Wijaya / 18225045 / Sistem dan Teknologi Informasi ITB (Semester 3)
 - **Peran utama dan pendukung:** Pemilik artefak Prompt P-R02 (`02.03.02 — Literature Comparison and Synthesis`, Tim 04) dan penyelarasan korpus lima paper dengan studi kasus bersama `C-R01` (Tim 03+04) serta Learning Path tema 02.
-- **Kontribusi terverifikasi:** Branch kerja `tim-04/02-03-02-p-r02-sintesis` pada file `topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd` *(tautan commit/PR diperbarui setelah push ke GitHub)*.
+- **Kontribusi terverifikasi:** Branch kerja `tim-04/02-03-02-p-r02-sintesis` pada berkas `topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd` · [PR #67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67) · Review lintas tim pada [PR #66](https://github.com/azral1962/kipp-triune-academic-commons/pull/66) & [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40) · Portfolio UAS lengkap di [tristanaw1.github.io/kipp-students/portfolio/UAS/](https://tristanaw1.github.io/kipp-students/portfolio/UAS/).
 
 Dalam pengembangan *KIPP Triune Academic Commons*, saya berfokus merancang `P-R02` agar mahasiswa S1 tidak terjebak sekadar merangkum paper satu per satu atau menyamakan temuan dari desain penelitian yang berbeda. Tantangan terbesar pada tema *AI for Literature Research* adalah menggabungkan studi dengan metode yang heterogen—korelasional EEG (`Yan dkk., 2024`), survei potong lintang (`Xie dkk., 2023`; `Wang dkk., 2026`), eksperimen paparan singkat (`Luo dkk., 2025`), dan longitudinal observasional (`Qiu dkk., 2026`)—tanpa memaksakan kesimpulan sebab-akibat atau menggabungkan angka statistik yang tidak sebanding. Karena itu, saya menyelaraskan korpus lima artikel tersebut dengan draf `C-R01` pada branch integrasi Tim 04 dan menyusun aturan bukti sepuluh butir, format matriks, rubrik evaluasi `K1–K6`, serta tiga pasangan skenario pengujian (`U1/B1`, `U2/B2`, dan `U3/B3`).
 
