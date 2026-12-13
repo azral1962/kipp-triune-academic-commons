@@ -2,6 +2,8 @@
 
 **II2100 Komunikasi Interpersonal dan Publik | Pilot AI for Academic Work | 3 minggu | 60+ mahasiswa | 12 tim**
 
+[Asesmen](./assessments/index.qmd)
+
 Repositori ini merupakan **satu sumber utama** untuk portal proyek dan karya akademik mahasiswa. Tidak perlu mengubah salinan website terpisah. Perubahan artefak yang disetujui lewat Pull Request akan muncul pada website setelah GitHub Actions menjalankan publikasi.
 
 ## Struktur utama
