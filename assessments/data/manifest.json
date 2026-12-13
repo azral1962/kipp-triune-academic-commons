@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-12",
+  "snapshot_date": "2026-12-13",
   "timezone": "Asia/Jakarta",
-  "status": "Penilaian berbantuan AI; usulan AI Keisha dan Rijal serta penilaian ulang independen Ihsan serta Olsen diadopsi dosen 12 Desember 2026; kasus lain mengikuti status moderasi sebelumnya",
+  "status": "Snapshot 13 Desember 2026: skor mingguan terkini, pembaruan UAS tiga mahasiswa, dan penilaian ulang UTS tujuh mahasiswa telah diterapkan atas instruksi dosen. BT dipertahankan untuk bukti yang belum cukup.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "3b3cc129a067fa434239c914d6ce7263a4fbcfa63bfca9c2d4fd07b9a2c316cf",
-      "bytes": 191457
+      "sha256": "5456a5a6ac491d2f8cd5b80ef5fea9798a23cc0658b9da34b0a94f707cf8c354",
+      "bytes": 196066
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -31,8 +31,8 @@
     },
     {
       "path": "assessments/bahan/nilai-sementara.md",
-      "sha256": "980b5ccd1f6c1e344bb4ad3214f1f9c93f82944746b39cb301dd013121af98c7",
-      "bytes": 7870
+      "sha256": "c528d14b2ff6295a02c13c94ba82e896092b25da912306bc0ee7e9c7c8f1fa19",
+      "bytes": 7856
     },
     {
       "path": "assessment-uts/recheck-cpmk2/decisions.json",
@@ -118,6 +118,56 @@
       "path": "assessment-uts/adopt-ai-18225081/adoption.json",
       "sha256": "f3295811849a75e364b20f214e02b7853dc14794b664a74f5335520fba941da2",
       "bytes": 91319
+    },
+    {
+      "path": "assessment-taida/update-uas-20261213/18225017.json",
+      "sha256": "8c82d94a58197a260d5a10f0f762714c1edc3ed913ce4955cc87ad57c2021d0f",
+      "bytes": 73538
+    },
+    {
+      "path": "assessment-taida/update-uas-20261213/18225033.json",
+      "sha256": "0d86ecfa726e5e17920418659e8bf31b41f609873789093eecbef7bc7d6e03ce",
+      "bytes": 37175
+    },
+    {
+      "path": "assessment-taida/update-uas-20261213/18225091.json",
+      "sha256": "1516022e9cb0c959849874b6323000d7bdf7ae82c0da3f153b1e3febeb647db0",
+      "bytes": 37851
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225003.json",
+      "sha256": "eb4526be5c981d4a20bb3023432992353b8731322b7ace255777ec8aa638d11c",
+      "bytes": 312467
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225015.json",
+      "sha256": "05a9481d4574620997924ebf26762fd421c526a002e59e8d66001474f8910f9f",
+      "bytes": 96540
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225017.json",
+      "sha256": "78906c639aa58e01bc55eb03019e02a3fea920a68eabc62cb56642643c74316e",
+      "bytes": 129628
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225057.json",
+      "sha256": "ecaaeae85aa03b3dc730ea3279aa7b49d82c67a9af7020400df59adc45d19831",
+      "bytes": 106004
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225063.json",
+      "sha256": "928ac2735a2fd18cdcadcf318bfaaf4b3a5330cdaa668b8e8e1018c0a211d7d6",
+      "bytes": 213208
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225077.json",
+      "sha256": "8705c608a75e9fcf8b3b63319f2402f5fd31b071cbdddf6f1aff10c7acb238b2",
+      "bytes": 218657
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225091.json",
+      "sha256": "c7c9014f4aafa92bfe5b1050d6d3f8a363a8510cb2a5b52232b8912956aab14c",
+      "bytes": 188077
     }
   ],
   "reconciliation": {
@@ -132,37 +182,37 @@
     "peserta_csv": 65,
     "mahasiswa": 63,
     "nonmahasiswa": 2,
-    "nilai_akhir_lengkap": 49,
-    "BT_nilai_akhir": 14,
+    "nilai_akhir_lengkap": 50,
+    "BT_nilai_akhir": 13,
     "huruf": {
       "AB": 19,
-      "A": 14,
-      "B": 13,
-      "BT": 14,
-      "BC": 3
+      "A": 17,
+      "BT": 13,
+      "BC": 4,
+      "B": 10
     },
     "CPMK_numerik": [
       58,
-      52,
+      53,
       57,
       60
     ],
     "CPMK_BT": [
       5,
-      11,
+      10,
       6,
       3
     ],
     "pages_tercantum": 60,
     "UTS_admin_terukur": 0,
     "UTS_sesi_terukur": [
-      52,
+      53,
+      48,
       45,
-      41,
-      41,
-      38
+      45,
+      43
     ],
-    "UAS_TAIDA_terukur": 50,
+    "UAS_TAIDA_terukur": 51,
     "UAS_proyek_terukur": 55,
     "UAS_aspek_terukur": 57
   }

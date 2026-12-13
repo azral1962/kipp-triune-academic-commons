@@ -1,0 +1,35 @@
+[
+  {
+    "nim": "18225051",
+    "nama": "Jevon Cleverivello Aritonang",
+    "row": 26,
+    "cpmk2_4": 2.5,
+    "cpmk4_uts_4": 2.458333333333333,
+    "cpmk4_semester_4": 2.560416666666667,
+    "uas_existing_4": 2.6625,
+    "final100": 61.83593750000001,
+    "letter": "BC"
+  },
+  {
+    "nim": "18225037",
+    "nama": "Ragawa Bhramastya Aquila S",
+    "row": 60,
+    "cpmk2_4": 4,
+    "cpmk4_uts_4": 4,
+    "cpmk4_semester_4": 3.78125,
+    "uas_existing_4": 3.5625,
+    "final100": 98.6328125,
+    "letter": "A"
+  },
+  {
+    "nim": "18225097",
+    "nama": "Fayza Kamilia",
+    "row": 45,
+    "cpmk2_4": 3.8333333333333335,
+    "cpmk4_uts_4": 3.458333333333333,
+    "cpmk4_semester_4": 3.3947916666666664,
+    "uas_existing_4": 3.33125,
+    "final100": 95.17578125,
+    "letter": "A"
+  }
+]

@@ -42,9 +42,13 @@ Jejak per mahasiswa terdapat pada @sec-audit; enam skor, URL versi bukti dan ala
 
 {{< include generated/adopsi-olsen.qmd >}}
 
+{{< include generated/adopsi-tujuh-20261213.qmd >}}
+
 ## Nilai administratif UTS
 
 ### Pemeriksaan ulang Tio (18225057), 12 Desember 2026
+
+**Catatan historis:** keputusan berikut merekam pemeriksaan 12 Desember. Keputusan ini telah digantikan oleh penilaian versi lengkap dan adopsi 13 Desember yang dijelaskan di atas; CPMK2 Tio kini numerik.
 
 Tautan UTS-1 yang diberikan dosen diperiksa ulang. Blob `8f121bbce503` masih sama: berkas berakhir di tengah baris Action pada tabel TAIDA. Rujukan U001–U004 belum disertai transkrip dialog diri, respons, revisi pesan, uji ulang dan refleksi. Skor parsial sebelumnya **3, 2, 2, BT, BT, 2** dipertahankan. **CPMK2 serta nilai akhir tetap BT, bukan nol.** Empat sesi profesional tidak diubah. [Berkas UTS-1](https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UTS/hasil_1_18225057.qmd).
 

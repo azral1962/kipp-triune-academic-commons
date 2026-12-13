@@ -22,7 +22,9 @@ Bukti individual meliputi bagian karya yang teratribusi, komentar/review substan
 
 Lima kriteria tertulis menggunakan bobot 18,75%, 25%, 25%, 18,75%, 12,5%. Kriteria lisan/nonverbal dikecualikan sesuai ketetapan dosen bagi seluruh peserta. Jika salah satu kriteria tertulis belum terukur, skor proyek lengkap tetap BT; tidak dilakukan normalisasi tambahan per mahasiswa.
 
-## Batas interpretasi CPMK4
+{{< include generated/pembaruan-uas-20261213.qmd >}}
+
+## Cakupan bukti tertulis
 
 Rumusan resmi CPMK4 menuntut demonstrasi kemampuan berbicara di depan publik. Paper, slide dan interaksi tertulis memberi bukti tentang penyusunan pesan, penjelasan, penanganan keberatan dan akuntabilitas profesional. Bukti tersebut **belum mengukur suara, tempo, ekspresi, nonverbal atau tanya jawab lisan langsung**.
 

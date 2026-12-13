@@ -1,7 +1,9 @@
 import pathlib,json,re,hashlib,shutil,sys,math,collections,io
 from openpyxl import load_workbook
 R=pathlib.Path(__file__).resolve().parent.parent
-A=R/'assessment-portal/refresh-weekly-20261212'; A.mkdir(exist_ok=True)
+run_date=next((x.split('=',1)[1] for x in sys.argv if x.startswith('--date=')),'20261212')
+assert re.fullmatch(r'\d{8}',run_date)
+A=R/('assessment-portal/refresh-weekly-'+run_date); A.mkdir(exist_ok=True)
 F=R/'outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx'
 S=R/'assessments/bahan/nilai-sementara.md'
 weeks=['A01','A02','A03','A04','A05','A06','A07','A09','A10','A11','A12','A13','A14','A15']
@@ -29,7 +31,7 @@ if '--verify' not in sys.argv:
   for i,x in enumerate(d['scores']):
    old=s.cell(r,5+i).value
    if old!=x:changes.append({'nim':d['nim'],'name':d['name'],'week':weeks[i],'before':old,'after':x})
- data={'source_sha256':hashlib.sha256(S.read_bytes()).hexdigest(),'rows':ordered,'changes':changes}
+ data={'source_sha256':hashlib.sha256(S.read_bytes()).hexdigest(),'source_updated':next(x for x in S.read_text(encoding='utf-8').splitlines() if x.startswith('Diperbarui:')),'rows':ordered,'changes':changes}
  (A/'input.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
  print(json.dumps({'changed_scores':len(changes),'students_changed':len(set(x['nim'] for x in changes))}))
 else:

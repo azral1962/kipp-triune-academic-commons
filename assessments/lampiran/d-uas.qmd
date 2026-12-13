@@ -13,11 +13,11 @@ Angka di sini adalah aspek UAS yang berkontribusi pada CPMK4. Skor rancangan pes
 | 18225011 | 4 | 3,80 | 3,90 | 3,56 | 3,73 | 93,28 |
 | 18225013 | 3,60 | 3,40 | 3,50 | 3,12 | 3,31 | 82,81 |
 | 18225015 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
-| 18225017 | 3,60 | 3,40 | 3,50 | 3,12 | 3,31 | 82,81 |
+| 18225017 | 3,80 | 3,60 | 3,70 | 3,38 | 3,54 | 88,44 |
 | 18225021 | 3,60 | 3,60 | 3,60 | 3,12 | 3,36 | 84,06 |
 | 18225025 | BT | BT | BT | 3,38 | 3,38 | 84,38 |
 | 18225029 | 4 | 3,60 | 3,80 | 3 | 3,40 | 85 |
-| 18225033 | BT | BT | BT | 3,12 | 3,12 | 78,12 |
+| 18225033 | 3,40 | 3,80 | 3,60 | 3,12 | 3,36 | 84,06 |
 | 18225035 | 3,80 | 3,60 | 3,70 | 3,62 | 3,66 | 91,56 |
 | 18225039 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
 | 18225041 | 2,40 | 2,40 | 2,40 | BT | 2,40 | 60 |
@@ -40,7 +40,7 @@ Angka di sini adalah aspek UAS yang berkontribusi pada CPMK4. Skor rancangan pes
 | 18225081 | 4 | 3,80 | 3,90 | 3,38 | 3,64 | 90,94 |
 | 18225085 | BT | BT | BT | 3,25 | 3,25 | 81,25 |
 | 18225087 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
-| 18225091 | 3,80 | BT | 3,80 | 3 | 3,40 | 85 |
+| 18225091 | 4 | 4 | 4 | 3 | 3,50 | 87,50 |
 | 18225093 | 3,80 | 3,60 | 3,70 | 3,38 | 3,54 | 88,44 |
 | 18225095 | BT | BT | BT | 3 | 3 | 75 |
 | 18225097 | 2,40 | 3,80 | 3,10 | 3,56 | 3,33 | 83,28 |
@@ -278,21 +278,21 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 
 | Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
 |---|---|---|---|---|---|---|
-| paper | 4 | 3 | 4 | 4 | 3 | 3,60 |
-| slide | 4 | 3 | 4 | 3 | 3 | 3,40 |
-| Proyek | 3 | 3 | 3 | 3 | 4 | 3,12 |
+| paper | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| slide | 4 | 4 | 4 | 3 | 3 | 3,60 |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
 
-**paper:** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/portfolio/UAS/paper.qmd>). Tiga janji setia/TAIDA/pas waktu; T1–T3 serta keterbatasan dan revisi; menolak minimal satu saran AI belum dikondisikan pada kekeliruan.
+**paper:** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UAS/paper.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: mahasiswa S1, sudah membaca paper dan menyusun draf, keluaran lima menit. Attention: contoh konkret penambahan ilustrasi dan Action yang gagal pada T1. Interest: tiga janji, alternatif kegagalan dan alur audit–TAIDA–skrip–cek. Desire: T1–T3, kegagalan v0.2, batas satu paper/satu run dan perbandingan lintas model. Action: alur pakai/cek ada; perintah menolak minimal satu saran AI belum dikondisikan pada kesalahan sehingga 3. Proyek tertulis [3,4,3,3,4]. K2 naik dari 3 ke 4: uji ulang v0.2 menimbang kegagalan yang tetap tersisa, membedakan efek revisi dari efek perubahan model, dan menautkan keluaran mentah. K1/K4/K5 tetap 3; uji pengguna luar tim masih berupa kit kosong, bukan hasil. K6 tetap 4 untuk identifikasi/koreksi kekeliruan dengan deklarasi bantuan AI. Kontribusi Aquilla berupa teks prompt/revisi; struktur/pengujian v0.1 oleh Olsen tidak diklaim sebagai karya tunggal. Blob 6ff97a00efc03d6f04d6a144a1c3de12009e0a84
 
-**slide:** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/portfolio/UAS/slides.qmd>). Struktur coach, tiga skenario; ajakan praktik; status revisi belum diuji pada slide berbeda dengan paper, perlu sinkronisasi.
+**slide:** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UAS/slides.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: audiens/prasyarat dan hasil lima menit jelas. Attention: klaim dilebihkan/fakta ditambah/slide penuh dengan contoh. Interest: mekanisme empat langkah dan pembagian keputusan manusia. Desire: temuan v0.1 berbatas; catatan slide masih menyebut v0.2 belum diuji ulang meskipun paper/log sudah mengujinya. Action: langkah pakai/cek jelas, tetapi penolakan satu saran masih diwajibkan tanpa syarat kesalahan. Blob a68b2495772880a8681cc465f0749635bdb0b4b6
 
-**K1 Kesesuaian audiens dan tujuan:** Prompt untuk mahasiswa yang menyampaikan paper dalam lima menit
+**K1 Kesesuaian audiens dan tujuan:** Proyek tertulis [3,4,3,3,4]. K2 naik dari 3 ke 4: uji ulang v0.2 menimbang kegagalan yang tetap tersisa, membedakan efek revisi dari efek perubahan model, dan menautkan keluaran mentah. K1/K4/K5 tetap 3; uji pengguna luar tim masih berupa kit kosong, bukan hasil. K6 tetap 4 untuk identifikasi/koreksi kekeliruan dengan deklarasi bantuan AI. Kontribusi Aquilla berupa teks prompt/revisi; struktur/pengujian v0.1 oleh Olsen tidak diklaim sebagai karya tunggal.
 
-**K2 Makna, struktur dan bukti:** Struktur TAIDA dan pagar fakta jelas tetapi v0.1 menambah ilustrasi tak bersumber
+**K2 Makna, struktur dan bukti:** Proyek tertulis [3,4,3,3,4]. K2 naik dari 3 ke 4: uji ulang v0.2 menimbang kegagalan yang tetap tersisa, membedakan efek revisi dari efek perubahan model, dan menautkan keluaran mentah. K1/K4/K5 tetap 3; uji pengguna luar tim masih berupa kit kosong, bukan hasil. K6 tetap 4 untuk identifikasi/koreksi kekeliruan dengan deklarasi bantuan AI. Kontribusi Aquilla berupa teks prompt/revisi; struktur/pengujian v0.1 oleh Olsen tidak diklaim sebagai karya tunggal.
 
-**K4 Mendengarkan, dialog dan adaptasi:** Temuan T1 dan masukan review mengubah aturan pembuka serta Action
+**K4 Mendengarkan, dialog dan adaptasi:** Proyek tertulis [3,4,3,3,4]. K2 naik dari 3 ke 4: uji ulang v0.2 menimbang kegagalan yang tetap tersisa, membedakan efek revisi dari efek perubahan model, dan menautkan keluaran mentah. K1/K4/K5 tetap 3; uji pengguna luar tim masih berupa kit kosong, bukan hasil. K6 tetap 4 untuk identifikasi/koreksi kekeliruan dengan deklarasi bantuan AI. Kontribusi Aquilla berupa teks prompt/revisi; struktur/pengujian v0.1 oleh Olsen tidak diklaim sebagai karya tunggal.
 
-**K5 Partisipasi dan tindak lanjut:** v0.2 mewajibkan ajakan konkret dan tabel klaim-bukti
+**K5 Partisipasi dan tindak lanjut:** Proyek tertulis [3,4,3,3,4]. K2 naik dari 3 ke 4: uji ulang v0.2 menimbang kegagalan yang tetap tersisa, membedakan efek revisi dari efek perubahan model, dan menautkan keluaran mentah. K1/K4/K5 tetap 3; uji pengguna luar tim masih berupa kit kosong, bukan hasil. K6 tetap 4 untuk identifikasi/koreksi kekeliruan dengan deklarasi bantuan AI. Kontribusi Aquilla berupa teks prompt/revisi; struktur/pengujian v0.1 oleh Olsen tidak diklaim sebagai karya tunggal.
 
 **K6 Akuntabilitas komunikasi:** Memisahkan fakta dari saran gaya serta mengakui perbedaan status register
 
@@ -390,21 +390,21 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 
 | Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
 |---|---|---|---|---|---|---|
-| paper | BT | BT | BT | BT | BT | BT |
-| slide | BT | BT | BT | BT | BT | BT |
+| paper | 4 | 4 | 4 | 3 | 2 | 3,40 |
+| slide | 4 | 4 | 4 | 3 | 4 | 3,80 |
 | Proyek | 3 | 3 | 3 | 3 | 4 | 3,12 |
 
-**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+**paper:** [Bukti](<https://github.com/Gunther25/kipp-Students/blob/fddc0fbf0fa77bf49f2fd6f30e11a9ddb2f286a4/portfolio/UAS/paper-taida.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: mahasiswa S1 semester 2–6 dan keluaran struktur/argumen operasional. Attention: kontras tulisan AI fasih dengan argumen yang rapuh. Interest: mekanisme IMRaD/Toulmin serta alternatif penggunaan AI. Desire: temuan U03 dan perbaikan tersedia, tetapi uraian audit terpotong. Action: hanya ajakan umum di abstrak; berkas berakhir di tengah 3.2 sebelum protokol rinci. Proyek tertulis dipertahankan [3,3,3,3,4]. PR38 mengatribusikan draf awal kepada Grasella dan pelengkapan/revisi kepada Faiq. Koreksi sitasi dan uji U03 mendukung akuntabilitas. Klaim seluruh LP03 tidak diatribusikan otomatis kepada Faiq. Blob ec7bca400dc8fab4e403d2e5a39f2d0502a24b77
 
-**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+**slide:** [Bukti](<https://github.com/Gunther25/kipp-Students/blob/fddc0fbf0fa77bf49f2fd6f30e11a9ddb2f286a4/portfolio/UAS/slide-taida.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: audiens/prasyarat dan keluaran 25 menit. Attention: kesenjangan adopsi/pelatihan dan contoh masalah relevan. Interest: alur Triune dan IMRaD/Toulmin menghubungkan masalah-manfaat. Desire: kegagalan warrant/backing dan batas sampel disebut; trade-off 15–20 menit belum diukur. Action: langkah 0–5,5–15,15–25 menit, keluaran, self-check dan Issues/Discussions. Blob 1ce3087a8d8bf4ab6d35593bbd52b023ff9cb5a3
 
-**K1 Kesesuaian audiens dan tujuan:** Uji U03 menunjukkan kebutuhan membedakan warrant/backing
+**K1 Kesesuaian audiens dan tujuan:** Proyek tertulis dipertahankan [3,3,3,3,4]. PR38 mengatribusikan draf awal kepada Grasella dan pelengkapan/revisi kepada Faiq. Koreksi sitasi dan uji U03 mendukung akuntabilitas. Klaim seluruh LP03 tidak diatribusikan otomatis kepada Faiq.
 
-**K2 Makna, struktur dan bukti:** Struktur IMRaD/Toulmin dan latihan argumentasi jelas
+**K2 Makna, struktur dan bukti:** Proyek tertulis dipertahankan [3,3,3,3,4]. PR38 mengatribusikan draf awal kepada Grasella dan pelengkapan/revisi kepada Faiq. Koreksi sitasi dan uji U03 mendukung akuntabilitas. Klaim seluruh LP03 tidak diatribusikan otomatis kepada Faiq.
 
-**K4 Mendengarkan, dialog dan adaptasi:** Menjawab review Rizqi dengan koreksi halaman, status dan sitasi
+**K4 Mendengarkan, dialog dan adaptasi:** Proyek tertulis dipertahankan [3,3,3,3,4]. PR38 mengatribusikan draf awal kepada Grasella dan pelengkapan/revisi kepada Faiq. Koreksi sitasi dan uji U03 mendukung akuntabilitas. Klaim seluruh LP03 tidak diatribusikan otomatis kepada Faiq.
 
-**K5 Partisipasi dan tindak lanjut:** Memberi review yang dapat ditindaklanjuti serta meminta pemeriksaan ulang
+**K5 Partisipasi dan tindak lanjut:** Proyek tertulis dipertahankan [3,3,3,3,4]. PR38 mengatribusikan draf awal kepada Grasella dan pelengkapan/revisi kepada Faiq. Koreksi sitasi dan uji U03 mendukung akuntabilitas. Klaim seluruh LP03 tidak diatribusikan otomatis kepada Faiq.
 
 **K6 Akuntabilitas komunikasi:** Mengoreksi halaman Sollaci menjadi364–367 dan batas contoh ilustratif
 
@@ -1034,21 +1034,21 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 
 | Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
 |---|---|---|---|---|---|---|
-| paper | 4 | 4 | 4 | 3 | 4 | 3,80 |
-| slide | BT | BT | BT | BT | BT | BT |
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 4 | 4 |
 | Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
 
-**paper:** [Bukti](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/paper-k-l02.qmd>). KL02 sasaran diagnosis penyebut; contoh8/26, batas belum uji khusus; aksi15menit.
+**paper:** [Bukti](<https://github.com/vescentongit/kipp-students/blob/24b302c7420d784f5801ffe63f6817676d5d0e19/portfolio/UAS/paper.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: keluaran menjelaskan arah kondisi/penyebut tanpa AI operasional. Attention: kontras sensitivitas 90% dan peluang setelah tes positif. Interest: hubungan keyakinan, alasan dan hasil serta contoh Bayes. Desire: contoh 8/26 dan hasil bersama 3 ke 7,5/10 dengan batas efek modul belum terpisah. Action: protokol 15 menit, keluaran tabel/koreksi dan jalur diskusi. Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim. Blob 03f17dbb75933748ab577e65515de2cc06605aef
 
-**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+**slide:** [Bukti](<https://github.com/vescentongit/kipp-students/blob/24b302c7420d784f5801ffe63f6817676d5d0e19/portfolio/UAS/slides.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: pemula, tujuan lima menit dan keluaran alasan/penyebut. Attention: 80% vs 30,77% dan tabel 2×2 konkret. Interest: alternatif penyebut 8/10,8/100,8/26 terhubung dengan miskonsepsi. Desire: dua dari empat pengguna, kegagalan kritik chatbot dan batas atribusi dampak. Action: latihan 15 menit mengubah prevalensi serta memeriksa koreksi 50%. Blob 3ca10b32b595aa9184e50a71f7588f2711cf190d
 
-**K1 Kesesuaian audiens dan tujuan:** Modul menargetkan pemula probabilitas yang salah memilih penyebut
+**K1 Kesesuaian audiens dan tujuan:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
 
-**K2 Makna, struktur dan bukti:** Contoh tabel2×2 dan latihan perubahan prevalensi koheren
+**K2 Makna, struktur dan bukti:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
 
-**K4 Mendengarkan, dialog dan adaptasi:** Review #23 mengusulkan mencoba dari ingatan sebelum melihat kunci
+**K4 Mendengarkan, dialog dan adaptasi:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
 
-**K5 Partisipasi dan tindak lanjut:** Saran details dan instruksi penyebut ditindaklanjuti penulis
+**K5 Partisipasi dan tindak lanjut:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
 
 **K6 Akuntabilitas komunikasi:** Menyebut sumber dan batas uji, review/uji modul sendiri belum dilengkapi
 

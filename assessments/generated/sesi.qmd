@@ -1,8 +1,8 @@
 | Komponen | Terukur | BT |
 |---|---|---|
-| UTS1 | 52 | 11 |
-| UTS2a | 45 | 18 |
-| UTS2b | 41 | 22 |
-| UTS3a | 41 | 22 |
-| UTS3b | 38 | 25 |
+| UTS1 | 53 | 10 |
+| UTS2a | 48 | 15 |
+| UTS2b | 45 | 18 |
+| UTS3a | 45 | 18 |
+| UTS3b | 43 | 20 |
 | Nilai UTS administratif | 0 | 63 |
