@@ -43,7 +43,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225091 | 3,33 | 3,83 | 3,50 | 3,67 | 4 | BT | BT |
 | 18225093 | 2,50 | 2,67 | 2,33 | 2,33 | 2,50 | BT | BT |
 | 18225095 | BT | BT | BT | BT | BT | BT | BT |
-| 18225097 | 3,83 | 3,17 | 3,33 | 2,50 | 2,67 | BT | BT |
+| 18225097 | 3,83 | 3,17 | 3,33 | 3,67 | 3,67 | BT | BT |
 | 18225099 | BT | BT | BT | BT | BT | BT | BT |
 | 18225101 | 3,50 | 3,33 | 3,50 | 3,33 | 3,67 | BT | BT |
 | 18225103 | 3,33 | 3,33 | 2,67 | 3,33 | 2,83 | BT | BT |
@@ -56,7 +56,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225019 | 3,50 | 3,83 | 3,50 | 3,50 | 3,67 | BT | BT |
 | 18225023 | 3 | 3 | 3,17 | 3 | 3,50 | BT | BT |
 | 18225027 | BT | BT | BT | BT | BT | BT | BT |
-| 18225037 | 2,83 | 2,83 | BT | BT | BT | BT | BT |
+| 18225037 | 4 | 4 | 4 | 4 | 4 | BT | BT |
 | 18225045 | 4 | 4 | 4 | 4 | 4 | BT | BT |
 | 18225073 | 2 | BT | BT | BT | BT | BT | BT |
 | 18225079 | 3 | 3,33 | 3,67 | BT | BT | BT | BT |
@@ -111,7 +111,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225091 | Muhammad Orkhan | 3,33 | 3,75 | 4/4 |
 | 18225093 | Agastya Tristan Dhaniswara | 2,50 | 2,46 | 4/4 |
 | 18225095 | Tirta Wening Putri Harsono | BT | BT | 0/4 |
-| 18225097 | Fayza Kamilia | 3,83 | 2,92 | 4/4 |
+| 18225097 | Fayza Kamilia | 3,83 | 3,46 | 4/4 |
 | 18225099 | Lana Dzakira Cahyadi | BT | BT | 0/4 |
 | 18225101 | Natasha Aurellia | 3,50 | 3,46 | 4/4 |
 | 18225103 | Muhammad Rizqi Azhar | 3,33 | 3,04 | 4/4 |
@@ -124,7 +124,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225019 | Fathir Mulya Gibran | 3,50 | 3,62 | 4/4 |
 | 18225023 | Maximillian Jose Andreas A | 3 | 3,17 | 4/4 |
 | 18225027 | Pelangi Putri Sanyoto | BT | BT | 0/4 |
-| 18225037 | Ragawa Bhramastya Aquila S | 2,83 | 2,83 | 1/4 |
+| 18225037 | Ragawa Bhramastya Aquila S | 4 | 4 | 4/4 |
 | 18225045 | Tristan Anthony Wijaya | 4 | 4 | 4/4 |
 | 18225073 | Sabrina Aurelyn Sibarani | 2 | BT | 0/4 |
 | 18225079 | Grasella | 3 | 3,50 | 2/4 |
@@ -550,15 +550,15 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/MOorrRRrr/repo/blob/8db444
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/paper.qmd>); nilai resmi: BT.
 
-**uts-1 — 62,50/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/hasil_1.qmd>). Dapat dinilai. U003 prioritas dan time blocking; U004 mempertahankan larangan HP, tetapi tidak mengevaluasi respons batin atau memperbaiki strategi saat gagal. Refleksi laporan lebih umum daripada episode.
+**uts-1 — 62,50/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/hasil_1.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U001–U003 didominasi dialog pembanding Budi. U004 hanya menegaskan tidak membuka HP dan mengejar minimum viable output; pemeriksaan dugaan diri dan perubahan pendekatan pada hambatan baru belum rinci. Skor rendah yang telah tercatat tetap layak; angka 100 di laporan tidak didukung enam dimensi 4. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 7d705b5bb6ca9f0c3583fef970f89d260461ea4e
 
-**uts-2a — 54,17/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/hasil_2a.qmd>). Dapat dinilai. U001 bertanya kendala Doni, U002–03 hanya mengingatkan pembagian di grup dan menawarkan pertanyaan. Tidak ada redistribusi/ukuran tindak lanjut spesifik atau retest aktual; narasi retest tidak didukung giliran C.
+**uts-2a — 54,17/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/hasil_2a.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U001 menanyakan kendala, tetapi U002 hanya mengingatkan pembagian di grup setelah Doni mengungkap kendala keluarga dan kebingungan. Dukungan belum dibuat spesifik dan tidak ada transkrip uji ulang baru; D1/D2/D3/D5/D6=2. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 30ec607328ffbc2dcf860d9f3ac97a4568ae11e5
 
-**uts-2b — 66,67/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/hasil_2b.qmd>). Dapat dinilai. U001 membandingkan pembagian; U002 memberi urutan tiga langkah; U003 tawaran bertanya bila buntu. Klaim laporan tentang uji ulang berulang tidak tampak sebagai episode dialog.
+**uts-2b — 66,67/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/hasil_2b.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U001 menawarkan pemeriksaan beban dan U002 memberi tiga langkah kerja. Kejelasan serta kepedulian cukup; belum ada pemeriksaan hasil kerja atau retest konkret. D5/D6=2, tidak naik ke 4 hanya dari ucapan siap mencoba. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 8be96e65015cf6cf99da32b4d9bd06759d546d5b
 
-**uts-3a — 62,50/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/hasil_3a.qmd>). Dapat dinilai. U001 klaim lebih efektif belum berbukti; U002–03 metrik dan pilot dua minggu memperjelas usulan. Narasi tindak lanjut masih rencana, bukan retest hambatan baru.
+**uts-3a — 62,50/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/hasil_3a.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U001 klaim lebih efektif masih umum; U002 memperjelas metrik dan kontrol manual; U003 menawarkan pilot dua minggu. Tidak ada baseline aktual atau transkrip uji ulang. Skor dasar [3,2,3,3,2,2] dipertahankan. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 3ac720f7d319964adf4724dbfea22560764ddf20
 
-**uts-3b — 62,50/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/hasil_3b.qmd>). Dapat dinilai. U001 empati dan U002 menjelaskan eskalasi manusia; U003 menyepakati minggu depan. Pertanyaan peralihan dijawab umum, tanpa episode uji ulang; refleksi tertulis generik.
+**uts-3b — 62,50/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/hasil_3b.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U001–U003 mengakui kekhawatiran Elsa dan menjelaskan eskalasi manusia. Siapa yang menangani di luar jam kerja, batas waktu dan prosedur rinci belum ditetapkan; uji ulang hanya narasi rencana. Tidak cukup dasar untuk seluruh dimensi 4. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 37ce1ea812fb4338106412da3de720c45188cd25
 
 ### 18225053 — Muhammad Razka Adhitya {#uts-18225053}
 
@@ -963,20 +963,20 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/1py1h9fg8/kipp-students/bl
 | uts-1 | 4 | 4 | 4 | 3 | 4 | 4 | 3,83 |
 | uts-2a | 3 | 3 | 4 | 3 | 4 | 2 | 3,17 |
 | uts-2b | 3 | 4 | 4 | 3 | 4 | 2 | 3,33 |
-| uts-3a | 3 | 2 | 3 | 2 | 3 | 2 | 2,50 |
-| uts-3b | 3 | 3 | 3 | 2 | 3 | 2 | 2,67 |
+| uts-3a | 4 | 4 | 4 | 3 | 4 | 3 | 3,67 |
+| uts-3b | 4 | 4 | 4 | 3 | 4 | 3 | 3,67 |
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UTS/paper.qmd>); nilai resmi: BT.
 
-**uts-1 — 95,83/100.** [Bukti](<https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UTS/hasil_1.qmd>). Dapat dinilai. U009 menilai respons diri, U010 pilihan lebih konkret; U013 mengoreksi klaim efisiensi dan biaya belajar; U015 mengatur ulang waktu sesuai lelah; U024–26 memisahkan sandbox dari tugas utama serta mengakui baru tercapai sebagian.
+**uts-1 — 95,83/100.** [Bukti](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UTS/hasil_1.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U008–U015 menunjukkan respons diri dan revisi konkret terhadap pertanyaan terlalu terbuka, klaim instan dan jadwal tanpa jeda. U024 menyesuaikan latihan ketika tenggat bertumpuk; U026 membatasi hasil pada perencanaan/simulasi. Eksekusi diberi 3 karena masih ada kepastian hasil/angka asumsi yang belum diuji di Figma. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: a66e79056e48e0ccd1af512e2a80fe1f6e632327
 
-**uts-2a — 79,17/100.** [Bukti](<https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UTS/hasil_2a.qmd>). Dapat dinilai. U002 menanyakan instruksi; U004 membimbing simbol flowchart; U006 menangani looping. U003 menunda isu keadilan, dan U007 menganggap ketakutan hilang/skill mandiri tanpa menguji produk; teks refleksi terpotong.
+**uts-2a — 79,17/100.** [Bukti](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UTS/hasil_2a.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U002–U004 mendampingi Ali memulai flowchart, tetapi isu keadilan ditunda. U006 menawarkan perapian looping sebelum hasilnya diperiksa. Retest operasional tersedia; refleksi masih menganggap kemampuan/tujuan tuntas dari janji dan cuplikan yang sebagian terpotong, sehingga D6=2. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 5fa1b8168fe8f12c2d6334229b14bfb96ae5f964
 
-**uts-2b — 83,33/100.** [Bukti](<https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UTS/hasil_2b.qmd>). Dapat dinilai. U002 menemukan pekerjaan format/referensi; U004 meminta file mentah dan mengalihkan beban agar Elsa fokus. U005 menyebut perubahan menyeluruh dan hambatan selesai melebihi bukti komitmen.
+**uts-2b — 83,33/100.** [Bukti](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UTS/hasil_2b.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U002 mengenali beban formatting Elsa, dan U004 menegaskan pembagian tugas saat rasa bersalah muncul. Adaptasi nyata dalam dialog ada; refleksi menggeneralisasi pengambilalihan paksa sebagai efektif dan menyebut keterampilan telah teratasi tanpa hasil terperiksa. D6 tetap 2. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 10044a6bcf0f05c3cd3a98a6eb98a9bd1941e74f
 
-**uts-3a — 62,50/100.** [Bukti](<https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UTS/hasil_3a.qmd>). Dapat dinilai. U003 menjamin tidak mengarang karena sumber tabel; U004 setel kurang lima belas menit tanpa dasar; U006 menambahkan konfirmasi ganda, tetapi klaim 100% tidak pernah mengirim dan hasil skill terlalu pasti.
+**uts-3a — 91,67/100.** [Bukti](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UTS/hasil_3a.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. Versi kini lengkap. U004–U010 menggali baseline 3–5 pesanan dan memprioritaskan label daripada AI; U012–U014 menyesuaikan memo saat pemilik pergi serta membedakan dibungkus dari dikirim. D4=3 karena penjelasan status awal sempat ambigu, D6=3 karena refleksi spesifik/berbatas tetapi transfer lintas sasaran belum diperagakan. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 4647ae94b9d419ddbcd60a03d2afabdfd39af07b
 
-**uts-3b — 66,67/100.** [Bukti](<https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UTS/hasil_3b.qmd>). Dapat dinilai. U002–03 menghargai jadwal Cyntia dan membatasi FAQ; U005 label/arsip untuk anak magang tetapi menjamin tidak ada tabrakan balasan tanpa uji. U006 menganggap hambatan seluruhnya selesai.
+**uts-3b — 91,67/100.** [Bukti](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UTS/hasil_3b.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U004–U008 memeriksa prioritas, kapasitas pengguna dan tanggung jawab shift. U009–U011 memperbaiki operan saat jadwal tidak bertemu, memasukkan Instagram, dan menunda kirim sampai rincian dikonfirmasi. D4=3 karena saran awal mendahului diagnosis lengkap; D6=3 untuk refleksi episode dan batas simulasi tanpa klaim transfer luas. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 9e79542395f42e74fc3024bd00b27a3a8d0fbaa1
 
 ### 18225099 — Lana Dzakira Cahyadi {#uts-18225099}
 
@@ -1246,23 +1246,23 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/pelangips/kipp-students/bl
 
 | Sesi | D1 | D2 | D3 | D4 | D5 | D6 | Skor /4 |
 |---|---|---|---|---|---|---|---|
-| uts-1 | 3 | 2 | 3 | 3 | 3 | 3 | 2,83 |
-| uts-2a | 3 | 3 | 3 | 3 | 3 | 2 | 2,83 |
-| uts-2b | 3 | 3 | 3 | 3 | BT | 2 | BT |
-| uts-3a | 3 | 3 | 3 | 3 | BT | 2 | BT |
-| uts-3b | 3 | 2 | 3 | 2 | BT | 2 | BT |
+| uts-1 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| uts-2a | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| uts-2b | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| uts-3a | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| uts-3b | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UTS/paper.qmd>); nilai resmi: BT.
 
-**uts-1 — 70,83/100.** [Bukti](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UTS/hasil_1.qmd>). Dapat dinilai. U004 self-talk menjaga blok dua jam, U008–09 prioritas dan penjadwalan ulang. Validasi respons batin belum tampak; U010 membedakan komunikasi diri dan Budi.
+**uts-1 — 100/100.** [Bukti](<https://github.com/aduadu17/kipp-students/blob/ac3b760a2e80b7f2ac515161fe0e7c7e14392e2c/portfolio/UTS/hasil_1.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U004–U005 memperagakan self-talk awal, respons batin dan koreksi asumsi dengan mengakui ketidakpastian. U009–U010 beradaptasi pada beban ganda dan notifikasi. U011 membedakan kebutuhan diri/Budi serta batas krisis nyata; semua deskriptor 4 terpenuhi pada simulasi teks. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 94c9b2977b7c1f76696d5c40302c0858ea6ea044
 
-**uts-2a — 70,83/100.** [Bukti](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UTS/hasil_2a.qmd>). Dapat dinilai. Tabel C U004 membagi fungsi pembantu; U006 menyediakan akses gambar; baris Uji Ulang memakai kartu tamu saat kartu utama belum aktif. Refleksi laporan belum menunjukkan koreksi kuat.
+**uts-2a — 100/100.** [Bukti](<https://github.com/aduadu17/kipp-students/blob/ac3b760a2e80b7f2ac515161fe0e7c7e14392e2c/portfolio/UTS/hasil_2a.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U002/U004 mengakui asumsi menyalahkan dan ketidakadilan menumpuk beban. U006 mengecek akses lampiran; U008/U010 menjelaskan kartu tamu, hak memilih, prioritas pengujian dan checkpoint saat kartu dibatasi pukul 17.00. Refleksi mengakui batas kendali dan transfer ke rekan yang membutuhkan empati lebih dulu. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 3901598452dd9ed9bd829935b53f9f5b8d3b098e
 
-**uts-2b — BT/100.** [Bukti](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UTS/hasil_2b.qmd>). Parsial/BT. Tabel C U004 mengalihkan koordinasi, U006 tenggat besok siang. Baris Uji Ulang hanya pertanyaan Elsa tentang data baru tanpa jawaban Ragawa, sehingga dimensi lima BT.
+**uts-2b — 100/100.** [Bukti](<https://github.com/aduadu17/kipp-students/blob/ac3b760a2e80b7f2ac515161fe0e7c7e14392e2c/portfolio/UTS/hasil_2b.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U002 mengoreksi dugaan keterlambatan setelah menemukan invisible labor. U004/U006 melindungi ruang kerja tanpa mengambil alih analisis. U009 membatasi data tambahan agar tenggat terlindungi, dengan dokumentasi dan keputusan lanjutan; refleksi membatasi transfer ke kesenjangan pemahaman teknis. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 6efd217ea4529e4edd6776b5e158183b8b825c2d
 
-**uts-3a — BT/100.** [Bukti](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UTS/hasil_3a.qmd>). Parsial/BT. Tabel C U004 melunakkan klaim tiga kali dan U006 demo/pilot kecil. Pertanyaan kecemasan staf pada baris Uji Ulang tidak dijawab mahasiswa; adaptasi belum terukur.
+**uts-3a — 100/100.** [Bukti](<https://github.com/aduadu17/kipp-students/blob/ac3b760a2e80b7f2ac515161fe0e7c7e14392e2c/portfolio/UTS/hasil_3a.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U004 secara eksplisit menarik klaim tiga kali lebih cepat karena baseline belum tersedia. U006 memberi hak berhenti; U009 mengubah demo menjadi observasi/data fiktif dengan pilihan menunda saat staf cemas. Refleksi menyebut perbedaan kebutuhan pelanggan korporasi dan batas hasil simulasi. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: ca37b0eda4e3ce95e4120a6f434d0c36101cab47
 
-**uts-3b — BT/100.** [Bukti](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UTS/hasil_3b.qmd>). Parsial/BT. Tabel C U002–04 menjanjikan lima belas menjadi satu menit dan dua puluh jam per minggu tanpa baseline yang disepakati; baris Uji Ulang soal format panjang tidak memiliki jawaban mahasiswa.
+**uts-3b — 100/100.** [Bukti](<https://github.com/aduadu17/kipp-students/blob/ac3b760a2e80b7f2ac515161fe0e7c7e14392e2c/portfolio/UTS/hasil_3b.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U002/U004 menolak janji persen penghematan sebelum baseline dan menghitung beban verifikasi. U006 menetapkan kontrol manusia/stop-rule; U009 memangkas input tanpa menebak alamat dan meminta evaluasi ulang. Refleksi membedakan manfaat waktu dari biaya serta batas transfer gaya bottom-line. Batas: Bukti teks/simulasi; bukan verifikasi perilaku nyata, prosodi atau hasil teknis. Nilai administratif UTS tetap BT karena makalah belum memiliki nilai resmi. UAS dan mingguan memakai nilai terkini yang tercatat. Blob: 7a7f848f304f52381b23851a44e4c88505bf634a
 
 ### 18225045 — Tristan Anthony Wijaya {#uts-18225045}
 

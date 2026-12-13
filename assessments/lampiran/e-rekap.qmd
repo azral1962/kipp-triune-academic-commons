@@ -24,7 +24,7 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225043 | 4 | 3,50 | 4 | 3,34 | 3,71 | 4/4 | 92,78 | A |
 | 18225047 | 4 | 3,17 | 4 | 3,75 | 3,73 | 4/4 | 93,23 | A |
 | 18225049 | 3,33 | 2,17 | 2,56 | 2,82 | 2,72 | 4/4 | 67,96 | BC |
-| 18225051 | 2,67 | 2,50 | 2,17 | 2,56 | 2,47 | 4/4 | 61,84 | BC |
+| 18225051 | 2,67 | 2,50 | 2,17 | 2,62 | 2,49 | 4/4 | 62,23 | BC |
 | 18225053 | 2,33 | 3,50 | 2 | 3,44 | 2,82 | 4/4 | 70,44 | B |
 | 18225055 | 4 | 2,50 | 3,50 | 2,92 | 3,23 | 4/4 | 80,76 | AB |
 | 18225057 | 4 | 4 | 3,44 | 3,04 | 3,62 | 4/4 | 90,50 | A |
@@ -43,7 +43,7 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225091 | 2,67 | 3,33 | 2,33 | 3,62 | 2,99 | 4/4 | 74,74 | B |
 | 18225093 | 2,67 | 2,50 | 3,22 | 3,00 | 2,85 | 4/4 | 71,17 | B |
 | 18225095 | 2,67 | BT | 3 | 3 | 2,89 | 3/4 | BT | BT |
-| 18225097 | 4 | 3,83 | 4 | 3,12 | 3,74 | 4/4 | 93,48 | A |
+| 18225097 | 4 | 3,83 | 4 | 3,68 | 3,88 | 4/4 | 96,97 | A |
 | 18225099 | 2 | BT | BT | BT | 2 | 1/4 | BT | BT |
 | 18225101 | 3 | 3,50 | 2,80 | 3,59 | 3,22 | 4/4 | 80,59 | AB |
 | 18225103 | 3 | 3,33 | 2,56 | 3,36 | 3,06 | 4/4 | 76,58 | B |
@@ -56,7 +56,7 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225019 | 3,67 | 3,50 | 3,22 | 3,59 | 3,50 | 4/4 | 87,39 | AB |
 | 18225023 | 3,67 | 3 | 2,22 | 3,27 | 3,04 | 4/4 | 76,00 | B |
 | 18225027 | 3,33 | BT | 2,57 | 3,51 | 3,14 | 3/4 | BT | BT |
-| 18225037 | 4 | 2,83 | 4 | 3,20 | 3,51 | 4/4 | 87,70 | AB |
+| 18225037 | 4 | 4 | 4 | 3,78 | 3,95 | 4/4 | 98,63 | A |
 | 18225045 | 4 | 4 | 4 | 3,67 | 3,92 | 4/4 | 97,93 | A |
 | 18225073 | 4 | 2 | 2,67 | 3,68 | 3,09 | 4/4 | 77,17 | B |
 | 18225079 | 4 | 3 | 3,78 | 3,59 | 3,59 | 4/4 | 89,80 | AB |
@@ -124,7 +124,7 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225019 | Fathir Mulya Gibran | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225023 | Maximillian Jose Andreas A | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225027 | Pelangi Putri Sanyoto | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
-| 18225037 | Ragawa Bhramastya Aquila S | 2/2 instrumen; UTS 1/4 sesi; UAS 2/2 aspek |
+| 18225037 | Ragawa Bhramastya Aquila S | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225045 | Tristan Anthony Wijaya | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225073 | Sabrina Aurelyn Sibarani | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
 | 18225079 | Grasella | 2/2 instrumen; UTS 2/4 sesi; UAS 2/2 aspek |

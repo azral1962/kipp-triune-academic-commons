@@ -1,13 +1,13 @@
 {
   "snapshot_date": "2026-12-13",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 13 Desember 2026: skor mingguan terkini, pembaruan UAS tiga mahasiswa, dan penilaian ulang UTS tujuh mahasiswa telah diterapkan atas instruksi dosen. BT dipertahankan untuk bukti yang belum cukup.",
+  "status": "Snapshot 13 Desember 2026: tugas mingguan terkini, adopsi UTS termasuk Jevon/Ragawa/Fayza, serta pemeriksaan ulang UAS Jevon/Fayza/Aquilla telah diterapkan atas instruksi dosen. Aquilla dikonfirmasi sebagai NIM 18225017. BT tetap bukan nol.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "5456a5a6ac491d2f8cd5b80ef5fea9798a23cc0658b9da34b0a94f707cf8c354",
-      "bytes": 196066
+      "sha256": "42cef91255000d298fd3b273f68ce34c71ff08690c39a6a4cfaf9dce6fa00738",
+      "bytes": 199054
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -95,9 +95,19 @@
       "bytes": 70483
     },
     {
+      "path": "assessment-uts/adopt-ai-18225037/adoption.json",
+      "sha256": "b37e11906425183770695095727331a29d702f109f35e61dd0398bf62a4d4499",
+      "bytes": 84490
+    },
+    {
       "path": "assessment-uts/adopt-ai-18225045/adoption.json",
       "sha256": "b8c911acec9a5b9c55f014c335ad2710e1e6dc9998ca7bfcaf3fcae0779db546",
       "bytes": 166354
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225051/adoption.json",
+      "sha256": "025b9930421d3c061b695afefc58eb4bec6b9948bb1f050f57dc985ed6ccd3ca",
+      "bytes": 67333
     },
     {
       "path": "assessment-uts/adopt-ai-18225057/adoption.json",
@@ -120,6 +130,11 @@
       "bytes": 91319
     },
     {
+      "path": "assessment-uts/adopt-ai-18225097/adoption.json",
+      "sha256": "95447575bbabae68ad58a1734c81edb1e5453f4a34433a5fe2a02a03cbecdad7",
+      "bytes": 298180
+    },
+    {
       "path": "assessment-taida/update-uas-20261213/18225017.json",
       "sha256": "8c82d94a58197a260d5a10f0f762714c1edc3ed913ce4955cc87ad57c2021d0f",
       "bytes": 73538
@@ -133,6 +148,31 @@
       "path": "assessment-taida/update-uas-20261213/18225091.json",
       "sha256": "1516022e9cb0c959849874b6323000d7bdf7ae82c0da3f153b1e3febeb647db0",
       "bytes": 37851
+    },
+    {
+      "path": "assessment-taida/update-uas-jfa-20261213/18225017.json",
+      "sha256": "6aa6775fb53a0de5d47ae2d773a14c138ad6521b25796698347b4bf131193207",
+      "bytes": 74688
+    },
+    {
+      "path": "assessment-taida/update-uas-jfa-20261213/18225051.json",
+      "sha256": "e423fa28f951fa13af4dd1ba0faddf5add95b8e4b2787d4237e891818f4605ae",
+      "bytes": 75747
+    },
+    {
+      "path": "assessment-taida/update-uas-jfa-20261213/18225097.json",
+      "sha256": "57bd60f8d5fafc7281c42836c2fc37dbd91a6aff91ad2baca9f4b3ed4bf39ce3",
+      "bytes": 63100
+    },
+    {
+      "path": "assessment-taida/update-uas-jfa-20261213/source-check.json",
+      "sha256": "51e8acb2dea2cb9115a096a5e9084db1762095df96515c8dc68158f79c2605eb",
+      "bytes": 235289
+    },
+    {
+      "path": "assessment-taida/update-uas-jfa-20261213/verification.json",
+      "sha256": "a691d924b853ca1008c48b2854eac2117c56bfaeabfe6df60d813e6aaf651840",
+      "bytes": 1307
     },
     {
       "path": "assessment-uts/adopt-seven-20261213/18225003.json",
@@ -185,8 +225,8 @@
     "nilai_akhir_lengkap": 50,
     "BT_nilai_akhir": 13,
     "huruf": {
-      "AB": 19,
-      "A": 17,
+      "AB": 18,
+      "A": 18,
       "BT": 13,
       "BC": 4,
       "B": 10
@@ -208,9 +248,9 @@
     "UTS_sesi_terukur": [
       53,
       48,
-      45,
-      45,
-      43
+      46,
+      46,
+      44
     ],
     "UAS_TAIDA_terukur": 51,
     "UAS_proyek_terukur": 55,
