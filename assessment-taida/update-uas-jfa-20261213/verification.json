@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "updated_students": 3,
+  "updated_cells": [
+    [
+      "Sheet-4",
+      "I26"
+    ],
+    [
+      "Sheet-4",
+      "J45"
+    ],
+    [
+      "Sheet-4",
+      "N102"
+    ],
+    [
+      "Sheet-4",
+      "N124"
+    ],
+    [
+      "Sheet-4",
+      "N125"
+    ],
+    [
+      "Sheet-4",
+      "E162"
+    ],
+    [
+      "Sheet-4",
+      "F162"
+    ],
+    [
+      "Sheet-4",
+      "G162"
+    ],
+    [
+      "Sheet-4",
+      "H162"
+    ],
+    [
+      "Sheet-4",
+      "I162"
+    ],
+    [
+      "Sheet-4",
+      "N162"
+    ],
+    [
+      "Sheet-4",
+      "H163"
+    ],
+    [
+      "Sheet-4",
+      "N163"
+    ]
+  ],
+  "UTS_and_weekly_preserved": true,
+  "other_students_preserved": true,
+  "formula_errors": 0,
+  "source_links_verified": 6,
+  "results": [
+    {
+      "nim": "18225051",
+      "uas4": 2.7875,
+      "cpmk4": 2.622916666666667,
+      "final100": 62.22656250000001,
+      "letter": "BC"
+    },
+    {
+      "nim": "18225097",
+      "uas4": 3.90625,
+      "cpmk4": 3.6822916666666665,
+      "final100": 96.97265625,
+      "letter": "A"
+    },
+    {
+      "nim": "18225017",
+      "uas4": 3.5375,
+      "cpmk4": 3.2270833333333333,
+      "final100": 81.28038194444444,
+      "letter": "AB"
+    }
+  ]
+}

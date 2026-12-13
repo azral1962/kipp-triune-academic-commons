@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "source_rows": 65,
+  "changed_scores": 31,
+  "students_changed": 12,
+  "numeric_CPMK1_CPMK3": [
+    58,
+    57
+  ],
+  "grade_counts": {
+    "AB": 18,
+    "A": 16,
+    "B": 11,
+    "BT": 14,
+    "BC": 4
+  },
+  "final_changes": [
+    {
+      "nim": "18225003",
+      "name": "Erin Cherryl Angela",
+      "before": 82.77777777777777,
+      "after": 84.16666666666666,
+      "grade": "AB"
+    },
+    {
+      "nim": "18225011",
+      "name": "Azka Atha'Us Salam",
+      "before": 90.13237847222221,
+      "after": 91.52126736111111,
+      "grade": "A"
+    },
+    {
+      "nim": "18225013",
+      "name": "Ahmad Ibrahim Alhakim",
+      "before": 74.28385416666666,
+      "after": 85.39496527777779,
+      "grade": "AB"
+    },
+    {
+      "nim": "18225017",
+      "name": "Muhammad Aquilla Arizqy",
+      "before": 71.2890625,
+      "after": 74.06684027777779,
+      "grade": "B"
+    },
+    {
+      "nim": "18225049",
+      "name": "Cecilia Maura Ciptami P",
+      "before": 70.04774305555556,
+      "after": 67.96440972222221,
+      "grade": "BC"
+    },
+    {
+      "nim": "18225059",
+      "name": "Keisha Nazla Ananta Putri",
+      "before": 85.66840277777777,
+      "after": 87.05729166666667,
+      "grade": "AB"
+    },
+    {
+      "nim": "18225087",
+      "name": "Muhammad Nabil Aizar Ramadhan",
+      "before": 88.01215277777776,
+      "after": 95.65104166666667,
+      "grade": "A"
+    },
+    {
+      "nim": "18225097",
+      "name": "Fayza Kamilia",
+      "before": 89.31640625000001,
+      "after": 93.48307291666667,
+      "grade": "A"
+    },
+    {
+      "nim": "18225019",
+      "name": "Fathir Mulya Gibran",
+      "before": 81.8359375,
+      "after": 87.39149305555556,
+      "grade": "AB"
+    }
+  ],
+  "formula_errors": 0,
+  "UTS_UAS_preserved": true
+}
